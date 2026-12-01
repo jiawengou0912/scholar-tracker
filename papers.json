@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 10:44 UTC",
+  "updated_at": "2026-12-01 18:14 UTC",
   "digest": null,
   "journal_papers": {
     "Computers & Education": [
@@ -145,6 +145,20 @@
     ],
     "Educational Technology Research and Development": [
       {
+        "title": "Developing responsible GenAI use through authentic tasks: middle school girls’ role-based prompting in cybersecurity video creation",
+        "abstract": "Abstract\n                  Generative artificial intelligence (GenAI) is rapidly becoming integrated into educational contexts, raising critical questions about ethical use, human agency, and equitable access to AI literacy development. Research has explored GenAI in STEM contexts, yet little empirical work has examined how students from underrepresented communities develop ethical AI literacy through authentic GenAI-mediated content creation tasks. In this study during a week-long summer camp, 33 middle school girls from historically marginalized communities used GenAI to write a script, develop an avatar, and generate a 60-s cybersecurity educational video to support the activities of a local nonprofit. We examine how a role-based task structure supported or constrained students’ agency in GenAI interactions, the relationship between students’ prompt characteristics and response quality, and patterns linking prompt characteristics to evaluated video quality. We found that structures where students take on different roles related to AI design partially scaffolded domain-situated agency but required explicit modeling to be fully effective, GenAI was less likely to give fuller responses to prompts with multiple constraints, and variation in final product quality was associated with the depth of human agency exercised over GenAI interactions rather than with prompting technique. We discuss implications for designing authentic AI tasks that promote agency, sequencing ethical scaffolding before content creation, and using role-based structures as equity-responsive design models for GenAI-mediated learning.",
+        "doi": "10.1007/s11423-026-10754-4",
+        "url": "https://doi.org/10.1007/s11423-026-10754-4",
+        "authors": [
+          "Marc T. Sager",
+          "Candace Walkington",
+          "Saki Milton"
+        ],
+        "published": "2026-12-1",
+        "journal": "Educational Technology Research and Development",
+        "venue": "Educational Technology Research and Development"
+      },
+      {
         "title": "Beyond AI alone: a three-level meta-analysis of AI-supported L2 speaking development",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1007/s11423-026-10747-3",
@@ -172,20 +186,6 @@
         "venue": "Educational Technology Research and Development"
       },
       {
-        "title": "Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions",
-        "abstract": "Abstract\n                  \n                    Instructors increasingly use chatbots to reduce their workload and to support students with individualized learning opportunities. However, there is still limited knowledge about how students engage with chatbot-based formats for practice and assessment compared to similar human-authored formats. This study examines whether chatbot-supported instruction can achieve similar outcomes with respect to students’ engagement, perceived fairness and perceived usefulness while reducing the workload associated with creating practice and assessment activities. We developed an Exam Assistant (EA) that delivers exam-like open-ended questions, including short case studies, provides immediate feedback, and supports automated scoring with instructor review (human-in-the-loop).  The EA was implemented in a real classroom setting with N = 30 undergraduate business students at a German university. Students used the EA for practice and for a graded assignment in the first course phase, while in the second course phase, these activities were delivered via conventional Moodle quizzes. This ensured alignment between practice activities and assessment across both instructional formats\n                    .\n                    Using learning analytics, chatbot interaction logs from 224 sessions with the EA, and post-assessment surveys, we conducted a descriptive, exploratory comparison of students’ engagement patterns and fairness perceptions. Results show comparably high levels of practice intensity and perceived fairness across both instructional modes. Students demonstrated greater engagement with EA than has typically been reported in prior research on educational chatbots. Nevertheless, students perceived Moodle quizzes as more suitable for future graded assessments, a difference that appears to be driven by question format rather than by fairness concerns. Overall, the findings suggest that thoughtfully chatbot-supported practice and assessment may offer a promising pathway to reduce instructors’ workload without evident disadvantages in student engagement or perceived fairness.",
-        "doi": "10.1007/s11423-026-10749-1",
-        "url": "https://doi.org/10.1007/s11423-026-10749-1",
-        "authors": [
-          "Katharina Frosch",
-          "Friederike Lindauer",
-          "Carmen Winkel"
-        ],
-        "published": "2026-11-20",
-        "journal": "Educational Technology Research and Development",
-        "venue": "Educational Technology Research and Development"
-      },
-      {
         "title": "Exploring metaverse technology adoption in English college education and learning performance in China: mediating effects of critical thinking and learning anxiety",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1007/s11423-026-10761-5",
@@ -198,16 +198,16 @@
         "venue": "Educational Technology Research and Development"
       },
       {
-        "title": "Mobile computer supported collaborative learning adoption in resource-constrained nations: perspectives of undergraduates in Nigeria",
-        "abstract": "Abstract\n                  Educational inequities between high-income and resource-constrained nations are often reinforced by limited access to information and communication technologies (ICT). This study examined mobile computer supported collaborative learning (mCSCL) as a feasible approach for expanding learning opportunities in settings where mobile devices are widely available. Using an open-ended online survey, participant observation, and analysis of screenshots from 10 of 50 WhatsApp collaborative learning groups, the study explored how students engaged in an mCSCL intervention. Thematic analysis identified several positive experiences, including heightened interest and enjoyment in learning, strengthened peer relationships, increased awareness of digital tools, improved learning engagement, and the flexibility afforded by mobile collaboration. These findings indicate that mCSCL can enhance student participation and learning experiences by leveraging familiar, low-cost technologies. The study contributes to research on technology-enhanced learning in under-resourced contexts and highlights mCSCL as a practical and scalable model for promoting more inclusive and collaborative educational environments.",
-        "doi": "10.1007/s11423-026-10706-y",
-        "url": "https://doi.org/10.1007/s11423-026-10706-y",
+        "title": "Utilizing a GPT-based exam assistant to support practice and assessment in higher education: an exploratory study on learner engagement and perceptions",
+        "abstract": "Abstract\n                  \n                    Instructors increasingly use chatbots to reduce their workload and to support students with individualized learning opportunities. However, there is still limited knowledge about how students engage with chatbot-based formats for practice and assessment compared to similar human-authored formats. This study examines whether chatbot-supported instruction can achieve similar outcomes with respect to students’ engagement, perceived fairness and perceived usefulness while reducing the workload associated with creating practice and assessment activities. We developed an Exam Assistant (EA) that delivers exam-like open-ended questions, including short case studies, provides immediate feedback, and supports automated scoring with instructor review (human-in-the-loop).  The EA was implemented in a real classroom setting with N = 30 undergraduate business students at a German university. Students used the EA for practice and for a graded assignment in the first course phase, while in the second course phase, these activities were delivered via conventional Moodle quizzes. This ensured alignment between practice activities and assessment across both instructional formats\n                    .\n                    Using learning analytics, chatbot interaction logs from 224 sessions with the EA, and post-assessment surveys, we conducted a descriptive, exploratory comparison of students’ engagement patterns and fairness perceptions. Results show comparably high levels of practice intensity and perceived fairness across both instructional modes. Students demonstrated greater engagement with EA than has typically been reported in prior research on educational chatbots. Nevertheless, students perceived Moodle quizzes as more suitable for future graded assessments, a difference that appears to be driven by question format rather than by fairness concerns. Overall, the findings suggest that thoughtfully chatbot-supported practice and assessment may offer a promising pathway to reduce instructors’ workload without evident disadvantages in student engagement or perceived fairness.",
+        "doi": "10.1007/s11423-026-10749-1",
+        "url": "https://doi.org/10.1007/s11423-026-10749-1",
         "authors": [
-          "Ugochi Ukamaka Ugwu",
-          "Natasha Anne Rappa",
-          "Kok Wai Wong"
+          "Katharina Frosch",
+          "Friederike Lindauer",
+          "Carmen Winkel"
         ],
-        "published": "2026-11-19",
+        "published": "2026-11-20",
         "journal": "Educational Technology Research and Development",
         "venue": "Educational Technology Research and Development"
       }
@@ -272,6 +272,19 @@
     ],
     "Computers in Human Behavior": [
       {
+        "title": "After AI checks, who consolidates? Responsibility allocation in human–GenAI inquiry",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.chb.2026.109278",
+        "url": "https://doi.org/10.1016/j.chb.2026.109278",
+        "authors": [
+          "Chia-Mei Lu",
+          "Shu Ching Yang"
+        ],
+        "published": "2027-4",
+        "journal": "Computers in Human Behavior",
+        "venue": "Computers in Human Behavior"
+      },
+      {
         "title": "From app open to app close: Function and well-being across TikTok sessions",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1016/j.chb.2026.109271",
@@ -280,6 +293,20 @@
           "Sabrina F. Norwood",
           "Tamás A. Földes",
           "Nick Ballou"
+        ],
+        "published": "2027-4",
+        "journal": "Computers in Human Behavior",
+        "venue": "Computers in Human Behavior"
+      },
+      {
+        "title": "Reading emotions in dynamic social scenes: social-cognitive recognition by video-capable multimodal generative artificial intelligence (AI)",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.chb.2026.109264",
+        "url": "https://doi.org/10.1016/j.chb.2026.109264",
+        "authors": [
+          "Gunther Meinlschmidt",
+          "Andrii Boiko",
+          "Gilles von Steiger"
         ],
         "published": "2027-4",
         "journal": "Computers in Human Behavior",
@@ -311,33 +338,6 @@
         "published": "2027-4",
         "journal": "Computers in Human Behavior",
         "venue": "Computers in Human Behavior"
-      },
-      {
-        "title": "How metaverse worldview beliefs relate to real-world well-being: The mediating role of meaning in metaverse life",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.chb.2026.109267",
-        "url": "https://doi.org/10.1016/j.chb.2026.109267",
-        "authors": [
-          "Chun-Yen Tsai",
-          "Pei-Jung Lee"
-        ],
-        "published": "2027-4",
-        "journal": "Computers in Human Behavior",
-        "venue": "Computers in Human Behavior"
-      },
-      {
-        "title": "From Augmented Self to Augmented Reality: Perceived self-reference and its consequences for brand responses",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.chb.2026.109255",
-        "url": "https://doi.org/10.1016/j.chb.2026.109255",
-        "authors": [
-          "Anja Lambrecht",
-          "Carsten Baumgarth",
-          "Jörg Henseler"
-        ],
-        "published": "2027-4",
-        "journal": "Computers in Human Behavior",
-        "venue": "Computers in Human Behavior"
       }
     ],
     "Internet and Higher Education": [
@@ -349,6 +349,20 @@
         "authors": [
           "Ziyi Kuang",
           "Xiaoxue Leng"
+        ],
+        "published": "2027-1",
+        "journal": "Internet and Higher Education",
+        "venue": "Internet and Higher Education"
+      },
+      {
+        "title": "Transforming EFL learning through digital storytelling: Human-GAI collaboration and multiliteracies development",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.iheduc.2026.101123",
+        "url": "https://doi.org/10.1016/j.iheduc.2026.101123",
+        "authors": [
+          "Hui-Chin Yeh",
+          "Sheng-Shiang Tseng",
+          "Cheng Yueh Jao"
         ],
         "published": "2027-1",
         "journal": "Internet and Higher Education",
@@ -393,23 +407,23 @@
         "published": "2027-1",
         "journal": "Internet and Higher Education",
         "venue": "Internet and Higher Education"
-      },
-      {
-        "title": "The partnership model of learner-GenAI collaboration: Mapping competencies and interaction dynamics in higher education",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.iheduc.2026.101120",
-        "url": "https://doi.org/10.1016/j.iheduc.2026.101120",
-        "authors": [
-          "Erez Porat",
-          "Ronen Kasperski",
-          "Orit Avdiel"
-        ],
-        "published": "2027-1",
-        "journal": "Internet and Higher Education",
-        "venue": "Internet and Higher Education"
       }
     ],
     "Interactive Learning Environments": [
+      {
+        "title": "The effects of an AI-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, self-efficacy, and motivation",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1080/10494820.2026.2765313",
+        "url": "https://doi.org/10.1080/10494820.2026.2765313",
+        "authors": [
+          "Fatih Şeker",
+          "Muhammed Doğukan Balçin",
+          "Çağrı Avan"
+        ],
+        "published": "2026-12-1",
+        "journal": "Interactive Learning Environments",
+        "venue": "Interactive Learning Environments"
+      },
       {
         "title": "Self-regulated learning, research intrinsic motivation, and GenAI career anxiety: a dual-theory investigation of AI-enabled innovation among business undergraduates",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
@@ -465,21 +479,23 @@
         "published": "2026-11-25",
         "journal": "Interactive Learning Environments",
         "venue": "Interactive Learning Environments"
-      },
-      {
-        "title": "Cognitive engagement of early childhood learners with AI avatars as learning companions in the metaverse: an ICAP-Based analysis",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10494820.2026.2755543",
-        "url": "https://doi.org/10.1080/10494820.2026.2755543",
-        "authors": [
-          "Manuel B. Garcia"
-        ],
-        "published": "2026-11-24",
-        "journal": "Interactive Learning Environments",
-        "venue": "Interactive Learning Environments"
       }
     ],
     "Learning and Instruction": [
+      {
+        "title": "Interrelations among metacognitive control, working memory, and learning",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.learninstruc.2026.102507",
+        "url": "https://doi.org/10.1016/j.learninstruc.2026.102507",
+        "authors": [
+          "Eileen Rüegg",
+          "Katharina Zimmermann",
+          "Mariëtte van Loon"
+        ],
+        "published": "2027-4",
+        "journal": "Learning and Instruction",
+        "venue": "Learning and Instruction"
+      },
       {
         "title": "Teachers' attitudes toward students' mistakes and students’ mathematical creativity: The mediating role of diagnostic skills in a multi-level model based on organizational creative theory",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
@@ -533,23 +549,49 @@
         "published": "2027-2",
         "journal": "Learning and Instruction",
         "venue": "Learning and Instruction"
-      },
-      {
-        "title": "Teacher emotional support, question openness and student oral participation: The role of positive emotion across stages in AI-observed STEM and non-STEM classes",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.learninstruc.2026.102475",
-        "url": "https://doi.org/10.1016/j.learninstruc.2026.102475",
-        "authors": [
-          "Yayun Gong",
-          "Junyu Huang",
-          "Lei Bao"
-        ],
-        "published": "2027-2",
-        "journal": "Learning and Instruction",
-        "venue": "Learning and Instruction"
       }
     ],
     "Education and Information Technologies": [
+      {
+        "title": "The effect of digital stories and interactive reading activities on problem solving and reading comprehension skills",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1007/s10639-026-14194-8",
+        "url": "https://doi.org/10.1007/s10639-026-14194-8",
+        "authors": [
+          "Mine Bayar",
+          "Dilek Kırnık"
+        ],
+        "published": "2027-1",
+        "journal": "Education and Information Technologies",
+        "venue": "Education and Information Technologies"
+      },
+      {
+        "title": "Measuring ICT self-efficacy in upper secondary education: gender and socioeconomic background invariance and prediction of ICT learning use",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1007/s10639-026-14186-8",
+        "url": "https://doi.org/10.1007/s10639-026-14186-8",
+        "authors": [
+          "Michela Milioni",
+          "Rosalba Ceravolo",
+          "Marta Desimoni"
+        ],
+        "published": "2027-1",
+        "journal": "Education and Information Technologies",
+        "venue": "Education and Information Technologies"
+      },
+      {
+        "title": "Impact of avatar-mediated edu-metaverse classroom on learner behavior and outcomes: a PLS-ANN-SEM analysis",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1007/s10639-026-14199-3",
+        "url": "https://doi.org/10.1007/s10639-026-14199-3",
+        "authors": [
+          "Wei Ting Kuo",
+          "Yuk Ming Tang"
+        ],
+        "published": "2027-1",
+        "journal": "Education and Information Technologies",
+        "venue": "Education and Information Technologies"
+      },
       {
         "title": "Innovative STEM-AI lesson design using reasoning-based AI and low-cost experimental kits in low-resource high schools: Teachers’ perception study",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
@@ -573,48 +615,6 @@
           "Fabio Batista Mota",
           "Luiza Amara Maciel Braga",
           "Bernardo Pereira Cabral"
-        ],
-        "published": "2027-1",
-        "journal": "Education and Information Technologies",
-        "venue": "Education and Information Technologies"
-      },
-      {
-        "title": "The role of AI-based personalized learning trajectories in shaping sustainable professional skills for future labor markets",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1007/s10639-026-14184-w",
-        "url": "https://doi.org/10.1007/s10639-026-14184-w",
-        "authors": [
-          "Valerii Kushnarov",
-          "Volodymyr Varenko",
-          "Tetiana Kuprii"
-        ],
-        "published": "2027-1",
-        "journal": "Education and Information Technologies",
-        "venue": "Education and Information Technologies"
-      },
-      {
-        "title": "Emotional intelligence, digital technologies and sustainable value creation readiness within higher education: insights from a SEM–ANN analysis",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1007/s10639-026-14180-0",
-        "url": "https://doi.org/10.1007/s10639-026-14180-0",
-        "authors": [
-          "Carlos Antonio Gamarra-Chávez",
-          "Virginia Fernández-Pérez",
-          "Rosaura Fernández-Pascual"
-        ],
-        "published": "2027-1",
-        "journal": "Education and Information Technologies",
-        "venue": "Education and Information Technologies"
-      },
-      {
-        "title": "Interactions between POE and NPEM in AR-supported STEM education: evidence from quantitative and behavioral pattern analysis",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1007/s10639-026-14187-7",
-        "url": "https://doi.org/10.1007/s10639-026-14187-7",
-        "authors": [
-          "Jia-Hua Zhao",
-          "Xian-Yong Wu",
-          "Xin-Ru Luo"
         ],
         "published": "2027-1",
         "journal": "Education and Information Technologies",
@@ -858,6 +858,20 @@
         "venue": "Early Childhood Research Quarterly"
       },
       {
+        "title": "Teachers’ perceptions of closeness and conflict and educational outcomes: Socioeconomic variation among kindergarten latinx students",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.ecresq.2026.11.008",
+        "url": "https://doi.org/10.1016/j.ecresq.2026.11.008",
+        "authors": [
+          "Claudia L. Galindo",
+          "Jiehui Zhao",
+          "Ting-Yu Chung"
+        ],
+        "published": "2027",
+        "journal": "Early Childhood Research Quarterly",
+        "venue": "Early Childhood Research Quarterly"
+      },
+      {
         "title": "Dynamic interplay between print form awareness and character recognition in Chinese preschoolers: A two-year longitudinal study",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1016/j.ecresq.2026.09.007",
@@ -881,16 +895,6 @@
           "Jiyoung Lim",
           "Ashley Boros"
         ],
-        "published": "2027",
-        "journal": "Early Childhood Research Quarterly",
-        "venue": "Early Childhood Research Quarterly"
-      },
-      {
-        "title": "Editorial Board",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/s0885-2006(26)00154-7",
-        "url": "https://doi.org/10.1016/s0885-2006(26)00154-7",
-        "authors": [],
         "published": "2027",
         "journal": "Early Childhood Research Quarterly",
         "venue": "Early Childhood Research Quarterly"
@@ -969,210 +973,74 @@
   },
   "keyword_papers": [
     {
-      "paperId": "bd0129504f479727b07d9f89fdbc71aa10351782",
-      "title": "AI intelligence within Teaching: A Multidimensional Evaluation of Large Language Model Education Agents in K-12 Education",
-      "abstract": "Large Language Models (LLMs) are reshaping K–12 education by enabling adaptive and pedagogically responsive learning environments. This study presents a multidimensional evaluation of LLM-based learning agents using the Educational–Technical–Behavioural (ETB) Framework to assess pedagogical quality, technical reliability, and behavioural intelligence. ScienceSpark AI, a curriculum-aligned platform for the NSW Science 7–10 syllabus, was tested with Gemini 2.5 Pro, Gemini 3, ChatGPT-5, and Claude Sonnet 4.5 within a unified agentic architecture. Using synthetic benchmarking, sandboxed simulations, and teacher-in-the-loop validation, the study found all models achieved strong curriculum alignment, factual accuracy, and multimodal feedback capability. Gemini 3 delivered the best technical performance, showing the lowest latency in conversation (~10s) and resource generation (~5.7s), while maintaining the high educational fidelity of Gemini 2.5 Pro. ChatGPT-5 and Claude Sonnet 4.5 excelled in conversational fluency and creative resource generation. Overall, the findings demonstrate that when grounded in transparent architecture and curriculum-driven design, LLM agents can provide both technical efficiency and equitable instructional support. The ETB Framework offers a replicable approach for evaluating and governing AI in education.",
+      "paperId": "e9567e933934c4d12567a736d23fcd9008562c4e",
+      "title": "Beyond efficiency: Empirical insights on generative AI's impact on cognition, metacognition and epistemic agency in learning",
+      "abstract": "Generative AI (GenAI) promises to reshape education, yet, beyond gains in efficiency and scalability, crucial questions remain regarding its deeper cognitive, epistemic, socio‐emotional and ethical implications for learners. This special section collects emerging empirical evidence from diverse educational settings to examine how interactions with advanced GenAI systems—ranging from intelligent tutors and conversational agents to AI‐generated feedback providers—shape learners' cognitive engagement, epistemic agency, metacognitive regulation and emotional relationships with technology. While studies reveal evidence of positive effects in personalised guidance, collaborative inquiry and enhanced self‐reflection, findings also highlight risks such as diminished epistemic vigilance, superficial learning and emotional dependence on AI interlocutors. These insights advocate for an educational re‐imagining that actively experiments with novel AI technologies while continuously gathering and critically evaluating evidence—envisioning education not merely as a spectrum ranging from fully human‐ or AI‐led activities but also as genuinely collaborative endeavours that balance human intelligence and AI capabilities in meaningful and ethically grounded partnerships. Looking ahead, in this editorial, we propose an interdisciplinary research roadmap that urges deeper examination of the cognitive and neural consequences associated with sustained AI exposure, together with the development of comprehensive frameworks to cultivate AI literacy and evaluative judgement. It also encourages rigorous assessment of the long‐term ethical implications of increasingly blurred human‐AI boundaries. Ultimately, advancing education in GenAI‐infused contexts requires proactive engagement with these emerging complexities, so that teachers and learners not only survive in an AI‐infused future but also creatively, critically and ethically co‐author it.",
       "authors": [
-        "W. Hussain",
-        "Machi Raju Varanasi",
-        "Liam New"
+        "Li-Xiang Yan",
+        "Viktoria Pammer-Schindler",
+        "Caitlin Mills"
       ],
-      "venue": "2025 International Conference on Computational Engineering, Sensing Technology and Management (ICCETM)",
-      "published": "2025-11-18",
-      "url": "https://doi.org/10.1109/ICCETM66557.2025.11558109",
-      "query": "large language model education"
+      "venue": "British Journal of Educational Technology",
+      "published": "2025-07-24",
+      "url": "https://doi.org/10.1111/bjet.70000",
+      "query": "metacognition AI learning"
     },
     {
-      "paperId": "e4d22b4bab88c2191b9a5e71d79f8dbd19b3f101",
-      "title": "Developing Effective Frameworks for Large Language Model–Based Medical Chatbots: Insights From Radiotherapy Education With ChatGPT",
-      "abstract": "This Viewpoint proposes a robust framework for developing a medical chatbot dedicated to radiotherapy education, emphasizing accuracy, reliability, privacy, ethics, and future innovations. By analyzing existing research, the framework evaluates chatbot performance and identifies challenges such as content accuracy, bias, and system integration. The findings highlight opportunities for advancements in natural language processing, personalized learning, and immersive technologies. When designed with a focus on ethical standards and reliability, large language model–based chatbots could significantly impact radiotherapy education and health care delivery, positioning them as valuable tools for future developments in medical education globally.",
+      "paperId": "1192e1968a26114ec854e2bb46ecbe4cbda8c238",
+      "title": "Mapping the Scaffolding of Metacognition and Learning by AI Tools in STEM Classrooms: A Bibliometric–Systematic Review Approach (2005–2025)",
+      "abstract": "This study comprehensively analyses how AI tools scaffold and share metacognitive processes, thereby facilitating students’ learning in STEM classrooms through a mixed-method research synthesis combining bibliometric analysis and systematic review. Using a convergent parallel mixed-methods design, the study draws on 135 peer-reviewed articles published between 2005 and 2025 to map publication trends, author and journal productivity, keyword patterns, and theoretical frameworks. Data were retrieved from Scopus and Web of Science using structured Boolean searches and analysed using Biblioshiny and VOSviewer. Guided by PRISMA 2020 protocols, 24 studies were selected for in-depth qualitative review. Findings show that while most research remains grounded in human-centred conceptualisations of metacognition, there are emerging indications of posthumanist framings, where AI systems are positioned as co-regulators of learning. Tools like learning analytics, intelligent tutoring systems, and generative AI platforms have shifted the discourse from individual reflection to system-level regulation and distributed cognition. The study is anchored in Flavell’s theory of metacognition, General Systems Theory, and posthumanist perspectives to interpret this evolution. Educational implications highlight the need to reconceptualise pedagogical roles, integrate AI literacy in teacher preparation, and prioritise ethical, reflective AI design. The review provides a structured synthesis of theoretical, empirical, and conceptual trends, offering insights into how human–machine collaboration is reshaping learning by scaffolding and co-regulating students’ metacognitive development in STEM education.",
       "authors": [
-        "J. Chow",
-        "Kay Li"
+        "Maria Tsakeni",
+        "S. C. Nwafor",
+        "M. Mosia"
       ],
-      "venue": "JMIR Cancer",
-      "published": "2025-02-18",
-      "url": "https://doi.org/10.2196/66633",
-      "query": "large language model education"
+      "venue": "Journal of Intelligence",
+      "published": "2025-11-01",
+      "url": "https://doi.org/10.3390/jintelligence13110148",
+      "query": "metacognition AI learning"
     },
     {
-      "paperId": "c53475a5b3c3de583e293d83600a9d33988f58b0",
-      "title": "A systematic literature review to implement large language model in higher education: issues and solutions",
-      "abstract": "Artificial intelligence-driven Chatbots, especially large language models (LLMs) like GPT-4, represent significant progress in digital education. These models excel in mimicking human-like text and transforming learning and teaching methods. This study examines the development, application, and impact of LLMs in education. It highlights their role in automating instructional tasks and promoting personalized learning experiences. Despite integration concerns and ethical debates, LLMs showcase the potential of AI to improve educational practices. Our research concludes that LLMs offer transformative opportunities for education. However, their incorporation requires careful ethical considerations, data privacy measures, and a balance between human educators and AI technologies. The findings suggest strategies for integrating LLMs into educational frameworks to enhance learning outcomes while preserving educational integrity.",
+      "paperId": "ad9cf63bfef0e3e3de1393b0f2b662f41a54b22e",
+      "title": "The cognitive mirror: a framework for AI-powered metacognition and self-regulated learning",
+      "abstract": "The dominant paradigm of generative artificial intelligence (AI) in education positions it as an omniscient oracle, a model that risks hindering genuine learning by fostering cognitive offloading.This study proposes a fundamental shift from “AI as Oracle” model to a “Cognitive Mirror” paradigm, which reconceptualizes AI as a teachable novice engineered to reflect the quality of a learner’s explanation. The core innovation is the repurposing of AI safety guardrails as didactic mechanisms to deliberately sculpt AI’s ignorance, creating a “pedagogically useful deficit.” This conceptual shift enables a detailed implementation of the “learning by teaching” principle.Within this paradigm, a framework driven by a Teaching Quality Index is introduced. This metric assesses the learner’s explanation and activates an instructional guidance level to modulate the AI’s responses, from feigning confusion to asking clarifying questions.Grounded in learning science principles, such as the Protégé Effect and Reflective Practice, this approach positions the AI as a metacognitive partner. It may support a shift from knowledge transfer to knowledge construction, and a re-orientation from answer correctness to explanation quality in the contexts we describe.By re-centering human agency, the “Cognitive Mirror” externalizes the learner’s thought processes, making their misconceptions objects of repair. This study discusses the implications on assessment, addresses critical risks, including algorithmic bias, and outlines a research agenda for a symbiotic human-AI coexistence that promotes effortful work at the heart of deep learning.",
       "authors": [
-        "S. Guizani",
-        "Tehseen Mazhar",
-        "Tariq Shahzad"
+        "Hayato Tomisu",
+        "Junya Ueda",
+        "Tsukasa Yamanaka"
       ],
-      "venue": "Discover Education",
-      "published": "2025-02-15",
-      "url": "https://doi.org/10.1007/s44217-025-00424-7",
-      "query": "large language model education"
+      "venue": "Frontiers in Education",
+      "published": "2025-10-09",
+      "url": "https://doi.org/10.3389/feduc.2025.1697554",
+      "query": "metacognition AI learning"
     },
     {
-      "paperId": "540184e537c5891db31b7e5c8252016b561d75a3",
-      "title": "Embracing the Future of Medical Education With Large Language Model–Based Virtual Patients: Scoping Review",
-      "abstract": "Background In recent years, large language models (LLMs) have experienced rapid development. LLM-based virtual patients have begun to gain attention, offering new opportunities for simulations in medical education. Objective This study aims to systematically analyze the current applications, research trends, and challenges of LLM-based virtual patients in medical education and to explore potential future directions for development. Methods This study adheres to the PRISMA-ScR (Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for Scoping Reviews) guidelines. Five databases (Web of Science Core Collection, PubMed, IEEE Xplore, Embase, and Scopus) were searched from January 1, 2018, to June 24, 2025, to identify studies related to the application of LLM-based virtual patients in medical education. A comprehensive analysis of LLM-based virtual patients from research design to application and evaluation was conducted. Results A total of 28 studies were included in this scoping review. Analysis revealed that 92.9% (26/28) of the studies were published in the past 2 years, indicating that LLM-based virtual patient research is still in its early stages. The research primarily focuses on medical training and spans a wide range of medical disciplines. When using LLMs, advanced technologies such as social robots, virtual reality, and mixed reality are used to present LLM-based virtual patients. Combining these technologies with various supplementary tools enhances the realism of LLM-based virtual patients and improves user interaction. The evaluation of LLM-based virtual patients mainly emphasizes user experience. However, evaluation methods lack standardization, and only 13% (3/23) of studies used validated tools in assessing LLM-based virtual patients, while only 21.7% (5/23) of studies objectively measured learning outcomes facilitated by LLM-based virtual patients. All included studies expressed a positive attitude toward LLM-based virtual patients; however, they overlook privacy and security considerations in practical applications. Conclusions LLM-based virtual patients hold significant innovation potential in medical education and are still in the early stages of development. They are primarily applied in medical training and show promise in communication skills training, although they cannot replace real-world interactions. Moreover, the heterogeneity of research designs, the absence of nonverbal cues in interactions, and concerns regarding privacy and security limit their broader implementation. Future research should focus on improving the reliability, realism, safety, and scientific efficacy of LLM-based virtual patients. Trial Registration Open Science Framework Registries 10.17605/OSF.IO/DMC9Q; https://osf.io/DMC9Q/overview",
+      "paperId": "5cc59cd8a20745bdcdb0221b6e35fffeec8ed8c7",
+      "title": "Generative AI tool use enhances academic achievement in sustainable education through shared metacognition and cognitive offloading among preservice teachers",
+      "abstract": "The integration of generative artificial intelligence tools in education has emerged as a transformative approach to enhancing learning outcomes, particularly in the context of sustainable development goals (SDG4). Therefore, the present study investigates the connection between generative artificial intelligence tool usage (GenAITU) and academic achievement (AA) in the context of SDG4. We assessed the mediating role of shared metacognition (SMC) and cognitive offloading (COL) in this relationship among preservice teachers (PSTs). The indicators, including performance expectancy (PE), effort expectancy (EE), facilitating conditions (FC), and use behavior (UB), are derived from adapting the Unified Theory of Acceptance and Use of Technology 2 (UTAUT2) for GenAITU. The authors surveyed 465 students from five universities in Wuhan, China, using a 7-point Likert scale through a time-lag design. Statistical analysis was performed through partial least squares structural equation modeling (PLS-SEM), to determine the relationship between variables. Findings indicated that two components of GenAITU, namely PE and UB, showed significant positive associations with AA, while the other two, EE and FC, did not show significant and positive relationships with AA. Results also showed that three dimensions of GenAITU, namely EE, FC, and UB have a positive and significant association with SMC while PE has a positive and significant connection with SMC. All four components of GenAITU like PE, EE, FC, and UB have positive and significant links with COL. SMC and COL have a positive and significant relationship with AA. Results also indicated that SMC mediated the connections between GenAITU (EE, FC, and UB) and AA. Outcomes also indicated that COL mediated the connections between GenAITU (PE, EE, FC, and UB) and AA. The current study shows that SMC and COL were strong mediators of the association between GenAITU and AA. The results of our study provide guidance to teachers, curriculum planners, and university management to successfully integrate GenAITU into the education for PSTs.",
       "authors": [
-        "Jian-Wen Zeng",
-        "Wen-Hao Qi",
-        "Shi-Ying Shen"
+        "Javed Iqbal",
+        "Zarqa Farooq Hashmi",
+        "M. Asghar"
       ],
-      "venue": "Journal of Medical Internet Research",
-      "published": "2025-11-13",
-      "url": "https://doi.org/10.2196/79091",
-      "query": "large language model education"
+      "venue": "Scientific Reports",
+      "published": "2025-05-13",
+      "url": "https://doi.org/10.1038/s41598-025-01676-x",
+      "query": "metacognition AI learning"
     },
     {
-      "paperId": "af58e3f48cb6bea97622454be8385108e0295d50",
-      "title": "Advancing AI in Higher Education: A Comparative Study of Large Language Model-Based Agents for Exam Question Generation, Improvement, and Evaluation",
-      "abstract": "The transformative capabilities of large language models (LLMs) are reshaping educational assessment and question design in higher education. This study proposes a systematic framework for leveraging LLMs to enhance question-centric tasks: aligning exam questions with course objectives, improving clarity and difficulty, and generating new items guided by learning goals. The research spans four university courses—two theory-focused and two application-focused—covering diverse cognitive levels according to Bloom’s taxonomy. A balanced dataset ensures representation of question categories and structures. Three LLM-based agents—VectorRAG, VectorGraphRAG, and a fine-tuned LLM—are developed and evaluated against a meta-evaluator, supervised by human experts, to assess alignment accuracy and explanation quality. Robust analytical methods, including mixed-effects modeling, yield actionable insights for integrating generative AI into university assessment processes. Beyond exam-specific applications, this methodology provides a foundational approach for the broader adoption of AI in post-secondary education, emphasizing fairness, contextual relevance, and collaboration. The findings offer a comprehensive framework for aligning AI-generated content with learning objectives, detailing effective integration strategies, and addressing challenges such as bias and contextual limitations. Overall, this work underscores the potential of generative AI to enhance educational assessment while identifying pathways for responsible implementation.",
+      "paperId": "e24ec2cbc33efb4466e961b082e19f85ed20370c",
+      "title": "Leveraging generative AI to foster metacognition and self-directed learning",
+      "abstract": "ABSTRACT With the ever-expanding amount of data, students increasingly find themselves needing to engage in self-directed learning to be successful. Students studying science, technology, engineering, and mathematics often struggle with self-directed learning and are often discouraged, leading to higher attrition within these disciplines. There is a lack of opportunities for students to develop and practice self-directed learning skills within traditional curricula. This research explored the ways in which a generative artificial intelligence model could be used to cultivate metacognition and promote readiness for self-directed learning among graduate students. By leveraging the relationship between metacognition and self-directed learning, with the customizability of the artificial intelligence model, we sought to facilitate conversations between students and the model to enhance metacognitive awareness and self-directed learning readiness. Using the Metacognition Awareness Inventory and Self-Directed Learning Instrument, we found that students improved significantly on both pre- and post-assessment comparisons. Students needed to interact with the model twice a week, for 10 minutes per session. Our findings demonstrate a novel application of generative artificial intelligence in supporting students’ personal development and expand our understanding of how artificial intelligence can be leveraged to generate a supportive process, rather than solely as a mechanism for generating answers or some other product.",
       "authors": [
-        "Vlatko Nikolovski",
-        "D. Trajanov",
-        "Ivan Chorbev"
+        "Brandon Lowry",
+        "S. McGrath",
+        "C. Eitel"
       ],
-      "venue": "Algorithms",
-      "published": "2025-03-04",
-      "url": "https://doi.org/10.3390/a18030144",
-      "query": "large language model education"
-    },
-    {
-      "paperId": "b4b2cc3c49e857d8c84b3fae2e2e84a83158718d",
-      "title": "Integrating social learning and experiential learning theories: a novel augmented reality approach to enhancing social skills in early childhood education",
-      "abstract": "Abstract This study examines the effectiveness of augmented reality (AR)-based learning in enhancing early childhood social skills through the integration of social learning theory and experiential learning theory. Using a quasi-experimental pre-test and post-test control group design, the research involved 30 children aged 5–6 years at Telkom Kindergarten, Makassar, Indonesia. The experimental group (n = 15) participated in AR-based storytelling activities designed to foster social skills, while the control group (n = 15) engaged in conventional learning activities. Statistical analysis showed that the AR intervention produced significantly greater effectiveness (N-Gain = 0.73) compared to conventional methods (N-Gain = 0.03). The experimental group demonstrated about 49% improvement across all social skills components, including teamwork, adjustment, interaction, self-control, empathy, discipline, and respect for others. The novelty of this research lies in combining observational learning with direct experiential engagement through AR, creating an effective environment for social skills development that surpasses single-framework approaches. These findings provide strong evidence that well-designed AR-based learning can transform early childhood education by addressing multiple aspects of social competence. The study highlights the potential of emerging technologies to support holistic child development when grounded in comprehensive theoretical foundations and implemented with child-centered pedagogical practices.",
-      "authors": [
-        "Herman",
-        "Herlina",
-        "Muhammad Hasan"
-      ],
-      "venue": "",
-      "published": "2025-12-31",
-      "url": "https://doi.org/10.1080/2331186X.2025.2556889",
-      "query": "augmented reality early education"
-    },
-    {
-      "paperId": "f12b683885aac263334340625aa41381ec35c359",
-      "title": "Augmented Reality in Biology Education: A Literature Review",
-      "abstract": "This systematic review summarises the latest research on the use of augmented reality (AR) in biology education at primary, secondary and tertiary levels. Searching Web of Science, Scopus and Google Scholar, we found 40 empirical studies published up until early 2024. For each study, we analysed biological content, technical features, learning practices and pedagogical impact. AR is most used in human anatomy, particularly in the circulatory and respiratory systems, but also in genetics, cell biology, virology, botany, ecology and molecular processes. Mobile devices dominate as a mediation platform, with marker-based tracking and either commercial apps or self-developed Unity/Vuforia solutions. Almost all studies embed AR in constructivist or inquiry-based pedagogies, and report improved motivation, engagement and conceptual understanding. Nevertheless, reporting on the technical details is inconsistent and the long-term effects are not yet sufficiently researched. AR should therefore be viewed as a pedagogical tool rather than a technological goal that requires careful instructional design and equitable access to ensure meaningful and sustainable learning.",
-      "authors": [
-        "K. Stanič",
-        "A. Špernjak"
-      ],
-      "venue": "Multimodal Technologies and Interaction",
-      "published": "2025-11-25",
-      "url": "https://doi.org/10.3390/mti9120117",
-      "query": "augmented reality early education"
-    },
-    {
-      "paperId": "14e920a21064bb7919a288ba25813544ee0d13c0",
-      "title": "The impact of augmented reality-assisted structured learning on environmental education for preschool children",
-      "abstract": "Environmental education in preschool plays a crucial role in achieving several of the United Nation’s Sustainable Development Goals (SDGs) by fostering young children’s early awareness, sustainable habits, and eco-conscious attitudes. However, implementing this education through traditional teaching methods is challenging due to the complexity of abstract concepts and a lack of the interactivity and engagement needed to meet the diverse needs of preschool children. This study proposed an Augmented Reality Mobile Game-Based Learning (ARM-GBL) approach with physical play to enhance preschool environmental education based on Mayer’s Selection-Organization-Integration (SOI) model. To examine the impact of ARM-GBL on preschool children’s socio-emotional collaboration and learning performance, a true experimental design was employed. Participants were randomly assigned to two groups: 13 in the ARM-GBL group and 14 in the Digital Game Based Learning (DGBL) group. Results showed that ARM-GBL significantly enhanced socio-emotional skills, such as teamwork and empathy, through collaborative and interactive loose parts play. Furthermore, the ARM-GBL group outperformed the DGBL group in learning performance, achieving better retention of environmental concepts and improved accuracy in tasks such as waste sorting. This research highlights the transformative potential of ARM-GBL by integrating AR technology with structured instructional frameworks and physical play. ARM-GBL effectively addresses both cognitive and socio-emotional developmental needs, offering an engaging and impactful approach to environmental education for preschool children.",
-      "authors": [
-        "A. Balcha",
-        "Hsiu-Ling Chen",
-        "Rakha Ramadhana A.B."
-      ],
-      "venue": "Education and Information Technologies : Official Journal of the IFIP technical committee on Education",
-      "published": "2025-09-24",
-      "url": "https://doi.org/10.1007/s10639-025-13737-9",
-      "query": "augmented reality early education"
-    },
-    {
-      "paperId": "62ec17e919e7b84d74fbad56565d67e5eaa2eba3",
-      "title": "The effect of Augmented Reality (AR) supported geometric shape learning on children’s visual perceptual development in early childhood education",
-      "abstract": "ABSTRACT This study examined the impact of an Augmented Reality (AR)-based virtual application on preschool children's visual perception development in geometric shape learning. A quasi-experimental research design was employed. The study sample consisted of 26 preschool children, aged 5–6, from a public school in Türkiye. The children in the experimental group engaged with AR-supported materials, allowing them to explore geometric shapes interactively and listen to their properties in a virtual environment. Each child participated individually in the learning application for 50–60 minutes. The Frostig Visual Perception Test was administered as both a pre-test and post-test. Results indicated that the AR-based learning application had a statistically significant positive effect on preschool children's visual perception development.",
-      "authors": [
-        "Özge Özel",
-        "Buse Hançer",
-        "Aylin Sop"
-      ],
-      "venue": "Interactive Learning Environments",
-      "published": "2025-04-18",
-      "url": "https://doi.org/10.1080/10494820.2025.2491627",
-      "query": "augmented reality early education"
-    },
-    {
-      "paperId": "f47d95cf1b7cebfa8a80a113ebae8138490820e1",
-      "title": "Exploring The Future of Early Childhood Education : Research Trends and Implementation of Augmented Reality",
-      "abstract": "This study aims to examine the research trends and implementation of Augmented Reality (AR) technology in improving various aspects of child development, the challenges of its implementation, and the direction of future research in the context of digital education for early childhood. This study uses the Systematic Literature Review (SLR) method, with a bibliometric mapping approach and content analysis. A total of 17 articles were selected from the Scopus and DOAJ database in the period 2019–2024 for further analysis. The research findings show that the use of AR significantly enhances the learning experience to be more interactive, contextual, and enjoyable for children. In addition, AR has proven effective in conveying abstract concepts visually and helping to reinforce practical values such as financial responsibility from an early age. However, challenges such as limited infrastructure, access to technology, uneven teacher training, and excessive dependence on technology are major obstacles to the widespread implementation of AR. The implications of this study highlight the importance of increasing technological support in educational institutions, developing AR applications that are aligned with the curriculum, and continuous teacher training. Thus, AR has great potential as an innovative medium in early childhood education, as long as it is balanced with the right implementation strategy.",
-      "authors": [
-        "Ni Made Citariani",
-        "K. Agustini",
-        "Gde Wawan Sudhata"
-      ],
-      "venue": "Jurnal Paedagogy",
-      "published": "2025-07-25",
-      "url": "https://doi.org/10.33394/jp.v12i3.15581",
-      "query": "augmented reality early education"
-    },
-    {
-      "paperId": "ebf303c049491827ba1d855efeb7b7b6d5b56806",
-      "title": "Guidance and counseling services on parenting patterns to improve executive function of children aged 7-12 years",
-      "abstract": "The objectives of this study were to (1) understand the parenting patterns used by parents for children aged 7-12 years in Bima city; (2) understand the guidance and counseling services used by parents for children aged 7-12 years in Bima city; (3) understand the condition of executive function of children aged 7-12 years in Bima city; (4) the relationship between guidance and counseling services with parenting patterns to improve executive function of children aged 7-12 years in Bima city. This type of research is descriptive quantitative research with a survey approach. The instrument used in this research is a questionnaire divided into several parts to measure variables related to parenting patterns, guidance and counseling services, and children's executive function. The collected data will be analyzed descriptively and inferentially using statistical tools. The results showed that democratic parenting with the highest percentage value of 39 percent can support the strengthening of children's executive functions, such as planning/prioritization, organization, time management, goal-directed persistence, flexibility, and metacognition. Guidance and counseling services on parenting patterns applied by parents have a significant relationship with children's executive functions. The calculation result of product moment correlation value is 0.351. Guidance and counseling services on parenting include directing and guiding, providing good examples, daily habituation, exemplary, empathy, and creating an open atmosphere with high scores and an average percentage of 11 percent. Thus, guidance and counseling services have great potential to support the development of children's executive function. Through structured programs and parental involvement in democratic parenting, children can be equipped with the necessary skills to face academic and social challenges and achieve their potential.",
-      "authors": [
-        "Nasution Nasution",
-        "Agrippina Wiraningtyas",
-        "Alya Nurmaya"
-      ],
-      "venue": "Edelweiss Applied Science and Technology",
-      "published": "2024-11-28",
-      "url": "https://doi.org/10.55214/25768484.v8i6.3369",
-      "query": "executive function technology children"
-    },
-    {
-      "paperId": "81f27152765ddbf28a0c9e3e9e22b5af64e4fe41",
-      "title": "The effect of brain training video games on improving visuospatial working memory and executive function in children with dyscalculia",
-      "abstract": "Abstract The aim was to investigate the effect of brain training video games on improving visuospatial working memory and executive function in children with dyscalculia. This study employed a quasi-experimental, within-subjects design. Pre- post- and follow up test scores on visuospatial working memory and executive function were used. Sixty children from a primary education public school in Taif were selected. This study employed simple random method for selecting participants. Children assigned to the experimental group completed 18, 30 ms training sessions at the technology room in the presence of the researcher over a period of six weeks. The analyses were conducted using SPSS by performing a repeated-measures analysis of variance with a between-group factor and a with-group factor (pretest and posttest). Scheffé’s post hoc test was also applied. The training helped the intervention group gain better scores in visuospatial working memory and executive function in post test compared to control one. There were significant differences in visuospatial working memory and executive function across different measurements(pre-post-and follow up).",
-      "authors": [
-        "Malik M. Alrefaei"
-      ],
-      "venue": "Applied neuropsychology. Child",
-      "published": "2024-06-30",
-      "url": "https://doi.org/10.1080/21622965.2024.2362782",
-      "query": "executive function technology children"
-    },
-    {
-      "paperId": "9c95c38f03ea75ca7b2c37a7747baa7e67464113",
-      "title": "Leveraging Technology to Make Parent Training More Accessible: Randomized Trial of In-person Versus Online Executive Function Training for Parents of Autistic Children",
-      "abstract": "This randomized trial compared the first online parent training program for an evidence-supported executive function intervention for autism to in-person parent training with the same dose and content. Parents of autistic children (8–12 years-old; Full Scale IQ above 70) were randomized to in-person (n = 51) or online (n = 46) training. Training acceptability and feasibility were rated highly by parents, without significant differences between groups. The completion rate was lower for parents in the online versus the in-person training condition, but neither the total time spent with training materials, nor parent and child outcomes differed by condition. Parents reported that training resulted in a reduction in caregiver strain (Cohen’s d = 0.66) and modest improvements in child flexibility, emotional control and global EF, but not planning and organization. Dose of parent training had a significant positive effect on child planning and organization problems. These findings did not support the hypothesized superiority of online to in-person training, but they did indicate online is as effective as in-person training at helping parents learn to improve their autistic children’s EF abilities and reduce their own experience of parenting strain. Implications included increased access to training for parents who experience barriers to receiving in-person care. Trial Registration: clinicaltrials.gov Identifier: NCT02708069 Lay Abstract This study compared the first online parent training program for executive function intervention for autism to in-person parent training on the same content. Participants were parents of autistic children, who were between 8 and 12 years of age and did not have intellectual disability. Parents were randomized to the in-person (n = 51) or online (n = 46) training conditions. Both trainings were developed with stakeholder (parents and autistic people) guidance. In this trial, most parents reported that they liked both trainings and that they were able to implement what they learned with their children. Parents in both groups spent equivalent amounts of time (about 8 hours) with the training materials, but while 94% of parents in the in-person training attended both parent trainings, only 59% of parents in the online group completed all 10 online modules. Parents reported that it was difficult to stay motivated to complete the online trainings over the 10-week trial. Parent and child outcomes did not differ significantly between the groups. Overall, parents reported that the trainings resulted in a reduction in their own parenting strain and improvements in their child’s flexibility, emotional control, and global executive function, but not planning and organization. These findings indicated brief in-person and online training can help parents learn to support and improve their autistic children’s executive function abilities, reducing their own experience of parenting strain. The finding that the online training was equivalent to the in-person trainings is important because it is accessible to parents who encounter barriers to in-person care.",
-      "authors": [
-        "L. Kenworthy",
-        "D. Childress",
-        "A. Armour"
-      ],
-      "venue": "Autism",
-      "published": "2022-08-02",
-      "url": "https://doi.org/10.1177/13623613221111212",
-      "query": "executive function technology children"
-    },
-    {
-      "paperId": "dbd082bd5b81dcf8d6d289fb68a11bc64bc1c702",
-      "title": "Literature Review: Integration of Morning Dhikr and Mindfulness Parenting to Enhance Executive Function in Children with ADHD",
-      "abstract": "This research study seeks to investigate the impact of morning dhikr recitation on executive function, specifically regarding sustained attention and inhibitory control, as well as the influence of mindful parenting on children diagnosed with attention deficit hyperactivity disorder (ADHD). Parenting children with ADHD can provide significant emotional and behavioral challenges, often leading to increased stress, frustration, and fatigue. This research investigates sustained attention and inhibitory control during morning dhikr recitation and its impact on executive function. This study utilizes thematic analysis to identify relevant themes and discourse analysis to assess the importance of morning dhikr. The research synthesizes interdisciplinary insights from psychology, religious studies, and cultural wisdom traditions to clarify how spiritual foundations and indigenous contemplative practices may improve attentive, compassionate, and resilient parenting. The aim is for this literature evaluation to be employed consistently and thoroughly in both governmental and non-governmental ADHD treatment programs",
-      "authors": [
-        "Wilda Fasim Hasibuan",
-        "Kharisa Hasna Utami",
-        "Harri Santoso"
-      ],
-      "venue": "Proceeding ISETH (International Summit on Science, Technology, and Humanity)",
-      "published": "2026-02-05",
-      "url": "https://doi.org/10.23917/iseth.7126",
-      "query": "executive function technology children"
-    },
-    {
-      "paperId": "1644842447b7f9bf6f7603f97322626f6a9c5668",
-      "title": "372. Advancing brain health through neurofeedback: a randomized controlled study on children’s executive function using P300 event related potential",
-      "abstract": "Abstract Background Deficits in executive function are common among school-age children and affect academic performance, self-regulation, and long-term brain health. These challenges emphasize the importance of early, evidence-based, and non-invasive interventions that support optimal brain development. Neurofeedback is a non-invasive, technology-based therapy grounded in neuroplasticity that enables regulation of brain activity through real-time feedback. Previous studies indicate potential improvements in attention, working memory, and learning. These cognitive processes can be objectively assessed using Event-Related Potentials (ERP), particularly the P300 component. However, evidence from Indonesian pediatric populations remains limited. Aims & Objectives This study aimed to evaluate the effectiveness of neurofeedback therapy in enhancing children’s executive function by examining changes in P300 parameters and executive function scores before and after intervention, as well as by comparing outcomes between intervention and control groups. Method A randomized controlled pretest–posttest design was employed. Ten students aged 10–12 years from an elementary school in West Java, Indonesia, were randomly assigned to a neurofeedback intervention group or a control group. Executive function was evaluated before and after using ERP P300 elicited by an auditory oddball paradigm and the Indonesian Executive Function Instrument (AUFEI). Neurofeedback training was delivered using the Neurosoft system, providing real-time visual and auditory feedback with threshold frequencies set between 5.0 and 15.0 Hz using a vertical racing feedback mode. The AUFEI-P is an instrument designed to assess executive function in Indonesian children from the parents’ perspective. The intervention was conducted for 5 weeks with 10 training sessions. Data were analyzed using paired and independent tests with a significance level of 0.05. This study was approved by Research Ethics Committee of UPNVJ (No. 83/VI/2025/KEP), and written informed consent was obtained from parents or legal guardians prior to participation. Results Observable changes in Event-Related Potential (ERP) P300 parameters were observed following neurofeedback training. Before intervention, mean P300 latency was 356.0 ms in the intervention group and 353.6 ms in the control group. After intervention, latency decreased to 302.8 ms in the intervention group and 311.6 ms in the control group, indicating a greater reduction in the intervention group. However, paired t-test analyses showed no statistically significant pre–post changes in either the intervention (p = 0.122) or control group (p = 0.099). Independent t-tests also revealed no significant differences between groups at baseline (p = 0.922) or post-intervention (p = 0.829). The lack of statistical significance is likely due to the limited sample size and relatively short training duration, which reduced statistical power. Nevertheless, the larger reductions in P300 latency and amplitude in the intervention group suggest early neurophysiological responses to neurofeedback training. Discussion & Conclusions Although statistically non-significant, the observed trends in P300 modulation suggest early neurophysiological responses to neurofeedback training that may reflect improvements cognitive related to executive function. These findings provide preliminary evidence supporting the potential role of neurofeedback in promoting children’s executive function and brain health. Further randomized controlled studies with larger sample sizes and longer intervention periods are warranted to confirm efficacy and strengthen the evidence base.",
-      "authors": [
-        "S. Y. Dewi",
-        "C. Fitratunisa",
-        "N. S. Irsyad"
-      ],
-      "venue": "International Journal of Neuropsychopharmacology",
-      "published": "2026-09-01",
-      "url": "https://doi.org/10.1093/ijnp/pyag040.271",
-      "query": "executive function technology children"
+      "venue": "Journal of Microbiology & Biology Education",
+      "published": "2025-11-26",
+      "url": "https://doi.org/10.1128/jmbe.00153-25",
+      "query": "metacognition AI learning"
     }
   ],
   "hot_topics": [
@@ -1181,13 +1049,11 @@
       "name": "增强现实与虚拟现实",
       "subtitle": "AR / VR in Early Education",
       "icon": "🥽",
-      "count": 72,
+      "count": 61,
       "keywords": [
         "AR",
         "immersive",
-        "virtual reality",
-        "mixed reality",
-        "augmented reality"
+        "virtual reality"
       ]
     },
     {
@@ -1195,12 +1061,12 @@
       "name": "家校技术整合",
       "subtitle": "Technology Integration at Home & School",
       "icon": "🏫",
-      "count": 34,
+      "count": 31,
       "keywords": [
-        "parent",
         "teacher",
-        "school",
         "classroom",
+        "school",
+        "parent",
         "family"
       ]
     },
@@ -1209,13 +1075,13 @@
       "name": "AI工具与教育应用",
       "subtitle": "AI Tools in Education",
       "icon": "🤖",
-      "count": 23,
+      "count": 25,
       "keywords": [
-        "ChatGPT",
-        "GPT",
+        "generative AI",
+        "artificial intelligence",
+        "deep learning",
         "LLM",
-        "large language model",
-        "artificial intelligence"
+        "large language model"
       ]
     },
     {
@@ -1225,11 +1091,24 @@
       "icon": "🧠",
       "count": 13,
       "keywords": [
-        "attention",
-        "executive function",
         "metacognition",
-        "working memory",
-        "self-regulation"
+        "cognitive development",
+        "executive function",
+        "attention",
+        "working memory"
+      ]
+    },
+    {
+      "id": "computational",
+      "name": "计算思维与编程教育",
+      "subtitle": "Computational Thinking & Coding",
+      "icon": "💻",
+      "count": 10,
+      "keywords": [
+        "algorithm",
+        "coding",
+        "computational thinking",
+        "programming"
       ]
     },
     {
@@ -1237,9 +1116,8 @@
       "name": "社会情感发展",
       "subtitle": "Social-Emotional Development",
       "icon": "❤️",
-      "count": 13,
+      "count": 8,
       "keywords": [
-        "empathy",
         "emotion",
         "wellbeing",
         "social development"
@@ -1250,26 +1128,13 @@
       "name": "游戏化与自适应学习",
       "subtitle": "Game-based & Adaptive Learning",
       "icon": "🎮",
-      "count": 12,
+      "count": 7,
       "keywords": [
         "personalized learning",
-        "game-based",
         "game",
         "play",
-        "gamification"
-      ]
-    },
-    {
-      "id": "computational",
-      "name": "计算思维与编程教育",
-      "subtitle": "Computational Thinking & Coding",
-      "icon": "💻",
-      "count": 9,
-      "keywords": [
-        "coding",
-        "computational thinking",
-        "algorithm",
-        "programming"
+        "gamification",
+        "game-based"
       ]
     },
     {
@@ -1277,22 +1142,12 @@
       "name": "机器人与智能交互代理",
       "subtitle": "Robots & Intelligent Interactive Agents",
       "icon": "💬",
-      "count": 7,
-      "keywords": [
-        "chatbot",
-        "robot",
-        "conversational agent"
-      ]
-    },
-    {
-      "id": "digital_media",
-      "name": "数字媒体与屏幕使用",
-      "subtitle": "Digital Media & Screen Time",
-      "icon": "📱",
       "count": 6,
       "keywords": [
-        "mobile",
-        "digital media"
+        "conversational agent",
+        "intelligent tutoring",
+        "chatbot",
+        "robot"
       ]
     },
     {
@@ -1300,10 +1155,21 @@
       "name": "早期读写与数学能力",
       "subtitle": "Early Literacy & Early Math",
       "icon": "📚",
-      "count": 4,
+      "count": 6,
       "keywords": [
         "writing",
         "reading"
+      ]
+    },
+    {
+      "id": "digital_media",
+      "name": "数字媒体与屏幕使用",
+      "subtitle": "Digital Media & Screen Time",
+      "icon": "📱",
+      "count": 3,
+      "keywords": [
+        "mobile",
+        "digital media"
       ]
     }
   ]
