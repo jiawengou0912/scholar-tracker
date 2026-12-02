@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 18:14 UTC",
+  "updated_at": "2026-12-02 23:29 UTC",
   "digest": null,
   "journal_papers": {
     "Computers & Education": [
@@ -18,18 +18,6 @@
         "venue": "Computers & Education"
       },
       {
-        "title": "Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.compedu.2026.105805",
-        "url": "https://doi.org/10.1016/j.compedu.2026.105805",
-        "authors": [
-          "Hüseyin Ateş"
-        ],
-        "published": "2027-3",
-        "journal": "Computers & Education",
-        "venue": "Computers & Education"
-      },
-      {
         "title": "Synergizing mind and machine: Unlocking the potential of generative AI with metacognitive scaffolding to optimize upper elementary student learning",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1016/j.compedu.2026.105792",
@@ -38,6 +26,18 @@
           "Miao Yue",
           "Morris Siu-Yung Jong",
           "Wenjiao Wang"
+        ],
+        "published": "2027-3",
+        "journal": "Computers & Education",
+        "venue": "Computers & Education"
+      },
+      {
+        "title": "Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.compedu.2026.105805",
+        "url": "https://doi.org/10.1016/j.compedu.2026.105805",
+        "authors": [
+          "Hüseyin Ateş"
         ],
         "published": "2027-3",
         "journal": "Computers & Education",
@@ -214,58 +214,56 @@
     ],
     "Journal of Computer Assisted Learning": [
       {
-        "title": "Examining the Effects of Motivating Language and Personalization in\n                    <scp>AI</scp>\n                    Voice‐Over Educational Videos: From a Social‐Psychological Perspective",
-        "abstract": "ABSTRACT\n                  \n                    Background\n                    The development of AI technology is transforming the production of videos. In particular, voice‐over video lectures can be easily produced with AI voice, which has been found to generate learning comparable to that of human voice. Further, verbal cues, which are social cues—critical factors impacting video‐based learning—expressed with words, can be readily implemented with AI voice. However, the influence of verbal cues in video lectures has been relatively underinvestigated, limiting the optimization of (AI) voice‐over educational videos.\n                  \n                  \n                    Objectives\n                    This study aims to explore the effects of motivating language and personalization, both of which are verbal cues—a common but underexplored type of social cues, on learning satisfaction, actual learning outcomes, perceived learning, and rapport in AI voice‐over video lectures.\n                  \n                  \n                    Methods\n                    A three (motivating language: autonomy‐supportive vs. controlling vs. neutral) × two (personalization: personalized vs. nonpersonalized) between‐subjects experiment was carried out among 182 university students.\n                  \n                  \n                    Results and Conclusions\n                    Motivating language impacted learning satisfaction, retention, perceived learning, and rapport, and the impacts on learning satisfaction and rapport varied with personalization; but collectively, autonomy‐supportive language was more effective than neutral language, whereas controlling language was ineffective, irrespective of personalization; besides, personalization showed benefits only under autonomy‐supportive language in rapport, and instead caused decreased learning satisfaction and rapport under neutral language. The findings have several theoretical implications, including deepening knowledge about verbal cues, extending theories about effects of social cues in multimedia learning, and broadening understanding of motivating teaching. Practical implications for the design of AI voice‐over video lectures were discussed.",
-        "doi": "10.1002/jcal.70375",
-        "url": "https://doi.org/10.1002/jcal.70375",
+        "title": "Scaffolding or Offloading? A Meta‐Analysis of\n                    <scp>AI</scp>\n                    ‐Supported Learning and Students' Cognitive Load, Achievement, and Affective Outcomes",
+        "abstract": "ABSTRACT\n                  \n                    Background\n                    The integration of artificial intelligence (AI) technologies into education has sparked debate over whether these tools act as assistants that reduce cognitive load or as new sources that trigger anxiety and stress. The literature indicates that AI can serve both a ‘scaffolding’ and a ‘cognitive offloading’ function in learning processes, but that these effects vary depending on the context.\n                  \n                  \n                    Objectives\n                    This meta‐analysis aims to quantitatively examine the effects of AI‐supported learning interventions, including but not limited to generative AI, on students' cognitive (achievement and cognitive load) and affective (e.g., anxiety, emotions, motivation) outcomes, and to determine whether these effects vary by AI instructional role (scaffolding vs. offloading), educational level, outcome domain, and AI type (generative vs. non‐generative).\n                  \n                  \n                    Methods\n                    \n                      Web of Science, Scopus, ERIC, and IEEE Xplore were searched for English‐language, peer‐reviewed studies published between 2023 and 2026 (search last updated on 10 October 2026) that addressed cognitive load and compared an AI‐supported learning condition with a non‐AI comparison condition. Following PRISMA 2020, eight experimental or quasi‐experimental studies were included in the systematic review and seven (\n                      N\n                       = 742 students; 29 effect sizes) in the meta‐analysis. Effect sizes were re‐extracted from the full texts, harmonized so that positive values favour AI, and pooled with random‐effects models using one effect size per study selected by a predefined outcome hierarchy. Domain‐specific syntheses, a three‐level model with robust variance estimation, Hartung–Knapp adjustments, prediction intervals, sensitivity and influence analyses, and between‐group moderator tests were also conducted.\n                    \n                  \n                  \n                    Results\n                    \n                      The average effect of AI‐supported learning was positive and moderate (\n                      g\n                       = 0.70, 95% CI [0.10, 1.30]) but uncertain: it was not statistically significant with the Hartung–Knapp adjustment (\n                      p\n                       = 0.109), heterogeneity was high (\n                      I\n                      2\n                       = 93%), and the 95% prediction interval (−0.85 to 2.26) included negative effects. AI‐supported conditions were consistently associated with lower cognitive load (\n                      g\n                       = 0.47, 95% CI [0.23, 0.72],\n                      k\n                       = 5), whereas the effect on learning achievement was smaller and not statistically significant (\n                      g\n                       = 0.44, 95% CI [−0.01, 0.89],\n                      k\n                       = 6). Applications coded as scaffolding and offloading had nearly identical effects (\n                      g\n                       = 0.72 vs. 0.71; Q_between(1) = 0.00,\n                      p\n                       = 0.993). Educational level, AI type, and outcome domain could not be tested adequately because too few studies were available.\n                    \n                  \n                  \n                    Conclusions\n                    \n                      AI‐supported learning interventions that address cognitive load reduced students' reported cognitive load, but their benefits for achievement and affective outcomes remain uncertain and vary widely across settings.\n                      The data do not support the expectation that scaffolding‐oriented applications are more effective than offloading‐oriented ones. Larger, well‐reported controlled studies that measure cognitive load, achievement, and affective outcomes separately are needed.",
+        "doi": "10.1002/jcal.70388",
+        "url": "https://doi.org/10.1002/jcal.70388",
         "authors": [
-          "Yamei Zhang",
-          "Xiaojun Sun",
-          "Qingqing Ye"
+          "Ahmet Akkaya",
+          "Hakan Ulum",
+          "Ömer Gökhan Ulum"
         ],
-        "published": "2026-12",
+        "published": "2027-2",
         "journal": "Journal of Computer Assisted Learning",
         "venue": "Journal of Computer Assisted Learning"
       },
       {
-        "title": "Social Participatory Role Enactment in Asynchronous Discussion and Mobile Instant Messaging",
-        "abstract": "ABSTRACT\n                  \n                    Background\n                    Computer‐supported collaborative learning (CSCL) is widely used in higher education, yet participation remains uneven and discourse often stays at a low cognitive level. Asynchronous online discussion (AOD) and mobile instant messaging (MIM) are two common communication environments, but how social participatory roles are expressed through discourse across these environments remains unclear.\n                  \n                  \n                    Objectives\n                    This study examined conversational‐function and cognitive‐engagement profiles associated with social participatory roles in recorded AOD and MIM interactions.\n                  \n                  \n                    Methods\n                    Thirty first‐year undergraduates in eight groups completed two collaborative tasks using Blackboard forums (AOD) and Lark (MIM) in a counterbalanced cross‐over design. Social participatory roles were inferred via social network analysis; conversational functions were coded with the ASIMeC‐F scheme; and cognitive engagement was coded at four levels (operation, way‐finding, sense‐making, innovation). Data were analysed using paired role‐distribution comparisons, binary mixed‐effects logistic regression, descriptive role‐specific summaries, and epistemic network analysis (ENA).\n                  \n                  \n                    Results and Conclusions\n                    No difference in marginal role distributions was detected, although individual role transitions were common. Adjusted models associated AOD with a higher prevalence of Analysing and MIM with a higher prevalence of Respond and Commenting without elaboration. Role‐specific profiles illustrated different discourse patterns under similar role labels, while ENA described co‐occurrence patterns within the conversational‐function and cognitive‐engagement coding schemes. These findings inform a context‐sensitive account of role enactment and suggest role‐based scaffolding for further testing.",
-        "doi": "10.1002/jcal.70376",
-        "url": "https://doi.org/10.1002/jcal.70376",
+        "title": "Encouraging or Constraining? An Examination of Undergraduates' High‐Quality Questioning While Using\n                    <scp>GAI</scp>\n                    ‐Based Scaffolds in Knowledge Building",
+        "abstract": "ABSTRACT\n                  \n                    Background\n                    In knowledge building (KB), questioning plays a central role by initiating and supporting the development of higher‐order thinking. Despite growing interest in generative artificial intelligence (GAI) in education, limited research has examined how students develop high‐quality questions while using GAI‐based scaffolds during KB activities.\n                  \n                  \n                    Objective\n                    This study aims to examine undergraduates' high‐quality questioning while using GAI‐based scaffolds, with particular attention to question characteristics, differences in questions across stages, and the generation of higher‐order questions.\n                  \n                  \n                    Methods\n                    This study employed an exploratory case study design with 52 undergraduate students enrolled in a 15‐week Learning Sciences and Technology course. Participants engaged in three stages of KB activities supported by GAI‐based scaffolds. Data were analysed using descriptive statistics, significance testing, lag sequential analysis, and thematic analysis.\n                  \n                  \n                    Results\n                    Descriptive statistical analysis showed that the number of questions initially increased and subsequently declined, whereas question depth increased across the three stages. Significance tests further confirmed significant differences in questioning depth across stages. Lag sequential analysis revealed that students progressively shifted from surface‐ to higher‐order questioning, including analysis, evaluation, and creation. Thematic analysis revealed positive attitudes toward ease of use, usefulness, and intention to continue use.\n                  \n                  \n                    Conclusion\n                    The findings indicate that undergraduates developed high‐quality questions and higher‐order questioning practices while using GAI‐based scaffolds in KB environments. This study contributes to the emerging literature on AI‐supported inquiry and KB by providing empirical evidence of how high‐quality questioning develops over the course of sustained GAI‐supported KB activities. In practice, it offers guidance on designing and implementing GAI‐based scaffolds for sustained questioning, deeper inquiry, and more productive KB processes in higher education.",
+        "doi": "10.1002/jcal.70386",
+        "url": "https://doi.org/10.1002/jcal.70386",
         "authors": [
-          "Yanyan Sun",
-          "Jiaye Su",
-          "Chengjun Feng"
+          "Suping Yi",
+          "Mingyang Gao",
+          "Wayan Sintawati"
         ],
-        "published": "2026-12",
+        "published": "2027-2",
         "journal": "Journal of Computer Assisted Learning",
         "venue": "Journal of Computer Assisted Learning"
       },
       {
-        "title": "Research Trends of Artificial Intelligence‐Facilitated Computational Thinking in K‐12\n                    <scp>STEM</scp>\n                    : A Systematic Review Through the Lens of Activity Theory",
-        "abstract": "ABSTRACT\n                  \n                    Background\n                    With the rapid advancement of artificial intelligence (AI), research in the cross‐disciplinary field of science, technology, engineering, and mathematics (STEM) education has increasingly focused on how to leverage AI to foster computational thinking (CT) among K‐12 students, given that CT, recognized as a core 21st‐century competency, plays a pivotal role in cultivating students’ literacy and equipping them with the ability to tackle complex problems.\n                  \n                  \n                    Objective\n                    Grounded in activity theory, this study seeks to identify the key factors shaping K‐12 students’ CT development in AI‐enhanced STEM education. It systematically analyzes: (a) the subjects involved and the types and roles of AI tools employed, (b) the purposes, periods, and CT dimensions within the object, (c) the methods, strategies, and evaluation performance applied within rules, (d) the learning domains within communities and the interactions within the division of labor, and (e) the developmental trends in outcomes.\n                  \n                  \n                    Method\n                    This study employed the PRISMA framework to systematically review 57 SSCI journal publications published between 2017 and 2025. In addition, Epistemic Network Analysis (ENA) was utilized to examine the current state of CT evaluation.\n                  \n                  \n                    Results and Conclusions\n                    Findings indicate that: (1) the primary subjects of the studies were elementary school students; expert systems and robotics were the most prevalent types of AI, which were frequently employed as learning tools; (2) the primary objective was to evaluate the effectiveness of AI in CT–K12–STEM, with periods typically ranging from 2 to 6 months, focusing on conceptual knowledge and practical skills; (3) the rules focused on exploratory learning and gamification strategies, employing quantitative research methods; (4) communities spanned cross‐disciplinary domains, with division of labor tending towards mixed interaction types; and (5) outcomes focused on the learning cognitive perspective, encompassing aspects such as learning performance and problem solving. Based on the research results, practical recommendations are provided for educational researchers and policymakers.",
-        "doi": "10.1002/jcal.70365",
-        "url": "https://doi.org/10.1002/jcal.70365",
+        "title": "Empowering\n                    <scp>STEAM</scp>\n                    Education Through Artificial Intelligence: A Systematic Literature Review on Research Characteristics, Reported Learning Outcomes, and Limitations",
+        "abstract": "ABSTRACT\n                  \n                    Background\n                    The rapid popularization of artificial intelligence (AI) technology, particularly generative AI, has generated growing interest across education. STEAM (Science, Technology, Engineering, Arts and Mathematics) education, as an interdisciplinary educational method, has been widely recognized as an approach for developing creativity, critical thinking, and problem‐solving skills. However, the characteristics and reported learning outcomes of recent empirical studies remain insufficiently understood.\n                  \n                  \n                    Objectives\n                    This systematic review examined the publication trends, research characteristics, AI intervention types, reported learning outcomes and limitations of empirical studies on AI in STEAM education published between 2022 and May 2025.\n                  \n                  \n                    Methods\n                    A systematic literature review was conducted using five databases, including Web of Science, SpringerLink, IEEE Xplore, Scopus and Taylor &amp; Francis. Thirteen empirical studies meeting the eligibility criteria were included. Data were extracted and synthesized descriptively to identify research trends, methodological characteristics, AI applications, reported learning outcomes, and study limitations.\n                  \n                  \n                    Results\n                    \n                      The 13 included studies were conducted in Asia (\n                      n\n                       = 11, 84.6%), with quantitative research being the most frequently adopted design (\n                      n\n                       = 7, 53.8%). Higher education was represented in five studies (38.5%). AI‐enabled hardware (\n                      n\n                       = 6, 46.2%) and AI programming software (\n                      n\n                       = 3, 23.1%) were the most frequently represented intervention types, while generative AI tools were identified in only two studies (15.4%). Learning achievement and thinking skills were the most frequently reported learning outcomes. Limited sample sizes (\n                      n\n                       = 10, 76.9%) and insufficient long‐term evaluation (\n                      n\n                       = 7, 53.8%) were the most commonly reported limitations.\n                    \n                  \n                  \n                    Conclusions\n                    The findings reveal considerable variation in the characteristics of AI‐supported STEAM education research. Although favourable learning outcomes were frequently reported, the available evidence does not establish intervention effectiveness. Further research employing transparent reporting, appropriate comparison conditions, and longer follow‐up periods is needed to clarify the educational implications of AI integration into STEAM learning.",
+        "doi": "10.1002/jcal.70387",
+        "url": "https://doi.org/10.1002/jcal.70387",
         "authors": [
-          "Gang Yang",
-          "Huilin Zhang",
-          "Gwo‐Jen Hwang"
+          "Jiawei Wang",
+          "Shaorong Ji"
         ],
-        "published": "2026-12",
+        "published": "2027-2",
         "journal": "Journal of Computer Assisted Learning",
         "venue": "Journal of Computer Assisted Learning"
       },
       {
-        "title": "Enhancing Learning Performance in Primary School Students Through Real‐Time Versus Delayed Rewards During Pair Inquiry‐Based Visual Programming",
-        "abstract": "ABSTRACT\n                  \n                    Background\n                    Visual programming has experienced a remarkable surge in popularity recently. Real‐time and delayed rewards are two important incentive mechanisms in designing effective learning activities. However, the examination of their effects on students' learning performance remains limited. Additionally, the comparative analysis of these reward mechanisms in the context of learning visual programming has received insufficient attention.\n                  \n                  \n                    Objectives\n                    We aimed to address this research gap.\n                  \n                  \n                    Methods\n                    \n                      A quasi‐experimental study was conducted involving two classes. One class (\n                      n\n                       = 32) received real‐time rewards, while the other class (\n                      n\n                       = 40) received delayed rewards. The study employed independent samples\n                      t\n                      ‐tests to assess the effects of real‐time versus delayed rewards on students' learning performance and to identify differences between the groups. Additionally, semi‐structured interviews were conducted to gain insights into the underlying reasons behind the findings.\n                    \n                  \n                  \n                    Results\n                    The results showed that students in the real‐time reward group generally outperformed their counterparts in terms of intrinsic motivation, extrinsic motivation, flow experience and algorithmic thinking. However, only the differences in extrinsic motivation and algorithmic thinking were statistically significant.\n                  \n                  \n                    Conclusions\n                    The implications of this study are valuable for educators and researchers, providing insights into how to design and implement visual programming learning activities using diverse reward systems as incentive mechanisms. These findings can help enhance students' learning performance more efficiently.",
-        "doi": "10.1002/jcal.70372",
-        "url": "https://doi.org/10.1002/jcal.70372",
+        "title": "Perceived Expertise in Educational Videos: Implications for Learning and Self‐Regulation",
+        "abstract": "ABSTRACT\n                  \n                    Background\n                    Online learning environments often involve unfamiliar instructors, requiring learners to rely on social cues, such as perceived expertise of the instructor, to guide learning strategies. At the same time, these environments allow varying degrees of control, including opportunities to disengage from uncertain responses.\n                  \n                  \n                    Objectives\n                    This study aimed to examine (a) how perceived instructor expertise affects learning outcomes and metacognitive monitoring in video‐based instruction and (b) how perceived expertise interacts with the availability of an opt‐out (‘don't know’) option to influence learners' metacognitive control strategies.\n                  \n                  \n                    Methods\n                    \n                      Participants (\n                      N\n                       = 123, after exclusions) without prior knowledge on binary math were recruited via Prolific and randomly assigned to the experimental group, in a 2 × 2 between‐subjects design. Participants watched a video lecture on binary math by an instructor presented as having high expertise or low expertise, and then completed a problem‐solving task with confidence ratings, with or without an opt‐out option. Quantitative analyses examined the effect of perceived expertise and the opting‐out option on learning outcome, confidence, monitoring bias, time management and opting‐out behaviour, using ANOVAs.\n                    \n                  \n                  \n                    Results and Conclusions\n                    Participants in the high‐expertise framing condition performed worse than those in the low‐expertise framing condition. However, they were better at judging their own performance, spent less time per item and opted out more frequently. These findings suggest that perceptions of expertise influence not just what learners learn, but how they monitor and manage their learning process. The study underscores the need to consider social‐inferential processes in the design of online learning environments.",
+        "doi": "10.1002/jcal.70389",
+        "url": "https://doi.org/10.1002/jcal.70389",
         "authors": [
-          "Kaili Lu",
-          "Hao Zhang",
-          "Feng Pang"
+          "Yael Sidi",
+          "Shlomo Sadeh"
         ],
-        "published": "2026-12",
+        "published": "2027-2",
         "journal": "Journal of Computer Assisted Learning",
         "venue": "Journal of Computer Assisted Learning"
       }
@@ -411,6 +409,20 @@
     ],
     "Interactive Learning Environments": [
       {
+        "title": "Multiple sources of perceived support and self-reported artificial intelligence literacy among secondary school students: the roles of need satisfaction and autonomous motivation",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1080/10494820.2026.2764526",
+        "url": "https://doi.org/10.1080/10494820.2026.2764526",
+        "authors": [
+          "Di Zhang",
+          "Weitong Guo",
+          "Hongwu Yang"
+        ],
+        "published": "2026-12-2",
+        "journal": "Interactive Learning Environments",
+        "venue": "Interactive Learning Environments"
+      },
+      {
         "title": "The effects of an AI-integrated, technology-rich 5E instructional model on middle school students’ academic achievement, self-efficacy, and motivation",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1080/10494820.2026.2765313",
@@ -419,6 +431,19 @@
           "Fatih Şeker",
           "Muhammed Doğukan Balçin",
           "Çağrı Avan"
+        ],
+        "published": "2026-12-1",
+        "journal": "Interactive Learning Environments",
+        "venue": "Interactive Learning Environments"
+      },
+      {
+        "title": "How do self-regulation skills in AI-based learning shape pre-service teachers’ Intelligent-TPACK? A hybrid SEM–ANN approach",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1080/10494820.2026.2769922",
+        "url": "https://doi.org/10.1080/10494820.2026.2769922",
+        "authors": [
+          "Ismail Kuşci",
+          "Eyüp Yurt"
         ],
         "published": "2026-12-1",
         "journal": "Interactive Learning Environments",
@@ -449,34 +474,6 @@
           "Ali Raza"
         ],
         "published": "2026-11-26",
-        "journal": "Interactive Learning Environments",
-        "venue": "Interactive Learning Environments"
-      },
-      {
-        "title": "Generative AI-supported learning in vocational automotive education: effects on learning effectiveness, motivation, and multimodal communication competence",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10494820.2026.2767865",
-        "url": "https://doi.org/10.1080/10494820.2026.2767865",
-        "authors": [
-          "Cathy Weng",
-          "Kifle Kassaw",
-          "Chen Chia-le"
-        ],
-        "published": "2026-11-25",
-        "journal": "Interactive Learning Environments",
-        "venue": "Interactive Learning Environments"
-      },
-      {
-        "title": "An online classroom teaching evaluation method integrating the wisdom of domain experts with the intelligent capabilities of large language models",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10494820.2026.2754911",
-        "url": "https://doi.org/10.1080/10494820.2026.2754911",
-        "authors": [
-          "Jun Xiao",
-          "Mengting Liu",
-          "Feixiang Ge"
-        ],
-        "published": "2026-11-25",
         "journal": "Interactive Learning Environments",
         "venue": "Interactive Learning Environments"
       }
@@ -553,6 +550,33 @@
     ],
     "Education and Information Technologies": [
       {
+        "title": "Excessive internet use in lower primary grades: the role of school in prevention",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1007/s10639-026-14203-w",
+        "url": "https://doi.org/10.1007/s10639-026-14203-w",
+        "authors": [
+          "Marija Markovic",
+          "Dragana Pavlovic",
+          "Zorica Stanisavljevic Petrovic"
+        ],
+        "published": "2027-1",
+        "journal": "Education and Information Technologies",
+        "venue": "Education and Information Technologies"
+      },
+      {
+        "title": "Boosting comprehension, clarifying mental images, and reducing reading anxiety: the impact of AR storybooks on young readers",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1007/s10639-026-14198-4",
+        "url": "https://doi.org/10.1007/s10639-026-14198-4",
+        "authors": [
+          "Fatoş Akkaya",
+          "Mustafa Kocaarslan"
+        ],
+        "published": "2027-1",
+        "journal": "Education and Information Technologies",
+        "venue": "Education and Information Technologies"
+      },
+      {
         "title": "The effect of digital stories and interactive reading activities on problem solving and reading comprehension skills",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1007/s10639-026-14194-8",
@@ -591,37 +615,35 @@
         "published": "2027-1",
         "journal": "Education and Information Technologies",
         "venue": "Education and Information Technologies"
-      },
-      {
-        "title": "Innovative STEM-AI lesson design using reasoning-based AI and low-cost experimental kits in low-resource high schools: Teachers’ perception study",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1007/s10639-026-14193-9",
-        "url": "https://doi.org/10.1007/s10639-026-14193-9",
-        "authors": [
-          "René Flores-Godínez",
-          "Antonio Alarcón-Paredes",
-          "Iris Paola Guzmán-Guzmán"
-        ],
-        "published": "2027-1",
-        "journal": "Education and Information Technologies",
-        "venue": "Education and Information Technologies"
-      },
-      {
-        "title": "Researchers’ expectations of higher education teachers’ roles in AI-enhanced education by 2035",
-        "abstract": "Abstract\n                  \n                    Background\n                    The rapid adoption of artificial intelligence in higher education has outpaced governance, raising uncertainty about how academic teaching roles will change.\n                  \n                  \n                    Objective\n                    This study examines researchers’ expectations for how higher education teaching roles may evolve by 2035 amid the continued integration of artificial intelligence.\n                  \n                  \n                    Methods\n                    We conducted a global online survey of 538 authors of peer-reviewed articles on artificial intelligence and education. Participants rated 15 future-oriented statements on a 5-point agreement Likert scale.\n                  \n                  \n                    Results\n                    Respondents anticipated automation of routine teaching tasks, a limited likelihood of broad teacher replacement, and a shift toward facilitation and preparation of students for artificial intelligence-rich workplaces. They did not anticipate fully artificial intelligence-delivered instruction and flagged risks.\n                  \n                  \n                    Conclusion\n                    Respondents expect higher education to move toward human-artificial intelligence teams and a reconfigured, rather than replaced, teaching role by 2035, centered on guidance, feedback, ethics, and socio-emotional support. Such a transition may require institutions to redesign roles and evaluation systems to recognize mentoring, inclusion, and ethical judgment as core contributions of educators in artificial intelligence-enhanced learning environments.",
-        "doi": "10.1007/s10639-026-14200-z",
-        "url": "https://doi.org/10.1007/s10639-026-14200-z",
-        "authors": [
-          "Fabio Batista Mota",
-          "Luiza Amara Maciel Braga",
-          "Bernardo Pereira Cabral"
-        ],
-        "published": "2027-1",
-        "journal": "Education and Information Technologies",
-        "venue": "Education and Information Technologies"
       }
     ],
     "Journal of Educational Computing Research": [
+      {
+        "title": "Bridging the Existence-Impact Divide: Towards an Integrative Framework for AI Risk Perception in Higher Education",
+        "abstract": "As AI rapidly permeates global higher education, stakeholders’ perceptions of associated risks have become crucial for informed educational decision-making. This quantitative study aims to evaluate these perceptions using a structured survey methodology. However, current literature remains largely techno-centric, resulting in fragmented risk conceptualizations and a frequent conflation of risk probability with impact severity. Addressing these gaps, this study proposes an integrative, human-centered framework for AI educational risk perception, structured as a risk matrix and grounded in empirical survey data from Chinese higher education institutions. This framework classifies and prioritizes 12 core risk items across four educational dimensions. Findings reveal a potential “impact amplification effect” (where perceived severity exceeds probability) in teaching evaluation and an underestimated “gray rhino” risk (a latent, high-severity threat requiring caution) regarding the erosion of systematic knowledge construction. By supplementing empirical evidence, this study provides actionable guidance for educational AI developers, institutional policymakers, and educators to establish more precise and educational AI risk governance, supporting the balance between AI-enabled efficiency and the essence of education.",
+        "doi": "10.1177/07356331261513985",
+        "url": "https://doi.org/10.1177/07356331261513985",
+        "authors": [
+          "Wei Lin",
+          "Zheng Shen"
+        ],
+        "published": "2026-12-2",
+        "journal": "Journal of Educational Computing Research",
+        "venue": "Journal of Educational Computing Research"
+      },
+      {
+        "title": "Strategic Regulation and Learning-Opportunity Substitution in University Students’ GenAI Use: Why Frequency is Not Enough",
+        "abstract": "Use frequency alone may obscure how students organize learning with generative artificial intelligence (GenAI). This cross-sectional survey examined associations among AI-contextualized intrinsic and extrinsic motivational purposes, perceived GenAI capability, reported strategic regulation (SGR), learning-opportunity substitution (LOS), and self-reported critical-thinking strategy use in 452 undergraduates in China. Robust covariance-based structural equation modeling supported six distinguishable self-report factors. Intrinsic purpose was positively associated with SGR (β = .421) and negatively associated with LOS (β = −.393), whereas extrinsic purpose showed the reverse pattern (β = −.166 and .244). Perceived capability was positively associated with both SGR (β = .298) and LOS (β = .180), although the latter association emerged after motivational-purpose adjustment. Conditional on the predictor-side factors, SGR and LOS were associated with critical-thinking strategy use in opposite directions (β = .471 and −.157). Given the concurrent self-report design, the coefficients are associational and do not establish temporal or causal direction. The findings distinguish regulation of AI interaction from substitution of four learning opportunities and suggest that use frequency alone provides an incomplete account of students’ GenAI engagement.",
+        "doi": "10.1177/07356331261514769",
+        "url": "https://doi.org/10.1177/07356331261514769",
+        "authors": [
+          "Yi Xia",
+          "Hewen Wu"
+        ],
+        "published": "2026-12-2",
+        "journal": "Journal of Educational Computing Research",
+        "venue": "Journal of Educational Computing Research"
+      },
       {
         "title": "Transforming Diabetes Education: A Systematic Review of Innovative and Evolving Digital Technologies",
         "abstract": "Diabetes education is essential for clinical outcomes, yet conventional approaches remain constrained by limited scalability, personalization and sustained engagement. Existing reviews have examined individual technologies, with limited integration of pedagogical and behavioral perspectives. Following PRISMA guidelines, this systematic review synthesized 40 studies to comparatively evaluate Innovative and Evolving digital technologies for diabetes education. Three categories predominated: chatbots/conversational agents (58%), game-based learning (GBL; 25%) and extended reality (XR; 17%). XR supported immersive training and skill acquisition; GBL encompassed serious games and gamification for experiential learning and engagement; and chatbots ranged from rule-based systems for standardized information delivery to LLM-based systems offering flexible, potentially personalized interaction. Personalization involved educational adaptation, data integration and memory, while engagement strategies included game mechanics, anthropomorphic agents and accessible platforms. Methodological quality was assessed using the Mixed Methods Appraisal Tool (MMAT), with 85% of studies rated as high quality. However, clinical effectiveness evidence remains limited: 85% of studies were exploratory, descriptive, pilot, or quasi-experimental, whereas only 15% were randomized controlled trials, with few assessing long-term outcomes. Overall, evidence suggests benefits for knowledge, skills and short-term behaviors but highlights limited theoretical grounding, pedagogical depth and individualized adaptation.",
@@ -662,102 +684,72 @@
         "published": "2026-11-23",
         "journal": "Journal of Educational Computing Research",
         "venue": "Journal of Educational Computing Research"
-      },
-      {
-        "title": "Enhancing Students’ AI Prompt-Engineering Skills and Learning Effectiveness: An Integrated Perspective of AI Readiness and ARCS-Based Learning Motivation",
-        "abstract": "The use of generative artificial intelligence (AI) and its impact on management education in terms of transforming the development of both pedagogical theories and instructional design has drawn significant attention from educators. Prompt engineering has emerged as a critical skill in the era of applying generative AI (GAI) to educational settings. However, this issue is seldom specifically investigated in management education contexts. By taking the use of ChatGPT as a learning support tool in brand management courses as an example, this study investigates how students’ ARCS-based learning motivation and AI readiness may shape their AI prompt-engineering skills and overall learning effectiveness. A total of 196 validated responses acquired via a randomized experimental design utilizing a convenient sampling procedure were used for analysis by using the partial least squares technique. The findings indicate that students’ ARCS-based learning motivation significantly enhances their AI readiness and prompt-engineering skills, thereby increasing their learning effectiveness through interactive GAI-supported learning activities. The implications for both theory and practice are subsequently presented.",
-        "doi": "10.1177/07356331261508423",
-        "url": "https://doi.org/10.1177/07356331261508423",
-        "authors": [
-          "Ying-Lien Lin",
-          "Wei-Tsong Wang",
-          "Chieh Chen"
-        ],
-        "published": "2026-11-23",
-        "journal": "Journal of Educational Computing Research",
-        "venue": "Journal of Educational Computing Research"
-      },
-      {
-        "title": "Exploring Cognitive Synergy Framework on Computing Students Epistemic Agency in Robotics Education",
-        "abstract": "Generative AI can support robotics programming, but students must still evaluate suggestions and justify design decisions. This study examined changes in grit-related learning dispositions and patterns of epistemic activity during instruction using the Cognitive Synergy Framework (CSF). In a mixed-methods study across six West African universities, we randomly allocated 410 undergraduates to CSF-supported or comparison instruction. A categorical-time mixed-effects model analysed 848 Grit in Robotics Programming scores from 351 students across Weeks 11, 13, and 15. Epistemic network analysis examined coded actions from 30 collaborative groups. The reported GRP condition-by-time interaction was significant, Wald χ\n                    2\n                    (2) = 15.02,\n                    p\n                    &lt; .001. Relative to Week 11, estimated gains were 0.167 points greater under CSF at Week 13 (95% CI [0.059, 0.274]) and 0.213 points greater at Week 15 (95% CI [0.093, 0.333]). With a 0.20-point downward adjustment to imputed CSF scores at both follow-ups, the joint test yielded\n                    p\n                    = .103. Group-level network trajectories differed by condition (β = 0.09, 95% CI [0.03, 0.15],\n                    p\n                    = .004). Gains in independent epistemic agency remained untested. Future studies should match instructional support across conditions and assess individual reasoning, evaluative judgement, and knowledge construction on tasks completed without scaffolding.",
-        "doi": "10.1177/07356331261511181",
-        "url": "https://doi.org/10.1177/07356331261511181",
-        "authors": [
-          "Christian Basil Omeh",
-          "Elias Oupa Mashile"
-        ],
-        "published": "2026-11-21",
-        "journal": "Journal of Educational Computing Research",
-        "venue": "Journal of Educational Computing Research"
       }
     ],
     "International Journal of Human-Computer Interaction": [
       {
-        "title": "Evaluating Visual Encodings in Squarified Treemaps: Toward Effective Website Structure Navigation",
+        "title": "Designing for Shared Mental Model Calibration in Sustained Driver–Automation Collaboration",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2747614",
-        "url": "https://doi.org/10.1080/10447318.2026.2747614",
+        "doi": "10.1080/10447318.2026.2766832",
+        "url": "https://doi.org/10.1080/10447318.2026.2766832",
         "authors": [
-          "Azzah Alrebdi",
-          "Roy A. Ruddle"
+          "Fan Huang",
+          "Jinkun Wang",
+          "Jinxiang Wang"
         ],
-        "published": "2026-11-26",
+        "published": "2026-12-1",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Investigating the Effect of sEMG-Coupled Pseudo-Haptic Feedback on Perceptual Sensitivity in Virtual Reality",
+        "title": "Can Universal Design-Based Augmented Reality Enhance Online Learning? Effects on Academic Achievement and Acceptance Intentions",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2763155",
-        "url": "https://doi.org/10.1080/10447318.2026.2763155",
+        "doi": "10.1080/10447318.2026.2767414",
+        "url": "https://doi.org/10.1080/10447318.2026.2767414",
         "authors": [
-          "Chengbin Cui",
-          "Yingna Wang",
-          "Xian Wang"
+          "Yusuf Yildirim",
+          "Hakan Altinpulluk"
         ],
-        "published": "2026-11-26",
+        "published": "2026-12-1",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Am I Really Stressed? An Interpretive Study of How Personal Informatics Users Make Sense of Stress Scores",
+        "title": "Perceived Closeness to a Chatbot Is Enhanced by Reciprocal Self-Disclosure and Information Exchange",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2760683",
-        "url": "https://doi.org/10.1080/10447318.2026.2760683",
+        "doi": "10.1080/10447318.2026.2762418",
+        "url": "https://doi.org/10.1080/10447318.2026.2762418",
         "authors": [
-          "Armağan Karahanoğlu",
-          "Marit Bentvelzen",
-          "Merel Van Den Berg"
+          "Yu Min Megan Eng",
+          "Sylvia K. Harmon-Jones",
+          "Robert C. Brooks"
         ],
-        "published": "2026-11-26",
+        "published": "2026-12-1",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "When Sycophantic AI Appears Objective: A Cognitive Appraisal Account of AI-Assisted Research Judgment",
+        "title": "Beyond Points: Using Gamified Formative Assessment with Two Modes of Feedback to Enhance Online Engagement and English Grammar",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2764014",
-        "url": "https://doi.org/10.1080/10447318.2026.2764014",
+        "doi": "10.1080/10447318.2026.2767417",
+        "url": "https://doi.org/10.1080/10447318.2026.2767417",
         "authors": [
-          "Feng Zhang",
-          "Yi He",
-          "Yihui Chen"
+          "Musabah Al Breiki"
         ],
-        "published": "2026-11-26",
+        "published": "2026-12-1",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Collaborative Knowledge Production Dynamics in Online Encyclopedias: Empirical Evidence from Baidu Baike Using Panel Vector Autoregression",
+        "title": "Designing for Awe in Virtual Museums: An Exploratory Comparison of AI-, Nature-, and Artifact-Inspired Exemplars",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2758014",
-        "url": "https://doi.org/10.1080/10447318.2026.2758014",
+        "doi": "10.1080/10447318.2026.2767419",
+        "url": "https://doi.org/10.1080/10447318.2026.2767419",
         "authors": [
-          "Fengjun Liu",
-          "Na Zhao",
-          "Jiabin Qu"
+          "Daeshik Choi",
+          "Jaewan Park"
         ],
-        "published": "2026-11-26",
+        "published": "2026-12-1",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       }
@@ -973,74 +965,68 @@
   },
   "keyword_papers": [
     {
-      "paperId": "e9567e933934c4d12567a736d23fcd9008562c4e",
-      "title": "Beyond efficiency: Empirical insights on generative AI's impact on cognition, metacognition and epistemic agency in learning",
-      "abstract": "Generative AI (GenAI) promises to reshape education, yet, beyond gains in efficiency and scalability, crucial questions remain regarding its deeper cognitive, epistemic, socio‐emotional and ethical implications for learners. This special section collects emerging empirical evidence from diverse educational settings to examine how interactions with advanced GenAI systems—ranging from intelligent tutors and conversational agents to AI‐generated feedback providers—shape learners' cognitive engagement, epistemic agency, metacognitive regulation and emotional relationships with technology. While studies reveal evidence of positive effects in personalised guidance, collaborative inquiry and enhanced self‐reflection, findings also highlight risks such as diminished epistemic vigilance, superficial learning and emotional dependence on AI interlocutors. These insights advocate for an educational re‐imagining that actively experiments with novel AI technologies while continuously gathering and critically evaluating evidence—envisioning education not merely as a spectrum ranging from fully human‐ or AI‐led activities but also as genuinely collaborative endeavours that balance human intelligence and AI capabilities in meaningful and ethically grounded partnerships. Looking ahead, in this editorial, we propose an interdisciplinary research roadmap that urges deeper examination of the cognitive and neural consequences associated with sustained AI exposure, together with the development of comprehensive frameworks to cultivate AI literacy and evaluative judgement. It also encourages rigorous assessment of the long‐term ethical implications of increasingly blurred human‐AI boundaries. Ultimately, advancing education in GenAI‐infused contexts requires proactive engagement with these emerging complexities, so that teachers and learners not only survive in an AI‐infused future but also creatively, critically and ethically co‐author it.",
+      "paperId": "350cc5144179f49812a5fe80aae6aac8fdbe2e74",
+      "title": "Developmentally aligned AI: a framework for translating the science of child development into AI design",
+      "abstract": "What would it mean to design AI not for the average user, but for the child whose fingers still miss the screen, who forgets the instructions halfway through, and who greets the voice in the box as a friend? This paper proposes Developmentally Aligned Design (DAD) as a practical and ethical framework for building AI systems that meet children where they are—cognitively, socially, and emotionally. Building on the long-standing principle of developmentally appropriate practice in early childhood education, it theorises four principles of developmentally-aligned design: (1) perceptual fit (e.g., anonymised phoneme‑error tuning in early‑reading apps that respects toddlers’ speech‑production limits) (2) cognitive scaffolding (e.g. Zone‑of‑Proximal‑Development (ZPD) progressions that govern when a tutoring agent introduces harder tasks) (3) interface simplicity (e.g., storybook apps that cap menu depth and visual clutter to match preschoolers’ working‑memory span) and (4) relational integrity (e.g., conversational agents that introduce themselves with a developmentally clear disclaimer—“I’m a computer helper, not a real friend”). Through illustrative examples, it demonstrates how developmental science can serve as a validation layer on AI dataset curation, model fine‑tuning, and user experience choices. Adopting Developmentally Aligned Design can therefore sensitise AI systems to the distinct perceptual, cognitive, and socio‑emotional needs of young children; shift the responsibility of “proof of safety” from parents and early‑years practitioners to AI developers and vendors; and help the science of child development become a core intellectual engine of next‑generation AI innovation.",
       "authors": [
-        "Li-Xiang Yan",
-        "Viktoria Pammer-Schindler",
-        "Caitlin Mills"
+        "Nomisha Kurian"
       ],
-      "venue": "British Journal of Educational Technology",
-      "published": "2025-07-24",
-      "url": "https://doi.org/10.1111/bjet.70000",
-      "query": "metacognition AI learning"
+      "venue": "AI, Brain and Child",
+      "published": "2025-08-06",
+      "url": "https://doi.org/10.1007/s44436-025-00009-z",
+      "query": "AI child development"
     },
     {
-      "paperId": "1192e1968a26114ec854e2bb46ecbe4cbda8c238",
-      "title": "Mapping the Scaffolding of Metacognition and Learning by AI Tools in STEM Classrooms: A Bibliometric–Systematic Review Approach (2005–2025)",
-      "abstract": "This study comprehensively analyses how AI tools scaffold and share metacognitive processes, thereby facilitating students’ learning in STEM classrooms through a mixed-method research synthesis combining bibliometric analysis and systematic review. Using a convergent parallel mixed-methods design, the study draws on 135 peer-reviewed articles published between 2005 and 2025 to map publication trends, author and journal productivity, keyword patterns, and theoretical frameworks. Data were retrieved from Scopus and Web of Science using structured Boolean searches and analysed using Biblioshiny and VOSviewer. Guided by PRISMA 2020 protocols, 24 studies were selected for in-depth qualitative review. Findings show that while most research remains grounded in human-centred conceptualisations of metacognition, there are emerging indications of posthumanist framings, where AI systems are positioned as co-regulators of learning. Tools like learning analytics, intelligent tutoring systems, and generative AI platforms have shifted the discourse from individual reflection to system-level regulation and distributed cognition. The study is anchored in Flavell’s theory of metacognition, General Systems Theory, and posthumanist perspectives to interpret this evolution. Educational implications highlight the need to reconceptualise pedagogical roles, integrate AI literacy in teacher preparation, and prioritise ethical, reflective AI design. The review provides a structured synthesis of theoretical, empirical, and conceptual trends, offering insights into how human–machine collaboration is reshaping learning by scaffolding and co-regulating students’ metacognitive development in STEM education.",
+      "paperId": "da6d7f820c3bce984be69de74d09a7587126fb68",
+      "title": "The Future of Child Development in the AI Era. Cross-Disciplinary Perspectives Between AI and Child Development Experts",
+      "abstract": "This report explores the potential implications of rapidly integrating Artificial Intelligence (AI) applications into children's environments. The introduction of AI in our daily lives necessitates scrutiny considering the significant role of the environment in shaping cognition, socio-emotional skills, and behaviors, especially during the first 25 years of cerebral development. As AI becomes prevalent in educational and leisure activities, it will significantly modify the experiences of children and adolescents, presenting both challenges and opportunities for their developmental trajectories. This analysis was informed by consulting with 15 experts from pertinent disciplines (AI, product development, child development, and neurosciences), along with a comprehensive review of scientific literature on children development and child-technology interactions. Overall, AI experts anticipate that AI will transform leisure activities, revolutionize education, and redefine human-machine interactions. While AI offers substantial benefits in fostering interactive engagement, it also poses risks that require careful considerations, especially during sensitive developmental periods. The report advocates for proactive international collaboration across multiple disciplines and increased research into how technological innovations affect child development. Such efforts are crucial for designing a sustainable and ethical future for the next generation through specific child-centered regulations, and helping to educate all potential stakeholders (regulators, developers, parents and educators, children) about responsible AI use and its potential impacts on child development.",
       "authors": [
-        "Maria Tsakeni",
-        "S. C. Nwafor",
-        "M. Mosia"
+        "Mathilde Neugnot-Cerioli",
+        "Olga Muss Laurenty"
       ],
-      "venue": "Journal of Intelligence",
-      "published": "2025-11-01",
-      "url": "https://doi.org/10.3390/jintelligence13110148",
-      "query": "metacognition AI learning"
+      "venue": "arXiv.org",
+      "published": "2024-05-29",
+      "url": "https://doi.org/10.48550/arXiv.2405.19275",
+      "query": "AI child development"
     },
     {
-      "paperId": "ad9cf63bfef0e3e3de1393b0f2b662f41a54b22e",
-      "title": "The cognitive mirror: a framework for AI-powered metacognition and self-regulated learning",
-      "abstract": "The dominant paradigm of generative artificial intelligence (AI) in education positions it as an omniscient oracle, a model that risks hindering genuine learning by fostering cognitive offloading.This study proposes a fundamental shift from “AI as Oracle” model to a “Cognitive Mirror” paradigm, which reconceptualizes AI as a teachable novice engineered to reflect the quality of a learner’s explanation. The core innovation is the repurposing of AI safety guardrails as didactic mechanisms to deliberately sculpt AI’s ignorance, creating a “pedagogically useful deficit.” This conceptual shift enables a detailed implementation of the “learning by teaching” principle.Within this paradigm, a framework driven by a Teaching Quality Index is introduced. This metric assesses the learner’s explanation and activates an instructional guidance level to modulate the AI’s responses, from feigning confusion to asking clarifying questions.Grounded in learning science principles, such as the Protégé Effect and Reflective Practice, this approach positions the AI as a metacognitive partner. It may support a shift from knowledge transfer to knowledge construction, and a re-orientation from answer correctness to explanation quality in the contexts we describe.By re-centering human agency, the “Cognitive Mirror” externalizes the learner’s thought processes, making their misconceptions objects of repair. This study discusses the implications on assessment, addresses critical risks, including algorithmic bias, and outlines a research agenda for a symbiotic human-AI coexistence that promotes effortful work at the heart of deep learning.",
+      "paperId": "378c59359f151a0e68bd6b749abc1f14d886766d",
+      "title": "AI, Brain, and Child: navigating the intersection of artificial intelligence, neuroscience, and child development",
+      "abstract": "In an era marked by rapid advancements in artificial intelligence (AI) and cognitive neuroscience, the intersection of these fields holds transformative potential for child development and educational practices. This launch editorial introduces AI, Brain and Child (ABC), an open-access journal dedicated to exploring the dynamic interplay between AI, neuroscience, and child education. By fostering an interdisciplinary dialogue among educators, researchers, clinicians, and policymakers, ABC aims to examine the multifaceted roles of AI and neuroscience in shaping cognitive, social, and emotional growth among children. The journal seeks to democratize access to high-quality research, addressing both the beneficial applications and ethical challenges posed by AI and neuroscience technologies. Through this platform, ABC aspires to promote evidence-based practices, enhance educational outcomes, and tackle pressing developmental and educational issues. By welcoming diverse contributions—from empirical research to policy analysis—ABC endeavors to bridge the gaps between theory and practice, equipping stakeholders with the insights needed to navigate the complexities of educating children within a technologically enriched landscape. This new scholarly endeavor marks a new era of global community to partake in the crucial conversation surrounding the opportunities and responsibilities inherent in integrating AI and neuroscience into education.",
       "authors": [
-        "Hayato Tomisu",
-        "Junya Ueda",
-        "Tsukasa Yamanaka"
+        "P. Li",
+        "J. Lee"
       ],
-      "venue": "Frontiers in Education",
-      "published": "2025-10-09",
-      "url": "https://doi.org/10.3389/feduc.2025.1697554",
-      "query": "metacognition AI learning"
+      "venue": "AI, Brain and Child",
+      "published": "2025-03-11",
+      "url": "https://doi.org/10.1007/s44436-025-00004-4",
+      "query": "AI child development"
     },
     {
-      "paperId": "5cc59cd8a20745bdcdb0221b6e35fffeec8ed8c7",
-      "title": "Generative AI tool use enhances academic achievement in sustainable education through shared metacognition and cognitive offloading among preservice teachers",
-      "abstract": "The integration of generative artificial intelligence tools in education has emerged as a transformative approach to enhancing learning outcomes, particularly in the context of sustainable development goals (SDG4). Therefore, the present study investigates the connection between generative artificial intelligence tool usage (GenAITU) and academic achievement (AA) in the context of SDG4. We assessed the mediating role of shared metacognition (SMC) and cognitive offloading (COL) in this relationship among preservice teachers (PSTs). The indicators, including performance expectancy (PE), effort expectancy (EE), facilitating conditions (FC), and use behavior (UB), are derived from adapting the Unified Theory of Acceptance and Use of Technology 2 (UTAUT2) for GenAITU. The authors surveyed 465 students from five universities in Wuhan, China, using a 7-point Likert scale through a time-lag design. Statistical analysis was performed through partial least squares structural equation modeling (PLS-SEM), to determine the relationship between variables. Findings indicated that two components of GenAITU, namely PE and UB, showed significant positive associations with AA, while the other two, EE and FC, did not show significant and positive relationships with AA. Results also showed that three dimensions of GenAITU, namely EE, FC, and UB have a positive and significant association with SMC while PE has a positive and significant connection with SMC. All four components of GenAITU like PE, EE, FC, and UB have positive and significant links with COL. SMC and COL have a positive and significant relationship with AA. Results also indicated that SMC mediated the connections between GenAITU (EE, FC, and UB) and AA. Outcomes also indicated that COL mediated the connections between GenAITU (PE, EE, FC, and UB) and AA. The current study shows that SMC and COL were strong mediators of the association between GenAITU and AA. The results of our study provide guidance to teachers, curriculum planners, and university management to successfully integrate GenAITU into the education for PSTs.",
+      "paperId": "a0094342d67f6cd381e8955dcc1fc23def1c47c9",
+      "title": "AI-Driven Design of Emotionally Supportive Toys for Child Development: An Iterative Process",
+      "abstract": "Background Emotional support is critical for children's social skills and well-being. Children exposed to emotional support at an early age can foster resilience and interpersonal skills. As traditional support methods lack interactive and personalized engagement, innovative, technology-driven solutions are consequently developed. Objective This project aimed to develop an AI-driven “emotional mentor” embodied in a plush bear whose inherent characteristic is comfort and companionship. The goal was to create a visually appealing and emotionally supportive tool that encourages children to recognize and express their feelings through gentle interaction. The design specifically targets children aged 3-11, a critical period of emotional development defined by Freudian psychology. Method The project utilized AI visual generation models guided by precise prompts, following a systematic, iterative design process. Initial design concepts were generated by AI visual generation models with precise prompts. Early outputs were critically evaluated for inconsistencies, excessive detail, and unwanted features. After iterative updates, the prompts can finally output simplicity, warmth, and an inviting appearance. LoRA fine-tuning was used to balance function and aesthetics. Market research informed the incorporation of subtle “breathing” motion effects, and user perception testing also informed the design. Results The iterative design process yielded a prototype of an emotionally supportive plush toy with refined visual aesthetics and glowing interactive features. The AI-assisted design facilitated the exploration of a range of design concepts and the systematic improvement of the toy's visual and interactive elements. Conclusion This study presents a detailed, AI-assisted iterative approach to designing an emotionally supportive plush toy. The design process and interactive visual features are the core. Future work may explore additional functionalities to further enhance the system's emotional support capabilities.",
       "authors": [
-        "Javed Iqbal",
-        "Zarqa Farooq Hashmi",
-        "M. Asghar"
+        "Xinwei Guan",
+        "Deng-Kai Chen",
+        "Sui-Huai Yu"
       ],
-      "venue": "Scientific Reports",
-      "published": "2025-05-13",
-      "url": "https://doi.org/10.1038/s41598-025-01676-x",
-      "query": "metacognition AI learning"
+      "venue": "",
+      "published": "2025-04-25",
+      "url": "https://doi.org/10.1145/3744367.3744393",
+      "query": "AI child development"
     },
     {
-      "paperId": "e24ec2cbc33efb4466e961b082e19f85ed20370c",
-      "title": "Leveraging generative AI to foster metacognition and self-directed learning",
-      "abstract": "ABSTRACT With the ever-expanding amount of data, students increasingly find themselves needing to engage in self-directed learning to be successful. Students studying science, technology, engineering, and mathematics often struggle with self-directed learning and are often discouraged, leading to higher attrition within these disciplines. There is a lack of opportunities for students to develop and practice self-directed learning skills within traditional curricula. This research explored the ways in which a generative artificial intelligence model could be used to cultivate metacognition and promote readiness for self-directed learning among graduate students. By leveraging the relationship between metacognition and self-directed learning, with the customizability of the artificial intelligence model, we sought to facilitate conversations between students and the model to enhance metacognitive awareness and self-directed learning readiness. Using the Metacognition Awareness Inventory and Self-Directed Learning Instrument, we found that students improved significantly on both pre- and post-assessment comparisons. Students needed to interact with the model twice a week, for 10 minutes per session. Our findings demonstrate a novel application of generative artificial intelligence in supporting students’ personal development and expand our understanding of how artificial intelligence can be leveraged to generate a supportive process, rather than solely as a mechanism for generating answers or some other product.",
+      "paperId": "6e0feaafb805a0b8245333e393068327b565895f",
+      "title": "AI, Parenting, and Child Development.",
+      "abstract": "Abstract not available.",
       "authors": [
-        "Brandon Lowry",
-        "S. McGrath",
-        "C. Eitel"
+        "J. Radesky"
       ],
-      "venue": "Journal of Microbiology & Biology Education",
-      "published": "2025-11-26",
-      "url": "https://doi.org/10.1128/jmbe.00153-25",
-      "query": "metacognition AI learning"
+      "venue": "Journal of Developmental and Behavioral Pediatrics",
+      "published": "2024-02-09",
+      "url": "https://doi.org/10.1097/DBP.0000000000001256",
+      "query": "AI child development"
     }
   ],
   "hot_topics": [
@@ -1049,11 +1035,11 @@
       "name": "增强现实与虚拟现实",
       "subtitle": "AR / VR in Early Education",
       "icon": "🥽",
-      "count": 61,
+      "count": 63,
       "keywords": [
         "AR",
         "immersive",
-        "virtual reality"
+        "augmented reality"
       ]
     },
     {
@@ -1061,12 +1047,12 @@
       "name": "家校技术整合",
       "subtitle": "Technology Integration at Home & School",
       "icon": "🏫",
-      "count": 31,
+      "count": 30,
       "keywords": [
+        "parent",
+        "school",
         "teacher",
         "classroom",
-        "school",
-        "parent",
         "family"
       ]
     },
@@ -1075,40 +1061,13 @@
       "name": "AI工具与教育应用",
       "subtitle": "AI Tools in Education",
       "icon": "🤖",
-      "count": 25,
+      "count": 21,
       "keywords": [
-        "generative AI",
         "artificial intelligence",
-        "deep learning",
+        "generative AI",
         "LLM",
-        "large language model"
-      ]
-    },
-    {
-      "id": "cognitive",
-      "name": "认知发展与学习科学",
-      "subtitle": "Cognitive Development & Learning Science",
-      "icon": "🧠",
-      "count": 13,
-      "keywords": [
-        "metacognition",
-        "cognitive development",
-        "executive function",
-        "attention",
-        "working memory"
-      ]
-    },
-    {
-      "id": "computational",
-      "name": "计算思维与编程教育",
-      "subtitle": "Computational Thinking & Coding",
-      "icon": "💻",
-      "count": 10,
-      "keywords": [
-        "algorithm",
-        "coding",
-        "computational thinking",
-        "programming"
+        "large language model",
+        "GPT"
       ]
     },
     {
@@ -1116,7 +1075,7 @@
       "name": "社会情感发展",
       "subtitle": "Social-Emotional Development",
       "icon": "❤️",
-      "count": 8,
+      "count": 11,
       "keywords": [
         "emotion",
         "wellbeing",
@@ -1124,30 +1083,31 @@
       ]
     },
     {
+      "id": "cognitive",
+      "name": "认知发展与学习科学",
+      "subtitle": "Cognitive Development & Learning Science",
+      "icon": "🧠",
+      "count": 9,
+      "keywords": [
+        "executive function",
+        "attention",
+        "cognitive load",
+        "self-regulation",
+        "working memory"
+      ]
+    },
+    {
       "id": "game_learning",
       "name": "游戏化与自适应学习",
       "subtitle": "Game-based & Adaptive Learning",
       "icon": "🎮",
-      "count": 7,
+      "count": 8,
       "keywords": [
+        "play",
         "personalized learning",
         "game",
-        "play",
-        "gamification",
-        "game-based"
-      ]
-    },
-    {
-      "id": "robots",
-      "name": "机器人与智能交互代理",
-      "subtitle": "Robots & Intelligent Interactive Agents",
-      "icon": "💬",
-      "count": 6,
-      "keywords": [
-        "conversational agent",
-        "intelligent tutoring",
-        "chatbot",
-        "robot"
+        "game-based",
+        "gamification"
       ]
     },
     {
@@ -1155,10 +1115,34 @@
       "name": "早期读写与数学能力",
       "subtitle": "Early Literacy & Early Math",
       "icon": "📚",
-      "count": 6,
+      "count": 8,
       "keywords": [
-        "writing",
-        "reading"
+        "reading",
+        "writing"
+      ]
+    },
+    {
+      "id": "computational",
+      "name": "计算思维与编程教育",
+      "subtitle": "Computational Thinking & Coding",
+      "icon": "💻",
+      "count": 5,
+      "keywords": [
+        "coding",
+        "computational thinking",
+        "algorithm",
+        "programming"
+      ]
+    },
+    {
+      "id": "robots",
+      "name": "机器人与智能交互代理",
+      "subtitle": "Robots & Intelligent Interactive Agents",
+      "icon": "💬",
+      "count": 4,
+      "keywords": [
+        "conversational agent",
+        "chatbot"
       ]
     },
     {
@@ -1166,10 +1150,10 @@
       "name": "数字媒体与屏幕使用",
       "subtitle": "Digital Media & Screen Time",
       "icon": "📱",
-      "count": 3,
+      "count": 2,
       "keywords": [
-        "mobile",
-        "digital media"
+        "digital media",
+        "mobile"
       ]
     }
   ]
