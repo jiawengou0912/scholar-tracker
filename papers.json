@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 09:35 UTC",
+  "updated_at": "2026-12-07 10:39 UTC",
   "digest": null,
   "journal_papers": {
     "Computers & Education": [
@@ -74,6 +74,19 @@
     ],
     "British Journal of Educational Technology": [
       {
+        "title": "Students' multimodal participation patterns in\n                    <scp>GenAI</scp>\n                    ‐assisted collaborative problem solving: A comparison of well‐structured and ill‐structured tasks",
+        "abstract": "Abstract\n                  GenAI‐assisted collaborative problem solving (CPS) is an emerging paradigm where students interact not only with each other but also with GenAI tools to solve a joint task. In such contexts, individual participation may differ depending on task nature—whether well‐structured with clear solutions or ill‐structured requiring problem definition and negotiation. Little is known about how participation patterns in GenAI‐assisted CPS differ between the two task types. Moreover, existing research often captures only limited facets of participation, failing to account for the full spectrum of cognitive, metacognitive, socio‐emotional, coordinative and solitary actions that constitute individual participation in CPS. To address this gap, this study draws on a multidimensional coding framework to systematically analyse individual participation across both well‐ and ill‐structured tasks. We collected multimodal process data—including dialogue, on‐screen activities and physical actions—from 36 undergraduate students working in 12 small groups on both tasks with GenAI tools. Using Heterogeneous Interaction Network Analysis (HINA) and Lag Sequential Analysis (LSA), we investigated the multimodal expression and sequential patterns of student participation. Results revealed distinct task‐specific patterns: the well‐structured task showed more cognitive participation focused on solution generation, predominantly expressed through dialogue. In contrast, the ill‐structured task presented significantly more metacognitive participation on evaluation and monitoring, while dialogue remained important; on‐screen and physical actions provided crucial insights for understanding participation. This study offers new theoretical insights into differences in multimodal expression and temporal patterns of individual participation between the two task types in GenAI‐assisted CPS. The findings highlight the importance of using multimodal data for understanding individual participation in collaboration, while providing task‐specific scaffolding strategies.\n                  \n                    \n                      \n                        Practitioner notes\n                      \n                      \n                        What is already known about this topic\n                        \n                          \n                            Student participation in collaborative problem solving (CPS) is theoretically multifaceted, covering cognitive, metacognitive, socio‐emotional, coordinative, solo‐active and passive dimensions.\n                          \n                          \n                            Generative Artificial Intelligence (GenAI) tools such as ChatGPT support students in generating ideas and provide on‐demand support, introducing new dynamics to CPS.\n                          \n                          \n                            Previous research has documented differences in participation between well‐structured and ill‐structured tasks in traditional CPS, but whether comparable differences appear in GenAI‐assisted contexts remains underexplored.\n                          \n                        \n                      \n                      \n                        What this paper adds\n                        \n                          \n                            This study analysed and compared students' multimodal participation based on dialogue, on‐screen activities and physical actions across well‐ and ill‐structured tasks in GenAI‐assisted CPS.\n                          \n                          \n                            The well‐structured task elicited more cognitive participation focused on solution generation, whereas the ill‐structured task led to significantly more metacognitive participation related to evaluation and monitoring.\n                          \n                          \n                            Cognitive participation in the well‐structured task was predominantly expressed through dialogue, while metacognitive participation in the ill‐structured task was expressed through on‐screen and physical actions alongside dialogue, highlighting the multimodal participation in GenAI‐assisted CPS.\n                          \n                        \n                      \n                      \n                        Implications for practice and/or policy\n                        \n                          \n                            Instructors are suggested to align GenAI scaffolding with task structure.\n                          \n                          \n                            The findings inform the educators and instructional designers to recognize that student participation in GenAI‐assisted learning is expressed through multiple modalities and design activities that capture and support this multimodal engagement.",
+        "doi": "10.1111/bjet.70104",
+        "url": "https://doi.org/10.1111/bjet.70104",
+        "authors": [
+          "Siyou Wu",
+          "Shihui Feng"
+        ],
+        "published": "2026-12-6",
+        "journal": "British Journal of Educational Technology",
+        "venue": "British Journal of Educational Technology"
+      },
+      {
         "title": "Analysing cognitive and social presences in a\n                    <scp>3D</scp>\n                    immersive learning environment: An intelligent multimodal learning analytics approach",
         "abstract": "Abstract\n                  Community of Inquiry (CoI) framework has been widely used to examine cognitive and social presences in online and collaborative learning, yet its manual coding and interpretation remain labour‐intensive, subjective and difficult to scale, particularly across multimodal environments. Recent advances in Generative AI (GenAI) provide new possibilities for automating and scaling the analytics of complex constructs. This study investigates how a GenAI‐powered intelligent multimodal learning analytics (iMMLA) approach can be adopted to analyse cognitive and social presences within a 3D collaborative, immersive and interactive learning platform. A collaborative project‐based science learning activity on ‘Rocket Launch Principles’ was conducted involving 136 university students. Data collection included multimodal chat, clickstream and whiteboard data. A multimodal CoI prompting design procedure was developed following an iterative writing, reviewing, validation, revision and testing workflow. Within the testing stage of the procedure, we implemented eight modality‐sensitive prompting strategies by systematically varying the inclusion of contextual information, few‐shot exemplars and explicit Chain‐of‐Thought (CoT) reasoning prompts. Results showed modality‐dependent patterns in GenAI‐supported coding performance. Agreement between GenAI and human coding was high for clickstream and whiteboard data with well‐defined CoI indicators but more variable for chat data. Few‐shot prompting improved reliability across modalities, whereas CoT mainly contributed to the visibility of GenAI‐generated reasoning. Findings suggest that the reliability of the iMMLA approach depends on modality and prompting strategies. This study extends CoI analytics into GenAI‐supported multimodal contexts and provides a scalable human‐in‐the‐loop methodological pipeline that supports coding efficiency and transparency.\n                  \n                    \n                      \n                        Practitioner notes\n                      \n                      \n                        What is already known about this topic\n                        \n                          \n                            The Community of Inquiry framework has been widely used to guide the analysis of collaborative learning processes, but manual coding is labour‐intensive and difficult to scale.\n                          \n                          \n                            Generative AI has demonstrated potential in automated analysis of dialogue data in educational contexts with substantial agreement to human coders.\n                          \n                          \n                            Multimodal learning analytics (MMLA) offers rich insights into collaborative learning processes, yet integrating heterogeneous data in collaborative environments introduces considerable analytic complexity and methodological challenges.\n                          \n                        \n                      \n                      \n                        What this paper adds\n                        \n                          \n                            This study developed a GenAI‐powered intelligent MMLA (iMMLA) approach as a human‐in‐the‐loop support tool for analysing cognitive and social presences through modality‐sensitive prompting strategies.\n                          \n                          \n                            Coding reliability varied by data modality, with clickstream and whiteboard data achieving more stable human–AI agreement than dialogue data.\n                          \n                          \n                            Few‐shot prompting improved reliability, contextual effects varied across modalities and Chain‐of‐Thought provided explicit reasoning steps for human inspection.\n                          \n                        \n                      \n                      \n                        Implications for practice and/or policy\n                        \n                          \n                            The iMMLA approach has the potential to enable scalable and timely detection of cognitive and social presences through multimodal data in collaborative learning environments.\n                          \n                          \n                            Educators should use the iMMLA approach as a human‐in‐the‐loop support tool rather than relying on fully automated coding, particularly for dialogue data where agreement with human coding is relatively low.\n                          \n                          \n                            High‐reliability modalities with well‐defined indicators, such as clickstream and whiteboard data, are more suitable for scalable analysis using the iMMLA approach.\n                          \n                          \n                            Coding strategies are recommended to adopt modality‐sensitive prompt design tailored to the characteristics of different data types.\n                          \n                          \n                            Educators should attend to transparency alongside accuracy when implementing Generative AI to analyse complex learning constructs in immersive collaborative learning environments.",
         "doi": "10.1111/bjet.70102",
@@ -125,20 +138,6 @@
           "Ros McLellan"
         ],
         "published": "2026-11-13",
-        "journal": "British Journal of Educational Technology",
-        "venue": "British Journal of Educational Technology"
-      },
-      {
-        "title": "The impact of an\n                    <scp>AI</scp>\n                    ‐driven multimodal teaching analytics dashboard on pre‐service teachers' reflective learning in microteaching",
-        "abstract": "Abstract\n                  \n                    Microteaching is a cornerstone of teacher education, enabling pre‐service teachers (PSTs) to rehearse, observe and refine instructional practices through structured reflection. Traditional video‐based review in microteaching is often time‐consuming and insufficiently analytical. Although learning analytics dashboards (LADs) can visualize teaching data to support reflection, many remain descriptive, offering limited insight into how behavioural evidence relates to pedagogical meaning. To address this gap, this study introduces iTeachBoard, an AI‐driven multimodal teaching analytics dashboard that integrates layered multimodal timeline visualization based on data‐storytelling design principle with LLM‐generated narrative feedback to support reflective learning in microteaching. A quasi‐experimental study (\n                    n\n                     = 53) compared iTeachBoard with a conventional visual analytics dashboard (VAD). Results revealed that iTeachBoard significantly enhanced PSTs' data interpretation, meaning construction and reflective writing depth. Participants perceived narrative‐style feedback as more trustworthy, explainable and pedagogically relevant. These findings suggest that LLM‐driven multimodal learning analytics can help bridge data visualization and pedagogical interpretation, thereby supporting PSTs' sense‐making, particularly data interpretation and meaning construction, as well as reflective writing depth in microteaching.\n                  \n                  \n                    \n                      \n                        Practitioner notes\n                      \n                      \n                        What is already known about this topic\n                        \n                          \n                            Microteaching offers pre‐service teachers (PSTs) valuable opportunities to rehearse lessons, receive feedback and reflect on their teaching. However, reflections often remain superficial due to limited feedback structure and lack of actionable guidance.\n                          \n                          \n                            Learning analytics dashboards (LADs) can visualize teaching behaviours, but most rely on descriptive metrics that lack interpretability and pedagogical relevance.\n                          \n                          \n                            Sense‐making and data‐storytelling design principles have been proposed to help PSTs connect learning data with pedagogical meaning, yet empirical validation in teacher education remains scarce.\n                          \n                        \n                      \n                      \n                        What this paper adds\n                        \n                          \n                            Introduces iTeachBoard, an AI‐driven multimodal LAD that integrates large language model (LLM)‐based narrative feedback with multimodal visualizations to support deep reflective learning in microteaching.\n                          \n                          \n                            Proposes the AI for Microteaching Multimodal Analytics Model (AI4MT), linking observable teaching behaviours to pedagogically meaningful reflective dimensions.\n                          \n                          \n                            Provides empirical evidence that narrative‐style feedback combined with multimodal visualization significantly improves PSTs' overall sense‐making, with significant gains in data interpretation and meaning construction, as well as reflective writing depth, compared with a conventional video analytics dashboard.\n                          \n                        \n                      \n                      \n                        Implications for practice and/or policy\n                        \n                          \n                            iTeachBoard can be implemented in teacher education and professional development to promote evidence‐based reflection, collaborative lesson analysis and continuous pedagogical improvement.\n                          \n                          \n                            The dashboard can enhance teachers' data literacy and AI literacy, fostering meaningful engagement with multimodal feedback for reflective growth.\n                          \n                          \n                            Institutions should develop policies ensuring ethical data use, privacy protection and transparency in AI‐supported reflective systems to promote responsible adoption in educational settings.",
-        "doi": "10.1111/bjet.70098",
-        "url": "https://doi.org/10.1111/bjet.70098",
-        "authors": [
-          "Ming Liu",
-          "Zhongming Wu",
-          "Haimin Dai"
-        ],
-        "published": "2026-11-6",
         "journal": "British Journal of Educational Technology",
         "venue": "British Journal of Educational Technology"
       }
@@ -520,6 +519,20 @@
         "venue": "Learning and Instruction"
       },
       {
+        "title": "Learners’ Emotion Regulation Strategies and Perceptions of Their Effectiveness to Influence Emotions and Perceived Performance During Team-Based Medical Simulations",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.learninstruc.2026.102516",
+        "url": "https://doi.org/10.1016/j.learninstruc.2026.102516",
+        "authors": [
+          "Keerat Grewal",
+          "Sayed Azher",
+          "Matthew Moreno"
+        ],
+        "published": "2027-4",
+        "journal": "Learning and Instruction",
+        "venue": "Learning and Instruction"
+      },
+      {
         "title": "Teachers' attitudes toward students' mistakes and students’ mathematical creativity: The mediating role of diagnostic skills in a multi-level model based on organizational creative theory",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1016/j.learninstruc.2026.102488",
@@ -532,21 +545,23 @@
         "published": "2027-2",
         "journal": "Learning and Instruction",
         "venue": "Learning and Instruction"
-      },
-      {
-        "title": "Prolonged participation AI-based mindfulness school programme in primary education: Implications for AI practices, schools and developers",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.learninstruc.2026.102481",
-        "url": "https://doi.org/10.1016/j.learninstruc.2026.102481",
-        "authors": [
-          "Sukran Ucus"
-        ],
-        "published": "2027-2",
-        "journal": "Learning and Instruction",
-        "venue": "Learning and Instruction"
       }
     ],
     "Education and Information Technologies": [
+      {
+        "title": "Effects of socially shared metacognitive intervention on cognitive processes: a multimodal data analysis across prior knowledge levels",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1007/s10639-026-14197-5",
+        "url": "https://doi.org/10.1007/s10639-026-14197-5",
+        "authors": [
+          "Ying Zhang",
+          "Xu Du",
+          "Jui-Long Hung"
+        ],
+        "published": "2027-1",
+        "journal": "Education and Information Technologies",
+        "venue": "Education and Information Technologies"
+      },
       {
         "title": "Enhancing pre-service teachers’ TPACK, teaching self-efficacy, and teaching presence through an ALACT-based immersive virtual reality approach",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
@@ -597,20 +612,6 @@
         "authors": [
           "Emma Edstrand",
           "Nina Bergdahl"
-        ],
-        "published": "2027-1",
-        "journal": "Education and Information Technologies",
-        "venue": "Education and Information Technologies"
-      },
-      {
-        "title": "Excessive internet use in lower primary grades: the role of school in prevention",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1007/s10639-026-14203-w",
-        "url": "https://doi.org/10.1007/s10639-026-14203-w",
-        "authors": [
-          "Marija Markovic",
-          "Dragana Pavlovic",
-          "Zorica Stanisavljevic Petrovic"
         ],
         "published": "2027-1",
         "journal": "Education and Information Technologies",
@@ -688,72 +689,70 @@
     ],
     "International Journal of Human-Computer Interaction": [
       {
-        "title": "Teaching Geometric Proof with Tech: Pitfalls and Possibilities",
+        "title": "REVELIO: Multimodal Task Load Estimation for Cross-Domain Generalization",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2763890",
-        "url": "https://doi.org/10.1080/10447318.2026.2763890",
+        "doi": "10.1080/10447318.2026.2766765",
+        "url": "https://doi.org/10.1080/10447318.2026.2766765",
         "authors": [
-          "Hwei-Shin Harriman",
-          "Wode Ni",
-          "Yuchen Jin"
+          "Maximilian P. Oppelt",
+          "Andreas Foltyn",
+          "Nadine R. Lang-Richter"
         ],
-        "published": "2026-12-4",
+        "published": "2026-12-7",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Improving Relational User Experience in Supportive Human–AI Conversations Through Metacognitively Inspired Periodic Self-Supervision",
+        "title": "Bridging Clinical Expert Knowledge and LLMs: A Human-AI Collaborative Framework for Cognitive Demand Profiling of Tabletop Games for Older Adults",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2742674",
-        "url": "https://doi.org/10.1080/10447318.2026.2742674",
+        "doi": "10.1080/10447318.2026.2771066",
+        "url": "https://doi.org/10.1080/10447318.2026.2771066",
         "authors": [
-          "Jingkai Lin",
-          "Xiaofen Xing",
-          "Lin Wang"
+          "Wenn-Chieh Tsai",
+          "Hsin-Chieh Lee",
+          "Hong-Sian Li"
         ],
-        "published": "2026-12-4",
+        "published": "2026-12-7",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Public Perceptions of Safety Around “Talking Drones” in Emergency Responses: Results of Field Trials",
+        "title": "Trust is Not Enough: Do Explanations Improve Appropriate Reliance on AI Advice? A Metric-Anchored Review and Meta-Analysis of RAIR and RSR",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2765068",
-        "url": "https://doi.org/10.1080/10447318.2026.2765068",
+        "doi": "10.1080/10447318.2026.2770976",
+        "url": "https://doi.org/10.1080/10447318.2026.2770976",
         "authors": [
-          "Eva Yiwei Wu",
-          "Mateusz Dolata",
-          "Gerhard Schwabe"
+          "Taehyun Ha"
         ],
-        "published": "2026-12-4",
+        "published": "2026-12-7",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "How Field of View and Virtual Visual Quality Influence Cybersickness and User Experience in Virtual Reality?: Evidence from a Multimodal Measurement Approach",
+        "title": "Negotiating with the Algorithm: Eliciting Design Requirements for AI-Assisted Physician Scheduling",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2770349",
-        "url": "https://doi.org/10.1080/10447318.2026.2770349",
+        "doi": "10.1080/10447318.2026.2770342",
+        "url": "https://doi.org/10.1080/10447318.2026.2770342",
         "authors": [
-          "Yang Long",
-          "Minghui Cai",
-          "Yujiang Li"
+          "Xizhen Zhou",
+          "Nazean Jomhari",
+          "Nik Daliana Nik Farid"
         ],
-        "published": "2026-12-4",
+        "published": "2026-12-7",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Effects of Pedestrian State and Lateral Distance on Discomfort During Encounters with Autonomous Mobile Robots",
+        "title": "I Use AI, But I Don’t Trust You To: Double Standards in Generative AI Usage in Collaboration",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2770283",
-        "url": "https://doi.org/10.1080/10447318.2026.2770283",
+        "doi": "10.1080/10447318.2026.2762419",
+        "url": "https://doi.org/10.1080/10447318.2026.2762419",
         "authors": [
-          "Suhwan Jung",
-          "Jaemin Jeong",
-          "Changqi Liu"
+          "Hui Li",
+          "Jie Gu",
+          "Jian Mou"
         ],
-        "published": "2026-12-4",
+        "published": "2026-12-6",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       }
@@ -968,139 +967,6 @@
   },
   "keyword_papers": [
     {
-      "paperId": "350cc5144179f49812a5fe80aae6aac8fdbe2e74",
-      "title": "Developmentally aligned AI: a framework for translating the science of child development into AI design",
-      "abstract": "What would it mean to design AI not for the average user, but for the child whose fingers still miss the screen, who forgets the instructions halfway through, and who greets the voice in the box as a friend? This paper proposes Developmentally Aligned Design (DAD) as a practical and ethical framework for building AI systems that meet children where they are—cognitively, socially, and emotionally. Building on the long-standing principle of developmentally appropriate practice in early childhood education, it theorises four principles of developmentally-aligned design: (1) perceptual fit (e.g., anonymised phoneme‑error tuning in early‑reading apps that respects toddlers’ speech‑production limits) (2) cognitive scaffolding (e.g. Zone‑of‑Proximal‑Development (ZPD) progressions that govern when a tutoring agent introduces harder tasks) (3) interface simplicity (e.g., storybook apps that cap menu depth and visual clutter to match preschoolers’ working‑memory span) and (4) relational integrity (e.g., conversational agents that introduce themselves with a developmentally clear disclaimer—“I’m a computer helper, not a real friend”). Through illustrative examples, it demonstrates how developmental science can serve as a validation layer on AI dataset curation, model fine‑tuning, and user experience choices. Adopting Developmentally Aligned Design can therefore sensitise AI systems to the distinct perceptual, cognitive, and socio‑emotional needs of young children; shift the responsibility of “proof of safety” from parents and early‑years practitioners to AI developers and vendors; and help the science of child development become a core intellectual engine of next‑generation AI innovation.",
-      "authors": [
-        "Nomisha Kurian"
-      ],
-      "venue": "AI, Brain and Child",
-      "published": "2025-08-06",
-      "url": "https://doi.org/10.1007/s44436-025-00009-z",
-      "query": "AI child development"
-    },
-    {
-      "paperId": "da6d7f820c3bce984be69de74d09a7587126fb68",
-      "title": "The Future of Child Development in the AI Era. Cross-Disciplinary Perspectives Between AI and Child Development Experts",
-      "abstract": "This report explores the potential implications of rapidly integrating Artificial Intelligence (AI) applications into children's environments. The introduction of AI in our daily lives necessitates scrutiny considering the significant role of the environment in shaping cognition, socio-emotional skills, and behaviors, especially during the first 25 years of cerebral development. As AI becomes prevalent in educational and leisure activities, it will significantly modify the experiences of children and adolescents, presenting both challenges and opportunities for their developmental trajectories. This analysis was informed by consulting with 15 experts from pertinent disciplines (AI, product development, child development, and neurosciences), along with a comprehensive review of scientific literature on children development and child-technology interactions. Overall, AI experts anticipate that AI will transform leisure activities, revolutionize education, and redefine human-machine interactions. While AI offers substantial benefits in fostering interactive engagement, it also poses risks that require careful considerations, especially during sensitive developmental periods. The report advocates for proactive international collaboration across multiple disciplines and increased research into how technological innovations affect child development. Such efforts are crucial for designing a sustainable and ethical future for the next generation through specific child-centered regulations, and helping to educate all potential stakeholders (regulators, developers, parents and educators, children) about responsible AI use and its potential impacts on child development.",
-      "authors": [
-        "Mathilde Neugnot-Cerioli",
-        "Olga Muss Laurenty"
-      ],
-      "venue": "arXiv.org",
-      "published": "2024-05-29",
-      "url": "https://doi.org/10.48550/arXiv.2405.19275",
-      "query": "AI child development"
-    },
-    {
-      "paperId": "378c59359f151a0e68bd6b749abc1f14d886766d",
-      "title": "AI, Brain, and Child: navigating the intersection of artificial intelligence, neuroscience, and child development",
-      "abstract": "In an era marked by rapid advancements in artificial intelligence (AI) and cognitive neuroscience, the intersection of these fields holds transformative potential for child development and educational practices. This launch editorial introduces AI, Brain and Child (ABC), an open-access journal dedicated to exploring the dynamic interplay between AI, neuroscience, and child education. By fostering an interdisciplinary dialogue among educators, researchers, clinicians, and policymakers, ABC aims to examine the multifaceted roles of AI and neuroscience in shaping cognitive, social, and emotional growth among children. The journal seeks to democratize access to high-quality research, addressing both the beneficial applications and ethical challenges posed by AI and neuroscience technologies. Through this platform, ABC aspires to promote evidence-based practices, enhance educational outcomes, and tackle pressing developmental and educational issues. By welcoming diverse contributions—from empirical research to policy analysis—ABC endeavors to bridge the gaps between theory and practice, equipping stakeholders with the insights needed to navigate the complexities of educating children within a technologically enriched landscape. This new scholarly endeavor marks a new era of global community to partake in the crucial conversation surrounding the opportunities and responsibilities inherent in integrating AI and neuroscience into education.",
-      "authors": [
-        "P. Li",
-        "J. Lee"
-      ],
-      "venue": "AI, Brain and Child",
-      "published": "2025-03-11",
-      "url": "https://doi.org/10.1007/s44436-025-00004-4",
-      "query": "AI child development"
-    },
-    {
-      "paperId": "a0094342d67f6cd381e8955dcc1fc23def1c47c9",
-      "title": "AI-Driven Design of Emotionally Supportive Toys for Child Development: An Iterative Process",
-      "abstract": "Background Emotional support is critical for children's social skills and well-being. Children exposed to emotional support at an early age can foster resilience and interpersonal skills. As traditional support methods lack interactive and personalized engagement, innovative, technology-driven solutions are consequently developed. Objective This project aimed to develop an AI-driven “emotional mentor” embodied in a plush bear whose inherent characteristic is comfort and companionship. The goal was to create a visually appealing and emotionally supportive tool that encourages children to recognize and express their feelings through gentle interaction. The design specifically targets children aged 3-11, a critical period of emotional development defined by Freudian psychology. Method The project utilized AI visual generation models guided by precise prompts, following a systematic, iterative design process. Initial design concepts were generated by AI visual generation models with precise prompts. Early outputs were critically evaluated for inconsistencies, excessive detail, and unwanted features. After iterative updates, the prompts can finally output simplicity, warmth, and an inviting appearance. LoRA fine-tuning was used to balance function and aesthetics. Market research informed the incorporation of subtle “breathing” motion effects, and user perception testing also informed the design. Results The iterative design process yielded a prototype of an emotionally supportive plush toy with refined visual aesthetics and glowing interactive features. The AI-assisted design facilitated the exploration of a range of design concepts and the systematic improvement of the toy's visual and interactive elements. Conclusion This study presents a detailed, AI-assisted iterative approach to designing an emotionally supportive plush toy. The design process and interactive visual features are the core. Future work may explore additional functionalities to further enhance the system's emotional support capabilities.",
-      "authors": [
-        "Xinwei Guan",
-        "Deng-Kai Chen",
-        "Sui-Huai Yu"
-      ],
-      "venue": "",
-      "published": "2025-04-25",
-      "url": "https://doi.org/10.1145/3744367.3744393",
-      "query": "AI child development"
-    },
-    {
-      "paperId": "6e0feaafb805a0b8245333e393068327b565895f",
-      "title": "AI, Parenting, and Child Development.",
-      "abstract": "Abstract not available.",
-      "authors": [
-        "J. Radesky"
-      ],
-      "venue": "Journal of Developmental and Behavioral Pediatrics",
-      "published": "2024-02-09",
-      "url": "https://doi.org/10.1097/DBP.0000000000001256",
-      "query": "AI child development"
-    },
-    {
-      "paperId": "34e66f7b0ed93d2b17dfab3f836bfc58f849c3f0",
-      "title": "Learning machine learning with young children: exploring informal settings in an African context",
-      "abstract": "ABSTRACT Background and context Researchers have been investigating ways to demystify machine learning for students from kindergarten to twelfth grade (K–12) levels. As little evidence can be found in the literature, there is a need for additional research to understand and facilitate the learning experience of children while also considering the African context. Objective The purpose of this study was to explore how young children teach and develop their understanding of machine learning based technologies in playful and informal settings. Method Using a qualitative methodological approach through fine-grained analysis of video recordings and interviews, we analysed how 18 children aged 3–13 years constructed their interactions with a machine-based technology (Google’s Teachable Machine). Findings This study provides empirical support for the claim that Google’s Teachable Machine contributes to the development of data literacy and conceptual understanding across K–12 irrespective of the learners’ backgrounds. The results also confirmed children’s ability to infer the relationship between their own expressions and the output of the machine learning-based tool, thus, identifying the input-output relationships in machine learning. In addition, this study opens a discussion around differentials in emerging technology use across different contexts through participatory learning. Implications The results provide a baseline for future research on the topic and preliminary evidence to discern how children learn about machine learning in the African K–12 context.",
-      "authors": [
-        "I. Sanusi",
-        "Kissinger Sunday",
-        "S. Oyelere"
-      ],
-      "venue": "Computer Science Education",
-      "published": "2023-02-07",
-      "url": "https://doi.org/10.1080/08993408.2023.2175559",
-      "query": "machine learning young children education"
-    },
-    {
-      "paperId": "07259677c65b24e523198fe572953a32d41c6701",
-      "title": "Clustering Young Children’s Coding Project Scores with Machine Learning",
-      "abstract": "Engaging children in making creative coding projects is a popular approach for young children to develop computational skills. Children learn to transform their ideas and knowledge into personally meaningful projects. However, the connection between children’s coding competencies and their created coding projects remains unclear. This study explored how ScratchJr coding projects created by first and second graders (n=75) differed and whether the project focuses varied by the children’s coding competencies. ScratchJr is a free downloadable tablet game for children ages 5-7 to create animated stories and games. Through unsupervised machine learning algorithms, this study grouped coding project concepts by Principal Component Analysis then classified students into four groups by K-means. The results showed that students across the four groups focused on creating different aspects of the ScratchJr projects. Moreover, the median coding competency score of each student group also differed significantly. This study implies that young children with varying levels of coding competency tend to focus on creating different aspects of ScratchJr projects. Findings from this study can help to inform curriculum designers and teachers on essential approaches for guiding children in creating their own coding projects.",
-      "authors": [
-        "Apittha Unahalekhaka",
-        "M. Bers"
-      ],
-      "venue": "IEEE Global Engineering Education Conference",
-      "published": "2022-03-28",
-      "url": "https://doi.org/10.1109/EDUCON52537.2022.9766579",
-      "query": "machine learning young children education"
-    },
-    {
-      "paperId": "9cfa16421e2e068ea93cc86281a5f010fd8b4c88",
-      "title": "Applying Machine Learning to Support Adults in Educating 0- to 36-Month-Old Children at Home: Theories and Experience from Vietnam",
-      "abstract": "This research presents the theoretical bases and practical experiences in Vietnam in applying machine learning to support adults in educating 0- to 36-month-old children at home. The paper also reports the findings of a scientific research project named “Researching and applying machine learning to support adults to educate young children aged 0-36 months in their families” at Vietnam National University, Hanoi. To be more specific, the authors have designed an AI-driven chatbot which acts as a babysitter to provide information and answer frequently-asked questions regarding at-home education of 0- to 36-month-old children following prevalent scripts or data. For simple questions the AI-driven babysitter chatbot will offer the answers on their own. For more complex ones, the chatbot will send them to teachers for solutions. During the process, the chatbot will do self-learning to enhance its ability to give more accurate and practical answers. Experiments show that the chatbot designed by the authors has successfully addressed limitations of the conventional counterparts. Additionally, it also provides accurate and reliable answers, as well as enhanced user experience thanks to trusted references and parents’ coordination in effective child education, ensuring quality and authenticity.",
-      "authors": [
-        "Chu Thi Hong Nhung",
-        "Giang Thị Hương Vũ",
-        "Dung Thi Phuong Nguyen"
-      ],
-      "venue": "Journal of Posthumanism",
-      "published": "2025-04-09",
-      "url": "https://doi.org/10.63332/joph.v5i3.705",
-      "query": "machine learning young children education"
-    },
-    {
-      "paperId": "712daa3cf5a39d0f3c729020934eb5876276ad48",
-      "title": "Learning machine learning with very young children: Who is teaching whom?",
-      "abstract": "Abstract While artificial intelligence and machine learning is becoming a commonplace feature of people’s everyday lives, so far few theoretical or empirical studies have focused on investigating it in K-12​ education. Drawing on the sociocultural theory of learning and participation, this case study explored how six very young children taught and explored Google’s Teachable Machine in nonschool settings. Through fine-grained analysis of video recordings and interviews with the children, the article illustrates the content and the process of teaching where 3–9 year old children were producing machine learning data sets and models as well as observing, exploring, and explaining their own interaction with machine learning systems. The results illustrate the quick-paced and embodied nature of the child-computer interaction that also supported children to reason about the relationship between their own bodily expressions and the output of an interactive ML-based tool. The article concludes with discussions on the emergent process of teaching and learning as well as on ways of promoting children’s participation and sense of agency in the age of machine learning.",
-      "authors": [
-        "Henriikka Vartiainen",
-        "M. Tedre",
-        "Teemu Valtonen"
-      ],
-      "venue": "Int. J. Child Comput. Interact.",
-      "published": "2020-09-01",
-      "url": "https://doi.org/10.1016/j.ijcci.2020.100182",
-      "query": "machine learning young children education"
-    },
-    {
-      "paperId": "df2a61bdd82a723bebe6ba5d095a13ddbebe8062",
-      "title": "Introducing Machine Learning Through a Multisensory Approach for Young People with Down Syndrome",
-      "abstract": "This paper presents an ongoing educational activity to introduce Machine Learning concepts to children and young people with Down Syndrome. In Brazil, the lack of a standard for Computer Science Education until 2022 led to disparities, with public schools often lacking resources. A 2022 regulation made Computing mandatory in K-12, aligning with the Brazilian National Common Curricular Base, which includes Artificial Intelligence-related competencies. In the Brazilian context, Computing is still not part of the school curriculum for most students without disabilities. Students with developmental disorders, such as Down Syndrome, have even less access to activities designed to teach computational skills in their learning environments. However, it is possible to observe that, when provided with technologies adapted to their needs, these students can learn and develop effectively. Therefore, this work proposes a multisensory unplugged activity tailored to introduce Machine Learning concepts to people with Down Syndrome. Given the multisensory approach, we expect to observe benefits beyond computational learning, promoting the development of fine motor skills through a playful and fun experience.",
-      "authors": [
-        "L. Aquini",
-        "J. Veiga",
-        "T. Primo"
-      ],
-      "venue": "Anais do XXXVI Simpósio Brasileiro de Informática na Educação (SBIE 2025)",
-      "published": "2025-11-24",
-      "url": "https://doi.org/10.5753/sbie.2025.12590",
-      "query": "machine learning young children education"
-    },
-    {
       "paperId": "7e4dfefcbacb639faa8a6fc8224ab7e0d7acf827",
       "title": "Investigating the higher education institutions’ guidelines and policies regarding the use of generative AI in teaching, learning, research, and administration",
       "abstract": "This study examined the guidelines issued by the top 50 U.S. universities regarding the use of Generative AI (GenAI) in academic and administrative activities. Employing a mixed methods approach, the research combined topic modeling, sentiment analysis, and qualitative thematic analysis to provide a comprehensive understanding of institutional responses to GenAI. Topic modeling identified four core topics: Integration of GenAI in Learning and Assessment, GenAI in Visual and Multimodal Media, Security and Ethical Considerations in GenAI, and GenAI in Academic Integrity. These themes were further explored through sentiment analysis, which revealed highly positive attitudes towards GenAI across all institution types, with significant differences between faculty and student-targeted guidelines. Qualitative thematic analysis corroborated these findings and provided deeper insights, revealing that 94% of universities had faculty guidelines emphasizing the importance of establishing and communicating course-specific GenAI policies. This analysis also highlighted recurring themes such as academic integrity and privacy concerns, which aligned with the security and ethical considerations identified in the topic modeling. The study highlights the rapid evolution of GenAI guidelines in higher education and the need for flexible, stakeholder-specific policies that address both the opportunities and challenges presented by this technology.",
@@ -1168,138 +1034,6 @@
       "published": "2025-08-05",
       "url": "https://doi.org/10.3390/app15158679",
       "query": "generative AI learning education"
-    },
-    {
-      "paperId": "e6373f71a3ea60b2f0c0e9e38f9b6d4217719c19",
-      "title": "The impact of educational robot R1 on the development of emotional intelligence in preschool-aged children",
-      "abstract": "The study investigates the impact of the educational robot R1 on the development of emotional intelligence in preschool-aged children. Employing a convergent mixed methods design with a quasi-experimental pre-test/post-test structure and elements of an embedded case study, the research was conducted in a kindergarten in Athens with 21 children aged 4 to 6 years, including both typically and atypically developing children. Quantitative data were collected through rating rubrics, evaluation sheets, and worksheets, while qualitative insights were obtained via semi-structured interviews and observation. The findings revealed a significant increase in children's emotional intelligence scores across four domains—recognition of emotions, expression of emotions, regulation of emotions, and social skills—following the interventions. Children demonstrated enhanced emotional vocabulary, self-awareness, management of emotions, and collaborative behaviors. The robot served as a socially engaging tool, promoting both affective learning and peer interaction. These results support the integration of educational robotics into early childhood education to foster emotional and social development in inclusive and diverse classroom environments.",
-      "authors": [
-        "Gregoria Mavrogianni",
-        "Chara Papoutsi",
-        "Konstantinos Skordoulis"
-      ],
-      "venue": "GSC Advanced Research and Reviews",
-      "published": "2025-07-30",
-      "url": "https://doi.org/10.30574/gscarr.2025.24.1.0188",
-      "query": "educational robot children preschool"
-    },
-    {
-      "paperId": "1f85242eef40b860dc772c551839c64f9805021c",
-      "title": "Object Recognition-Based Second Language Learning Educational Robot System for Chinese Preschool Children",
-      "abstract": "Research in psychology, pedagogy, and physiology has shown that learning a second language will be a great benefit to preschool children. Compared with adults, children have more advantages in learning, such as better pronunciation and intonation. However, because of children’s inattention, the effects of the second language education in many preschools are not ideal in China. To make children learn the second language effectively, it should be integrated into their daily lives and in line with their interests. In this paper, an educational robot system with object recognition technology is introduced, which aims to provide innovative second language learning services for preschool children in China. The proposed system combines object recognition and projection with English teaching and makes objects in daily life more interesting with projected animation to attract children’s attention. On the projection screen, children can interact with a robot by touch or movement and can easily trigger more interactive effects. To evaluate the effectiveness of the proposed system, we conducted an experiment, and the results showed that the system can improve the language learning efficiency for the Chinese preschool children by interacting with objects under proper guidance.",
-      "authors": [
-        "Qin Wu",
-        "Sirui Wang",
-        "Jiashuo Cao"
-      ],
-      "venue": "IEEE Access",
-      "published": "2019",
-      "url": "https://doi.org/10.1109/ACCESS.2018.2890438",
-      "query": "educational robot children preschool"
-    },
-    {
-      "paperId": "8f512823204abb6b2fa951f6210922118b682fbd",
-      "title": "The Impact of Educational Robotics on the Executive Functions of Preschool Children",
-      "abstract": "This quasi-experimental study examines the impact of an educational robotics program on the development of executive functions (EF) in preschool children in Morocco. Throughout the school year, 84 pupils from two schools in Rabat and Salé participated in a progressive program that combined unplugged activities with the exploration of the Bee-Bot robot. Five key dimensions (planning, working memory, cognitive flexibility, problem-solving, and collaboration) were assessed using a 22-indicator grid to measure the children’s progress in these areas. Data collection occurred over a seven-day period. Statistical analysis highlighted significant inter-dimensional correlations (0.533 ≤ r ≤ 0.931, p < 0.001), indicating a strong interdependence between the skills developed and higher mean scores for the early stages of the program (notably spatial planning and getting to grips with the Bee-Bot). Conversely, problem-solving and collaboration, although more demanding, appeared to be closely linked (r = 0.931), suggesting that the consolidation of individual problem-solving skills creates favorable conditions for mutual aid and collective work. These results confirm that the gradual, supervised integration of educational robotics can enhance executive functions in early childhood by engaging working memory, inhibitory control, and cognitive flexibility through structured, interactive activities. This study thus contributes to a better understanding of the potential of educational robotics in a non-Western context and lays the groundwork for future longitudinal and comparative research exploring how cultural and pedagogical factors influence early childhood learning outcomes.",
-      "authors": [
-        "Mountassir Zemzami",
-        "Majda Zbat"
-      ],
-      "venue": "Journal of Hunan University Natural Sciences",
-      "published": "2025-05-31",
-      "url": "https://doi.org/10.55463/issn.1674-2974.52.4.7",
-      "query": "educational robot children preschool"
-    },
-    {
-      "paperId": "8cfad96bdc417260bea5e5a7771fe1efe57f96d8",
-      "title": "Educators' perspectives on working with a humanoid robot in a French preschool class for autistic children",
-      "abstract": "Abstract not available.",
-      "authors": [
-        "P. Garnier",
-        "K. Martel",
-        "Julie Dachez"
-      ],
-      "venue": "Journal of Research in Special Educational Needs",
-      "published": "2023-01-06",
-      "url": "https://doi.org/10.1111/1471-3802.12588",
-      "query": "educational robot children preschool"
-    },
-    {
-      "paperId": "6cb24b8afd09742a74b5af2a25607ccf1db876ec",
-      "title": "The Impact of AI-based Smart Robot Education on the Sociality of Preschool Children Mediated by Creative Problem-solving and Linguistic Expression",
-      "abstract": "This research investigates the educational effectiveness of a smart robot program integrated with Artificial Intelligence (AI) on the sociality of preschool children, particularly focusing on the mediating roles of creative problem-solving and linguistic expression. As the Fourth Industrial Revolution reshapes the educational landscape, AI-driven media have emerged as a ‘Social catalyst’ that significantly accelerates early childhood development. This study employed a quantitative experimental design involving a large-scale sample of 300 preschool children (150 boys and 150 girls) aged 5 to 6 years from various kindergartens in Sejong City. The participants were divided into an experimental group (n=150) that engaged in a 12-week AI-based smart robot program and a control group (n=150) that followed a traditional curriculum. Data were collected through the Social Skills Rating System (SSRS), Torrance Tests of Creative Thinking (TTCT), and standardized linguistic assessments. The results demonstrate that the AI voice-interactive robot program significantly augmented children's sociality scores across all sub-factors. Notably, mediation analysis confirmed that linguistic expression acted as a more potent mediator (<i>b</i> =.45, <i>p</i> <.001) compared to creative problem-solving (<i>b</i> =.38, <i>p </i><.01), identifying vocal interaction as the primary driver of social development. Statistical analysis further revealed that these variables partially mediated the relationship between AI interaction and sociality. Furthermore, while both genders showed significant improvement, girls demonstrated higher engagement in emotional rapport via voice interaction, whereas boys exhibited greater gains in task-oriented problem-solving. This study concludes that pedagogically sound AI voice-interactive tools are effective for fostering social development in young learners. These findings provide practical implications for educators and media content developers to design immersive and interactive AI educational environments.",
-      "authors": [
-        "Hong Yun"
-      ],
-      "venue": "Humanities and Social Sciences",
-      "published": "2026-03-31",
-      "url": "https://doi.org/10.11648/j.hss.20261402.18",
-      "query": "educational robot children preschool"
-    },
-    {
-      "paperId": "697160c7052f890f464e65e3c2cbbc16ae4175fb",
-      "title": "Computational thinking: early childhood teachers’ and prospective teachers’ preconceptions and self-efficacy",
-      "abstract": "Computational thinking (CT) is considered a group of problem-solving skills that the next generations are expected to possess. The most efficient way to make them acquire these skills is to incorporate CT into K-12 education. To this end, various education programs have been designed to improve teachers’ and prospective teachers’ competence in CT. Such programs designing educational experiences based on teachers’ and prospective teachers’ preexisting opinions and self-efficacy perceptions about CT could achieve better results. Although the acquisition of CT skills has been suggested to start early on, these beliefs of early childhood teachers and prospective teachers have been underexplored. Therefore, this exploratory study aims to examine early childhood teachers’ and prospective teachers’ preconceptions and self-efficacy about CT. The study was conducted with 63 teachers and 78 prospective teachers in Turkey. Data were collected via an online survey in the spring of the 2020–2021 academic year. The preconceptions were assessed using a structured questionnaire, while the CT self-efficacy was measured with the Computational Thinking Scale. The findings showed similarities between teachers and prospective teachers in the preconceptions of CT. Both of them most strongly associated CT with logical thinking, problem-solving, using algorithms, coding/programming, doing mathematics, using technology in teaching, and using computers. Yet, teachers reported stronger associations between CT and logical thinking, using algorithms, and coding/programming. Furthermore, teachers’ self-efficacy perceptions in CT were significantly higher. The study findings provide some needed information to design professional development programs aiming to enhance CT practices in early education settings.",
-      "authors": [
-        "C. Avcı",
-        "Mine Nur Deniz"
-      ],
-      "venue": "Education and Information Technologies : Official Journal of the IFIP technical committee on Education",
-      "published": "2022-05-19",
-      "url": "https://doi.org/10.1007/s10639-022-11078-5",
-      "query": "computational thinking early childhood"
-    },
-    {
-      "paperId": "8a40a2cc2f97915a61436a136dc7c60cff08f4d3",
-      "title": "Integrating computational thinking in children aged 3 to 6: challenges and opportunities in early childhood education",
-      "abstract": "Computational thinking (CT) has emerged as a crucial skill in 21st-century education. Although most research has focused on education levels beyond primary school, this article reviews the impact of its integration in early childhood education, specifically for children aged 3–6 years old. Through a systematic review of 84 studies published in Scopus and Web of Science between 2013 and 2023, pedagogical strategies and technological tools used to develop CT in early childhood are explored. The findings reveal that while CT fosters key cognitive and motor skills, the lack of appropriate materials and teacher training hinders effective implementation. The article highlights the need for continuous teacher training programs and the comprehensive inclusion of CT in early childhood curricula. Furthermore, it identifies a lack of consistent assessment tools that measure the long-term effects of these interventions on child development.",
-      "authors": [
-        "Gineth Paola Perez Valdes",
-        "Óscar R. Boude-Figueredo",
-        "A. Vargas Sánchez"
-      ],
-      "venue": "Frontiers in Education",
-      "published": "2025-08-25",
-      "url": "https://doi.org/10.3389/feduc.2025.1535135",
-      "query": "computational thinking early childhood"
-    },
-    {
-      "paperId": "8eb0d99e7858007df6450c534f3444b7898038b6",
-      "title": "Robotics in early childhood STEM education (REC-STEMEd): The impact on preservice teachers’ attitudes and intentions toward computational thinking",
-      "abstract": "There is a large disconnect between the increasing need for computer science education in K-12 schools and the preservice teacher training provided. Consequently, preservice teachers may graduate feeling unprepared to infuse computer science concepts such as computational thinking (CT) into their teaching. To address this, we created Robotics in Early Childhood STEM Education (REC-STEMEd), a module that infuses computational thinking, robotics, and science content into an early childhood teacher education methods course. This study investigated changes in early childhood preservice teachers’ (n = 39) attitudes toward learning to teach CT and their intentions to teach CT. Findings revealed a statistically significant increase in participants’ positive affection and positive cognition, and a significant decrease in negative cognition toward learning to teach CT. A moderate but not significant decrease was found in their negative cognition. Moreover, participants reported moderately positive attitudes, subjective norms, perceived behavioral control, and intentions toward teaching CT in the future.",
-      "authors": [
-        "Lucas Vasconcelos",
-        "Ismahan Arslan-Ari",
-        "B. Miller"
-      ],
-      "venue": "Education and Information Technologies : Official Journal of the IFIP technical committee on Education",
-      "published": "2025-03-31",
-      "url": "https://doi.org/10.1007/s10639-025-13529-1",
-      "query": "computational thinking early childhood"
-    },
-    {
-      "paperId": "bb7096a30e4e9686b25b0ac73fb128dfba398de8",
-      "title": "A three-phase professional development approach to improving robotics pedagogical knowledge and computational thinking attitude of early childhood teachers",
-      "abstract": "Abstract not available.",
-      "authors": [
-        "Wei-Peng Yang"
-      ],
-      "venue": "Comput. Educ.",
-      "published": "2025",
-      "url": "https://doi.org/10.1016/j.compedu.2025.105282",
-      "query": "computational thinking early childhood"
-    },
-    {
-      "paperId": "92b2cf311f025c9ae31c317b7d0c332cd7515ce2",
-      "title": "Development of Learning Strategies to Integrate Computational Thinking in Early Childhood Education Curriculum: A Study on 36 Early Childhood Education Units in Kudus",
-      "abstract": "Indonesia's low achievement in international assessments such as PISA shows the need to strengthen high-level thinking skills from an early age. One of the important competencies of the 21st century is computational thinking, which is a logical and systematic framework of thinking in solving problems. This research aims to develop a learning strategy to integrate computational thinking skills into the Early Childhood Education (PAUD) curriculum. The research was carried out in 36 partner PAUD units in Kudus Regency, Central Java, using the Research and Development (R&D) approach with the ADDIE (Analysis, Design, Development, Implementation, Evaluation) development model. The research subjects consisted of school principals and PAUD teachers. The development process lasted for eight months, starting with training related to the concept of computational thinking, its relationship with the Independent Curriculum, and its implementation strategy in classroom learning. The results of the study show that teachers need clear and practical guidance to integrate computational thinking skills into learning activities that are in line with the Independent Curriculum. This research does not produce a new curriculum product physically, but gives birth to a model of learning strategies that are conceptual and implementive. The strategy includes steps to prepare a plan, organize the play environment, and provide teacher support that encourages children's computational thinking skills. Implementation in the field showed a positive impact on teacher understanding, child involvement, and parental response, although challenges were still found in a small number of PAUD units. This research makes a concrete contribution to strengthening adaptive and future-oriented PAUD learning practices.",
-      "authors": [
-        "Irma Yuliantina"
-      ],
-      "venue": "JPUD - Jurnal Pendidikan Usia Dini",
-      "published": "2025-04-30",
-      "url": "https://doi.org/10.21009/jpud.v19i1.40841",
-      "query": "computational thinking early childhood"
     }
   ],
   "hot_topics": [
@@ -1308,11 +1042,11 @@
       "name": "增强现实与虚拟现实",
       "subtitle": "AR / VR in Early Education",
       "icon": "🥽",
-      "count": 82,
+      "count": 62,
       "keywords": [
         "AR",
-        "immersive",
         "augmented reality",
+        "immersive",
         "virtual reality"
       ]
     },
@@ -1321,12 +1055,12 @@
       "name": "家校技术整合",
       "subtitle": "Technology Integration at Home & School",
       "icon": "🏫",
-      "count": 51,
+      "count": 31,
       "keywords": [
-        "parent",
-        "school",
         "teacher",
         "classroom",
+        "school",
+        "parent",
         "family"
       ]
     },
@@ -1335,13 +1069,13 @@
       "name": "AI工具与教育应用",
       "subtitle": "AI Tools in Education",
       "icon": "🤖",
-      "count": 34,
+      "count": 28,
       "keywords": [
-        "artificial intelligence",
-        "machine learning",
         "generative AI",
         "large language model",
-        "GPT"
+        "artificial intelligence",
+        "GPT",
+        "machine learning"
       ]
     },
     {
@@ -1349,37 +1083,13 @@
       "name": "游戏化与自适应学习",
       "subtitle": "Game-based & Adaptive Learning",
       "icon": "🎮",
-      "count": 15,
+      "count": 11,
       "keywords": [
-        "play",
-        "game",
         "personalized learning",
         "adaptive learning",
+        "game",
+        "play",
         "game-based"
-      ]
-    },
-    {
-      "id": "social_emotional",
-      "name": "社会情感发展",
-      "subtitle": "Social-Emotional Development",
-      "icon": "❤️",
-      "count": 14,
-      "keywords": [
-        "emotion",
-        "social development",
-        "wellbeing"
-      ]
-    },
-    {
-      "id": "robots",
-      "name": "机器人与智能交互代理",
-      "subtitle": "Robots & Intelligent Interactive Agents",
-      "icon": "💬",
-      "count": 13,
-      "keywords": [
-        "conversational agent",
-        "chatbot",
-        "robot"
       ]
     },
     {
@@ -1387,13 +1097,25 @@
       "name": "认知发展与学习科学",
       "subtitle": "Cognitive Development & Learning Science",
       "icon": "🧠",
-      "count": 12,
+      "count": 10,
       "keywords": [
-        "attention",
         "executive function",
-        "working memory",
+        "attention",
         "cognitive load",
-        "self-regulation"
+        "self-regulation",
+        "working memory"
+      ]
+    },
+    {
+      "id": "social_emotional",
+      "name": "社会情感发展",
+      "subtitle": "Social-Emotional Development",
+      "icon": "❤️",
+      "count": 10,
+      "keywords": [
+        "emotion",
+        "wellbeing",
+        "social development"
       ]
     },
     {
@@ -1401,12 +1123,11 @@
       "name": "计算思维与编程教育",
       "subtitle": "Computational Thinking & Coding",
       "icon": "💻",
-      "count": 12,
+      "count": 7,
       "keywords": [
         "coding",
-        "algorithm",
-        "computer science",
         "computational thinking",
+        "algorithm",
         "programming"
       ]
     },
@@ -1415,11 +1136,10 @@
       "name": "早期读写与数学能力",
       "subtitle": "Early Literacy & Early Math",
       "icon": "📚",
-      "count": 8,
+      "count": 5,
       "keywords": [
-        "reading",
         "writing",
-        "vocabulary"
+        "reading"
       ]
     },
     {
@@ -1427,11 +1147,22 @@
       "name": "数字媒体与屏幕使用",
       "subtitle": "Digital Media & Screen Time",
       "icon": "📱",
-      "count": 5,
+      "count": 4,
       "keywords": [
-        "tablet",
         "mobile",
+        "tablet",
         "digital media"
+      ]
+    },
+    {
+      "id": "robots",
+      "name": "机器人与智能交互代理",
+      "subtitle": "Robots & Intelligent Interactive Agents",
+      "icon": "💬",
+      "count": 3,
+      "keywords": [
+        "chatbot",
+        "conversational agent"
       ]
     }
   ]
