@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 16:04 UTC",
+  "updated_at": "2026-12-11 17:17 UTC",
   "digest": null,
   "journal_papers": {
     "Computers & Education": [
@@ -45,18 +45,6 @@
         "venue": "Computers & Education"
       },
       {
-        "title": "Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.compedu.2026.105805",
-        "url": "https://doi.org/10.1016/j.compedu.2026.105805",
-        "authors": [
-          "Hüseyin Ateş"
-        ],
-        "published": "2027-3",
-        "journal": "Computers & Education",
-        "venue": "Computers & Education"
-      },
-      {
         "title": "Synergizing mind and machine: Unlocking the potential of generative AI with metacognitive scaffolding to optimize upper elementary student learning",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1016/j.compedu.2026.105792",
@@ -65,6 +53,18 @@
           "Miao Yue",
           "Morris Siu-Yung Jong",
           "Wenjiao Wang"
+        ],
+        "published": "2027-3",
+        "journal": "Computers & Education",
+        "venue": "Computers & Education"
+      },
+      {
+        "title": "Comparing three instructional arrangements for immersive and desktop science learning: A multischool cluster-randomized trial of conceptual understanding and delayed transfer",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.compedu.2026.105805",
+        "url": "https://doi.org/10.1016/j.compedu.2026.105805",
+        "authors": [
+          "Hüseyin Ateş"
         ],
         "published": "2027-3",
         "journal": "Computers & Education",
@@ -214,6 +214,20 @@
     ],
     "Journal of Computer Assisted Learning": [
       {
+        "title": "Bridging Generative Artificial Intelligence Capability and Perceived Preferences: A Moderated Model of Knowledge Modelling and Learning Experience",
+        "abstract": "ABSTRACT\n                  \n                    Background\n                    Previous research has focused on generative artificial intelligence (GenAI) as a performance tool but has not fully accounted for the relationship between GenAI capabilities and students' perceived GenAI preference. Using expectancy‐value theory as a sensitising framework, this study examined how students' anticipated outcomes of using advanced technology relate to their academic performance.\n                  \n                  \n                    Objectives\n                    The study examined how GenAI capability and application relate to students' knowledge modelling and learning experiences and how both are, in turn, associated with perceived GenAI preference. It also examined whether self‐efficacy moderated the relationships of knowledge modelling and learning experience with perceived GenAI preference.\n                  \n                  \n                    Methods\n                    Data were collected from a convenience sample of 411 university students and analysed using covariance‐based structural equation modelling (CB‐SEM) and the PROCESS Macro.\n                  \n                  \n                    Results and Conclusions\n                    The findings indicate that GenAI capability and application are significantly associated with students' learning experience and knowledge modelling. GenAI application is more strongly associated with students' knowledge modelling and learning experience. Students' knowledge modelling and learning experience also significantly predict their perceived GenAI preference. Self‐efficacy also positively moderates the relationships of knowledge modelling and learning experience with perceived GenAI preference.",
+        "doi": "10.1002/jcal.70395",
+        "url": "https://doi.org/10.1002/jcal.70395",
+        "authors": [
+          "Maher N. Itani",
+          "Jaskirat Singh Rai",
+          "Harpominder Kaur"
+        ],
+        "published": "2027-2",
+        "journal": "Journal of Computer Assisted Learning",
+        "venue": "Journal of Computer Assisted Learning"
+      },
+      {
         "title": "Supporting Video‐Based Learning With System‐Assigned Animated Pedagogical Agents as Virtual Learning Companions",
         "abstract": "ABSTRACT\n                  \n                    Background\n                    With advances in educational technology, companions in learning environments are no longer limited to human companions. Virtual learning companions implemented as animated pedagogical agents (APAs) can now be integrated into video‐based learning environments. Unlike human companions, virtual companions implemented as APAs offer flexible design possibilities, allowing their characteristics and assignment approaches to be manipulated. However, limited research has systematically examined how different assignment approaches to these virtual learning companions influence learners' motivational and cognitive outcomes.\n                  \n                  \n                    Objectives\n                    The present study examined whether learning with an APA as a virtual learning companion could enhance video‐based learning compared with learning without an APA. Furthermore, this study examined whether the assignment approach of APAs (i.e., self‐selected versus system‐assigned) differentially influenced learners' motivational, behavioural and learning outcomes.\n                  \n                  \n                    Methods\n                    \n                      The study was conducted at a middle school in western China. A total of 90 students participated, including 40 females and 50 males, with ages ranging from 12 to 13 years (\n                      M\n                       = 12.44, SD = 0.54). Participants viewed an English vocabulary video in one of three conditions: a Self‐selected APA condition, a System‐assigned APA condition, or No‐APA condition.\n                    \n                  \n                  \n                    Results and Conclusions\n                    Contrary to our primary hypotheses, the findings indicated that the System‐assigned APA condition produced the most consistent benefits across motivational, behavioural, and learning outcomes. Specifically, compared with the No‐APA condition, learners in the System‐assigned APA condition reported higher competence and pressure. These motivational advantages were accompanied by a more stable pattern of playback adjustments. In addition, participants in the System‐assigned APA condition scored significantly higher in the learning performance test than those in both the Self‐selected APA and No‐APA conditions.\n                  \n                  \n                    Implications\n                    These findings provide preliminary design implications for APAs used in video‐based learning environments. Specifically, the present findings suggest that system‐assigned APAs may represent a promising design approach for supporting learners in video‐based learning environments. Future video‐based learning systems may consider combining the advantages of learner agency and instructional alignment by allowing meaningful choices among pedagogically differentiated APAs rather than purely appearance‐based selection.",
         "doi": "10.1002/jcal.70396",
@@ -248,20 +262,6 @@
         "url": "https://doi.org/10.1002/jcal.70397",
         "authors": [
           "Rui Li"
-        ],
-        "published": "2027-2",
-        "journal": "Journal of Computer Assisted Learning",
-        "venue": "Journal of Computer Assisted Learning"
-      },
-      {
-        "title": "Scaffolding or Offloading? A Meta‐Analysis of\n                    <scp>AI</scp>\n                    ‐Supported Learning and Students' Cognitive Load, Achievement, and Affective Outcomes",
-        "abstract": "ABSTRACT\n                  \n                    Background\n                    The integration of artificial intelligence (AI) technologies into education has sparked debate over whether these tools act as assistants that reduce cognitive load or as new sources that trigger anxiety and stress. The literature indicates that AI can serve both a ‘scaffolding’ and a ‘cognitive offloading’ function in learning processes, but that these effects vary depending on the context.\n                  \n                  \n                    Objectives\n                    This meta‐analysis aims to quantitatively examine the effects of AI‐supported learning interventions, including but not limited to generative AI, on students' cognitive (achievement and cognitive load) and affective (e.g., anxiety, emotions, motivation) outcomes, and to determine whether these effects vary by AI instructional role (scaffolding vs. offloading), educational level, outcome domain, and AI type (generative vs. non‐generative).\n                  \n                  \n                    Methods\n                    \n                      Web of Science, Scopus, ERIC, and IEEE Xplore were searched for English‐language, peer‐reviewed studies published between 2023 and 2026 (search last updated on 10 October 2026) that addressed cognitive load and compared an AI‐supported learning condition with a non‐AI comparison condition. Following PRISMA 2020, eight experimental or quasi‐experimental studies were included in the systematic review and seven (\n                      N\n                       = 742 students; 29 effect sizes) in the meta‐analysis. Effect sizes were re‐extracted from the full texts, harmonized so that positive values favour AI, and pooled with random‐effects models using one effect size per study selected by a predefined outcome hierarchy. Domain‐specific syntheses, a three‐level model with robust variance estimation, Hartung–Knapp adjustments, prediction intervals, sensitivity and influence analyses, and between‐group moderator tests were also conducted.\n                    \n                  \n                  \n                    Results\n                    \n                      The average effect of AI‐supported learning was positive and moderate (\n                      g\n                       = 0.70, 95% CI [0.10, 1.30]) but uncertain: it was not statistically significant with the Hartung–Knapp adjustment (\n                      p\n                       = 0.109), heterogeneity was high (\n                      I\n                      2\n                       = 93%), and the 95% prediction interval (−0.85 to 2.26) included negative effects. AI‐supported conditions were consistently associated with lower cognitive load (\n                      g\n                       = 0.47, 95% CI [0.23, 0.72],\n                      k\n                       = 5), whereas the effect on learning achievement was smaller and not statistically significant (\n                      g\n                       = 0.44, 95% CI [−0.01, 0.89],\n                      k\n                       = 6). Applications coded as scaffolding and offloading had nearly identical effects (\n                      g\n                       = 0.72 vs. 0.71; Q_between(1) = 0.00,\n                      p\n                       = 0.993). Educational level, AI type, and outcome domain could not be tested adequately because too few studies were available.\n                    \n                  \n                  \n                    Conclusions\n                    \n                      AI‐supported learning interventions that address cognitive load reduced students' reported cognitive load, but their benefits for achievement and affective outcomes remain uncertain and vary widely across settings.\n                      The data do not support the expectation that scaffolding‐oriented applications are more effective than offloading‐oriented ones. Larger, well‐reported controlled studies that measure cognitive load, achievement, and affective outcomes separately are needed.",
-        "doi": "10.1002/jcal.70388",
-        "url": "https://doi.org/10.1002/jcal.70388",
-        "authors": [
-          "Ahmet Akkaya",
-          "Hakan Ulum",
-          "Ömer Gökhan Ulum"
         ],
         "published": "2027-2",
         "journal": "Journal of Computer Assisted Learning",
@@ -692,6 +692,20 @@
     ],
     "International Journal of Human-Computer Interaction": [
       {
+        "title": "Video Game Players Exhibit Enhanced Object Localization",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1080/10447318.2026.2764544",
+        "url": "https://doi.org/10.1080/10447318.2026.2764544",
+        "authors": [
+          "Fiammetta Marini",
+          "Bahar Yaman",
+          "Artyom Zinchenko"
+        ],
+        "published": "2026-12-10",
+        "journal": "International Journal of Human-Computer Interaction",
+        "venue": "International Journal of Human-Computer Interaction"
+      },
+      {
         "title": "Resisting the Algorithmic Gaze: An Empirical Study and Design Framework for Privacy-Aware Affective Interaction in Dark Heritage (PAI-Heritage)",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1080/10447318.2026.2772677",
@@ -745,23 +759,23 @@
         "published": "2026-12-9",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
-      },
-      {
-        "title": "Agentic AI Ethics and Governance: A Framework for AI Systems That Plan, Act, and Adapt",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2751764",
-        "url": "https://doi.org/10.1080/10447318.2026.2751764",
-        "authors": [
-          "Gabriel R. Lau",
-          "Fiona Fui-Hoon Nah",
-          "Andree Hartanto"
-        ],
-        "published": "2026-12-9",
-        "journal": "International Journal of Human-Computer Interaction",
-        "venue": "International Journal of Human-Computer Interaction"
       }
     ],
     "Early Childhood Education Journal": [
+      {
+        "title": "Beyond the Classroom: Socio-demographic Determinants of School Readiness",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1007/s10643-026-02386-3",
+        "url": "https://doi.org/10.1007/s10643-026-02386-3",
+        "authors": [
+          "İkbal Tuba Şahin-Sak",
+          "Murat Kayri",
+          "Ramazan Sak"
+        ],
+        "published": "2027-1",
+        "journal": "Early Childhood Education Journal",
+        "venue": "Early Childhood Education Journal"
+      },
       {
         "title": "Linkages Between Father Involvement and Preschool Children’s Executive Functions: A Latent Profile Analysis and Multigroup Comparisons",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
@@ -808,19 +822,6 @@
         "authors": [
           "Chengxing Xu",
           "Ying Fu"
-        ],
-        "published": "2026-12",
-        "journal": "Early Childhood Education Journal",
-        "venue": "Early Childhood Education Journal"
-      },
-      {
-        "title": "Thinking in Three Dimensions: A Mixed-Methods Study on the Contribution of a 3D Modeling and Printing Program to Young Children’s Geometry Learning",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1007/s10643-026-02360-z",
-        "url": "https://doi.org/10.1007/s10643-026-02360-z",
-        "authors": [
-          "İlkay Sel",
-          "Ümran Alan"
         ],
         "published": "2026-12",
         "journal": "Early Childhood Education Journal",
@@ -971,75 +972,6 @@
   },
   "keyword_papers": [
     {
-      "paperId": "7e4dfefcbacb639faa8a6fc8224ab7e0d7acf827",
-      "title": "Investigating the higher education institutions’ guidelines and policies regarding the use of generative AI in teaching, learning, research, and administration",
-      "abstract": "This study examined the guidelines issued by the top 50 U.S. universities regarding the use of Generative AI (GenAI) in academic and administrative activities. Employing a mixed methods approach, the research combined topic modeling, sentiment analysis, and qualitative thematic analysis to provide a comprehensive understanding of institutional responses to GenAI. Topic modeling identified four core topics: Integration of GenAI in Learning and Assessment, GenAI in Visual and Multimodal Media, Security and Ethical Considerations in GenAI, and GenAI in Academic Integrity. These themes were further explored through sentiment analysis, which revealed highly positive attitudes towards GenAI across all institution types, with significant differences between faculty and student-targeted guidelines. Qualitative thematic analysis corroborated these findings and provided deeper insights, revealing that 94% of universities had faculty guidelines emphasizing the importance of establishing and communicating course-specific GenAI policies. This analysis also highlighted recurring themes such as academic integrity and privacy concerns, which aligned with the security and ethical considerations identified in the topic modeling. The study highlights the rapid evolution of GenAI guidelines in higher education and the need for flexible, stakeholder-specific policies that address both the opportunities and challenges presented by this technology.",
-      "authors": [
-        "Yunjo An",
-        "J. Yu",
-        "Shadarra James"
-      ],
-      "venue": "International Journal of Educational Technology in Higher Education",
-      "published": "2025-02-21",
-      "url": "https://doi.org/10.1186/s41239-025-00507-3",
-      "query": "generative AI learning education"
-    },
-    {
-      "paperId": "c3cf3882ef339e3f5734c4c8008d9df228fcbf04",
-      "title": "A Systematic Review of Responses, Attitudes, and Utilization Behaviors on Generative AI for Teaching and Learning in Higher Education",
-      "abstract": "The utilization of Generative AI (GenAI) in higher education classrooms has significantly increased in recent years. Studies show that GenAI holds promise in impacting the learning experiences of both students and teachers, offering personalized learning and assessment opportunities. This study conducts a systematic review of the responses, attitudes, and behaviors related to the application of GenAI within higher education classrooms. To this end, we synthesized 99 papers published between 2020 and August 2024, focusing on the utilization of GenAI in higher education settings. The analysis addresses three key inquiries: responses, attitudes, and behaviors. This systematic review provides an updated understanding from psychological perspectives of GenAI’s role in the teaching and learning processes of higher education, with a particular emphasis on GenAI technologies.",
-      "authors": [
-        "Fan-Fan Wu",
-        "Yang Dang",
-        "Man-Li Li"
-      ],
-      "venue": "Behavioral Science",
-      "published": "2025-04-01",
-      "url": "https://doi.org/10.3390/bs15040467",
-      "query": "generative AI learning education"
-    },
-    {
-      "paperId": "7365e7a141573a68231f9aa2538bef258b166756",
-      "title": "A generative AI teaching assistant for personalized learning in medical education",
-      "abstract": "Medical education faces a scalability crisis, where rising class sizes strain individualized instruction, while students increasingly adopt unvalidated Generative AI (GenAI) tools for individualized learning support. This study investigated how medical students integrate constrained GenAI systems into their self-directed learning practices using Retrieval-Augmented Generation (RAG), which limits large language model responses to instructor-curated materials, thereby reducing hallucinations while maintaining pedagogical utility. We deployed a RAG-based teaching assistant in a medical school basic science course across two consecutive cohorts, examining usage patterns, conversation content, and student feedback to understand adoption and learning behaviors. Students demonstrated strategic, context-dependent usage, with engagement intensifying during high-stakes assessment periods and substantial after-hours utilization. Users primarily sought clarification on foundational concepts and valued the system’s continuous availability and source-grounded responses. However, knowledge-base constraints that ensured accuracy also limited broader inquiries, creating tension between reliability and comprehensiveness that shaped how students incorporated the tool into their study routines. These findings provide empirical evidence of how medical students navigate constrained AI tools for self-directed learning, informing institutional strategies for integrating these technologies into pedagogical frameworks.",
-      "authors": [
-        "T. Thesen",
-        "Soonbong Park"
-      ],
-      "venue": "npj Digital Medicine",
-      "published": "2025-11-04",
-      "url": "https://doi.org/10.1038/s41746-025-02022-1",
-      "query": "generative AI learning education"
-    },
-    {
-      "paperId": "1e05df4cb4c1761cb52ef33caafb12bf27544ada",
-      "title": "Exploring How AI Literacy and Self-Regulated Learning Relate to Student Writing Performance and Well-Being in Generative AI-Supported Higher Education",
-      "abstract": "The integration of generative artificial intelligence (GAI) into higher education is transforming students’ learning processes, academic performance, and psychological well-being. Despite the increasing adoption of GAI tools, the mechanisms through which students’ AI literacy and self-regulated learning (SRL) relate to their academic and emotional experiences remain underexplored. This study investigates how AI literacy and SRL are associated with writing performance and digital well-being among university students in GAI-supported higher learning contexts. A survey was administered to 257 students from universities in China, and structural equation modeling was used to examine the hypothesized relationships. Results show that both AI literacy and SRL significantly and positively predict students’ writing performance, with SRL having a stronger effect. Moreover, AI literacy shows a positive association with GAI-driven well-being, with writing performance serving as a partial mediator in this relationship. These findings suggest that fostering both technological competencies and effective learning strategies may support students’ academic outcomes while supporting their psychological well-being in AI-enriched educational environments. By integrating AI literacy and SRL into a unified model, this study contributes to the growing body of research on GAI-driven well-being in higher education and offers practical implications for cultivating balanced and sustainable learning experiences in the age of GAI.",
-      "authors": [
-        "Jia-Jia Shi",
-        "Wei-Tong Liu",
-        "Ke Hu"
-      ],
-      "venue": "Behavioral Science",
-      "published": "2025-05-01",
-      "url": "https://doi.org/10.3390/bs15050705",
-      "query": "generative AI learning education"
-    },
-    {
-      "paperId": "d44b39279750970c9dd4c7151df49e0f9faef87a",
-      "title": "Machine Learning and Generative AI in Learning Analytics for Higher Education: A Systematic Review of Models, Trends, and Challenges",
-      "abstract": "This systematic review examines how machine learning (ML) and generative AI (GenAI) have been integrated into learning analytics (LA) in higher education (2018–2025). Following PRISMA 2020, we screened 9590 records and included 101 English-language, peer-reviewed empirical studies that applied ML or GenAI within LA contexts. Records came from 12 databases (last search 15 March 2025), and the results were synthesized via thematic clustering. ML approaches dominate LA tasks, such as engagement prediction, dropout-risk modelling, and academic-performance forecasting, whereas GenAI—mainly transformer models like GPT-4 and BERT—is emerging in real-time feedback, adaptive learning, and sentiment analysis. Studies spanned world regions. Most ML papers (n = 75) examined engagement or dropout, while GenAI papers (n = 26) focused on adaptive feedback and sentiment analysis. No formal risk-of-bias assessment was conducted due to heterogeneity. While ML methods are well-established, GenAI applications remain experimental and face challenges related to transparency, pedagogical grounding, and implementation feasibility. This review offers a comparative synthesis of paradigms and outlines future directions for responsible, inclusive, theory-informed AI use in education.",
-      "authors": [
-        "M. Rodriguez-Ortiz",
-        "P. C. Santana-Mancilla",
-        "L. Anido-Rifón"
-      ],
-      "venue": "Applied Sciences",
-      "published": "2025-08-05",
-      "url": "https://doi.org/10.3390/app15158679",
-      "query": "generative AI learning education"
-    },
-    {
       "paperId": "caf6aa70ef4346c8bef1544a751cc619dc55065b",
       "title": "Game-based learning in early childhood education: a systematic review and meta-analysis",
       "abstract": "Game-based learning has gained popularity in recent years as a tool for enhancing learning outcomes in children. This approach uses games to teach various subjects and skills, promoting engagement, motivation, and fun. In early childhood education, game-based learning has the potential to promote cognitive, social, and emotional development. This systematic review and meta-analysis aim to summarize the existing literature on the effectiveness of game-based learning in early childhood education This systematic review and meta-analysis examine the effectiveness of game-based learning in early childhood education. The results show that game-based learning has a moderate to large effect on cognitive, social, emotional, motivation, and engagement outcomes. The findings suggest that game-based learning can be a promising tool for early childhood educators to promote children’s learning and development. However, further research is needed to address the remaining gaps in the literature. The study’s findings have implications for educators, policymakers, and game developers who aim to promote positive child development and enhance learning outcomes in early childhood education.",
@@ -1104,203 +1036,6 @@
       "published": "2025-08-26",
       "url": "https://doi.org/10.23947/2334-8496-2025-13-2-365-378",
       "query": "game-based learning early childhood"
-    },
-    {
-      "paperId": "3aee1bcfb6d5d692c88761c7d5a24e52ea1163fb",
-      "title": "Research on the Design of an Intelligent Adaptive Learning System Based on Deep Learning",
-      "abstract": "In the digital age, with the deep integration of IT and education, research on an intelligent adaptive learning system for preschool English based on deep knowledge tracing has drawn great attention. This paper centers on building its basic components to address low-efficiency and non-personalization in traditional preschool English teaching. Deep knowledge tracing, relying on RNNs and LSTMs, we need to precisely record and analyze preschoolers' multi-dimensional English-learning data (vocabulary, grammar, oral skills). Using these data, the system customizes learning paths, like auto-adjusting content push and offering targeted help. Experiments show a 40% rise in word-memorization accuracy, a 35% increase in grammar-understanding correctness, and a knowledge-absorption rate jump from 30% (traditional) to over 60%. The system has modules of intelligent assessment, learning content push, learning task design, and innovative learning mode. The assessment module uses RNNs or LSTMs for analysis; the content-push module selects from a graded resource library; the task-design module adjusts tasks based on personalization and gradation; the innovative-mode module uses VR/AR for immersive learning. This research fills the gap in creating an intelligent preschool-English education scenario by integrating AI, offers an innovative solution for its intelligent transformation, and is expected to draw expert cooperation to boost preschool English education.",
-      "authors": [
-        "Zhouzhou Shen"
-      ],
-      "venue": "2025 IEEE 3rd International Conference on Control, Electronics and Computer Technology (ICCECT)",
-      "published": "2025-04-25",
-      "url": "https://doi.org/10.1109/ICCECT64621.2025.11339855",
-      "query": "adaptive learning preschool"
-    },
-    {
-      "paperId": "ef7ef9cb275ac2a8ca5ab56d592a9b9ac7522d7b",
-      "title": "Personalized Adaptive Learning Framework for Preschoolers Using Explainable AI",
-      "abstract": "With the deep application of artificial intelligence technology in the field of education, preschool education intelligence faces the dual challenges of insufficient personalization and low decision transparency. This study proposes a preschool personalized adaptive learning framework based on Explainable Artificial Intelligence (XAI), which integrates four core modules: multimodal data collection, cognitive modeling, adaptive recommendation, and explainable feedback. Through a hybrid architecture of deep learning and symbolic reasoning, the framework achieves dynamic optimization of learning paths. Experiments were conducted on a public preschool learning behavior dataset containing 1,000 records. The results show that the framework significantly outperforms traditional methods in learning effectiveness improvement, cognitive development assessment, and teacher acceptability. Learning efficiency improved by 28.5%, cognitive ability assessment accuracy reached 92.3%, and teacher satisfaction with system explanations was 89.7%. The research provides theoretical support and practical pathways for the intelligence of preschool education, promoting the application of explainable AI in early childhood education scenarios.",
-      "authors": [
-        "Qing-Zhu Cao"
-      ],
-      "venue": "ICAIE",
-      "published": "2025-11-21",
-      "url": "https://doi.org/10.1145/3797552.3797768",
-      "query": "adaptive learning preschool"
-    },
-    {
-      "paperId": "7000fc39ca4703c85db0e87eff5746c50b0993ec",
-      "title": "Analysis of Automated Content Generation and Adaptive Teaching Pathways of AIGC in Informational Teaching of Preschool Education Majors",
-      "abstract": "Generative artificial intelligence, as the latest breakthrough in artificial intelligence, has attracted widespread attention in the field of education since its release. With the background of intelligent transformation of education, this study compiles and analyzes AIGC technology and its application in teaching preschool education majors, establishes a model of influencing factors on the effectiveness of AIGC application, and explores the adaptive teaching path of AIGC application in informatization teaching of preschool education majors. The core factor scores of the sample preschool education majors are all greater than 3.65, and the effectiveness of AIGC application is in the middle to upper level. Meanwhile, the positive contribution of teacher traits, teacher support, equipment use, learning motivation, learning attitude, self-efficacy, technical support, and learning atmosphere to the effectiveness of AIGC application was verified at the 5% level. The study proposes that AIGC technology be utilized to develop teachers' nurturing and students' creativity, to enhance the relevance of teaching evaluation and the utilization of resource recommendations, and to promote the high quality of teaching and learning in preschool education.",
-      "authors": [
-        "Qiu-Min Qiao"
-      ],
-      "venue": "International journal of computer information systems and industrial management applications",
-      "published": "2025-12-15",
-      "url": "https://doi.org/10.70917/ijcisim-2025-0240",
-      "query": "adaptive learning preschool"
-    },
-    {
-      "paperId": "012d43c88cf9372774f002c84e96950e0a27162d",
-      "title": "The “Tutor’s Compass” assessment tool: a study of social-communication and adaptive skills in preschool children with autism spectrum disorder",
-      "abstract": "Context and relevance. Children with autism spectrum disorder (ASD) exhibit significant delays in the development of independence, self-care, and communication skills, which poses a substantial obstacle to their successful inclusion in school education. Objective. To investigate the development of social-communication and adaptive skills in preschool children with ASD using the “Tutor’s Compass” assessment tool. Hypothesis. The “Tutor’s Compass” diagnostic tool possesses sufficient differential sensitivity to identify individual differences in the development of self-care skills, learning behaviour, and communication skills within a group of preschool children with ASD; it reveals the specifics of age-related differences in skill development; and it reflects the level of adaptation of preschool children in various domains. Methods and materials. The study involved 24 preschoolers with ASD (8 girls) aged 5 years 1 month to 7 years 11 months (experimental group) and 20 primary school children with ASD (2 girls) aged 8 to 12 years (comparison group). The research methods included the “Tutor’s Compass” diagnostic tool and the Vineland Adaptive Behavior Scales. Results. Scores on the “Tutor’s Compass” instrument show a statistically significant increase with age (correlations with age R = 0.438–0.674, p < 0.05). The preschool and school-age groups differ significantly on the three main scales (p < 0.05). The skill profile on the “Tutor’s Compass” in preschool children with ASD is uneven, with significant differences observed between individual scales according to Friedman’s test (-- (2) = 15.0, p < 0.001). The configuration of this profile differs from a similar profile obtained using the Vineland scales. Conclusions. The “Tutor’s Compass” diagnostic tool can be used to assess the skills of preschoolers with ASD. During the transition from preschool to primary school age, noticeable progress in skill development is observed, particularly in the domain of self-care. It is advisable to refine certain diagnostic scales, taking into account the specifics of preschool education, and to develop a version of the tool tailored for this age group.",
-      "authors": [
-        "E. Shmeleva",
-        "U. Mamokhina",
-        "E. Davydova"
-      ],
-      "venue": "Autism and Developmental Disorders",
-      "published": "2025-12-30",
-      "url": "https://doi.org/10.17759/autdd.2025230407",
-      "query": "adaptive learning preschool"
-    },
-    {
-      "paperId": "0991d969a1716444d11bf0e2448c0ebe8a23f22d",
-      "title": "Adaptive Gamification and Game-Based Learning in Preschool and Early Primary Education: A Systematic Literature Review",
-      "abstract": "In recent years, adaptive gamification and adaptive game-based learning (GBL) have attracted the interest of researchers and educators as a response to the “one-size-fits-all” approach of conventional gamified applications. However, their effectiveness has shown mixed results, and the literature concerning preschool and early primary education remains scattered. Therefore, we performed a systematic literature review of 19 empirical studies published between 2016 and 2026, following the PRISMA model, from a total of 5069 records identified across nine electronic databases. This review examines the methodological approaches and assessment tools employed, the content areas, educational levels, and educational contexts addressed, the theoretical frameworks and adaptive mechanisms utilised, and the learning and motivational outcomes reported for young learners. Our findings revealed a strong concentration on mathematics, a heavy reliance on researcher-developed platforms, and limited explicit theoretical grounding. Moreover, most studies adapted only the learning content, while the game elements themselves remained fixed. Although most studies reported positive learning and motivational outcomes, the results were not uniform, with prior knowledge being the most common moderating variable. Benefits are most visible when adaptive systems support children’s pacing, prior knowledge, or task difficulty, with some studies showing improvement in learning efficiency rather than learning gains. Overall, this review reveals the emerging trends and challenges in this field and provides a framework and insight for future researchers regarding the design of adaptive learning environments for young children.",
-      "authors": [
-        "Alkinoos-Ioannis Zourmpakis"
-      ],
-      "venue": "De Computis",
-      "published": "2026-07-22",
-      "url": "https://doi.org/10.3390/computers15070464",
-      "query": "adaptive learning preschool"
-    },
-    {
-      "paperId": "7e07f98e480bd28683c0ef78669e22c965c444a2",
-      "title": "Applying Artificial Intelligence into Early Childhood Math Education: Lesson Design and Course Effect",
-      "abstract": "A growing trend has been observed in applying artificial intelligence (Al) for educational purposes. With emerging initiatives in adapting Al in early childhood education, greater effort can be made in providing empirical evidence to theoretically support the use of Al techniques for young children. This study aims to introduce an instructional unit of math instruction for children aged 3-8. The course was delivered by a learning app, Zebra Al, where an intelligent tutoring system was applied. Students were invited from social networking sites and 66 children from India agreed to participate. A four-week course (five lessons each week) was delivered, covering basic math concepts including recognizing patterns, identifying 2D shapes, dissecting 2D shapes, and counting. The effect of the course was assessed in both cognitive and attitudinal facets. The results indicated that the course was effective in improving math performance and sustaining math attitudes.",
-      "authors": [
-        "Shu-Hang Zhang",
-        "Xuelian Chen"
-      ],
-      "venue": "International Conference on Teaching, Assessment, and Learning for Engineering",
-      "published": "2022-12-01",
-      "url": "https://doi.org/10.1109/TALE54877.2022.00109",
-      "query": "intelligent tutoring system early childhood"
-    },
-    {
-      "paperId": "4f23ee7393a0f96819e51226989857ff867b4284",
-      "title": "Developmentally Appropriate Intelligent Spatial Tutoring for Mobile Devices",
-      "abstract": "Abstract not available.",
-      "authors": [
-        "Melissa A. Wiederrecht",
-        "A. Ulinski"
-      ],
-      "venue": "International Conference on Intelligent Tutoring Systems",
-      "published": "2012-06-14",
-      "url": "https://doi.org/10.1007/978-3-642-30950-2_81",
-      "query": "intelligent tutoring system early childhood"
-    },
-    {
-      "paperId": "5454714cd3359fa759dc828bcad0c7c069268cad",
-      "title": "Context-sensitive Natural Language Generation for robot-assisted second language tutoring",
-      "abstract": "This paper describes the L2TOR intelligent tutoring system (ITS), focusing primarily on its output generation module. The L2TOR ITS is developed for the purpose of investigating the efficacy of robot-assisted second language tutoring in early childhood. We explain the process of generating contextually-relevant utterances, such as task-specific feedback messages, and discuss challenges regarding multimodality and multilingualism for situated natural language generation from a robot tutoring perspective.",
-      "authors": [
-        "Bram Willemsen",
-        "J. de Wit",
-        "E. Krahmer"
-      ],
-      "venue": "IEEE/ACM International Conference on Human-Robot Interaction",
-      "published": "2018-11-08",
-      "url": "https://doi.org/10.18653/v1/W18-6901",
-      "query": "intelligent tutoring system early childhood"
-    },
-    {
-      "paperId": "a4f8d9ad1700a93dbc9b47c09710f86aa97f5490",
-      "title": "Proceedings of the Workshop on NLG for Human–Robot Interaction",
-      "abstract": "This paper describes the L2TOR intelligent tutoring system (ITS), focusing primarily on its output generation module.The L2TOR ITS is developed for the purpose of investigating the efficacy of robot-assisted second language tutoring in early childhood.We explain the process of generating contextually-relevant utterances, such as task-specific feedback messages, and discuss challenges regarding multimodality and multilingualism for situated natural language generation from a robot tutoring perspective.",
-      "authors": [
-        "Mary Ellen Foster",
-        "Hendrik Buschmeier",
-        "Dimitra Gkatzia"
-      ],
-      "venue": "",
-      "published": "2018",
-      "url": "https://doi.org/10.18653/v1/w18-69",
-      "query": "intelligent tutoring system early childhood"
-    },
-    {
-      "paperId": "d88a250737878889ff51dc43e717c6ee1caacb8d",
-      "title": "Learning environments : contributions from Dutch and German research",
-      "abstract": "Abstract not available.",
-      "authors": [
-        "J. Pieters",
-        "K. Breuer",
-        "P.Robert-Jan Simons"
-      ],
-      "venue": "",
-      "published": "1990",
-      "url": "https://doi.org/10.1007/978-3-642-84256-6",
-      "query": "intelligent tutoring system early childhood"
-    },
-    {
-      "paperId": "458c305ce56014dd60ed50b6bfdd5fadaac868d7",
-      "title": "EduTalkAI: Conversational Voice Assistant for Personalized Learning (for Children)",
-      "abstract": "The process of adaptation of personalized learning to children population is characterized by great complexity due to the age, cognitive development and engagement rates variation. Traditional e-learning environments often rely on text based content, which might not suit younger students who take more advantage of interactive, naturally communicative learning environments. In the paper, we present EduTalkAI, a conversational voice assistant designed with a particular purpose of encouraging subject-specific learning in children through interactive speech-based communication. The system includes advanced speech-recognition systems, natural-language processing, and dynamic personalization systems so as to provide context-sensitive explanations in such disciplines as mathematics, science, and language acquisition. A prototype of the EduTalkAI was tested on a group of thirty children between the ages of 7 and 12 years, showing that there was a considerable improvement in engagement, relevance of responses and acceptance of feedback as compared to baseline methodologies. This data suggests that EduTalkAI is an adaptive voice assistant that is more effective than general-purpose voice assistants, such as Google Assistant, Alexa Kids, and ChatGPT. The study is relevant to the new field of cognitive and collaborative robotics since it shows how conversational AI can be used to support personalized, engaging and effective learning experiences among young learners.",
-      "authors": [
-        "Deabashis Sarker Tamal",
-        "MD. Mehedi Zaman Khan",
-        "Fahim Shahriar Prottoy"
-      ],
-      "venue": "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)",
-      "published": "2026-04-16",
-      "url": "https://doi.org/10.1109/QPAIN69676.2026.11546432",
-      "query": "voice assistant children learning"
-    },
-    {
-      "paperId": "4934588cbd6b81949d978335e15a5633b79e351a",
-      "title": "Voice-Activated Learning Framework Using Raspberry Pi for Children’s Education",
-      "abstract": "Voice assistants are designed to understand and respond to spoken language, and are widely used in various applications, including education. This paper addresses the limitations of traditional text-based learning systems for young children while exploiting the familiarity and comfort that voice technology offers. The proposed voice assistant employed the Raspberry Pi model 3 B+ for the execution of natural language processing. The Raspberry Pi is utilized due to its versatility in providing a User-friendly interface. The device will be activated with the wake word “ROSE” and then function for the spelled words, math operations, multiplication tables, animal sounds, planetary and calendar information. The Children can engage with this device and will learn the uttering of words with an appropriate accent. The device performance is evaluated by calculating the success percentage based on the response from the system on the uttering of various words by the children. This device facilitates handsfree, voice-driven interactions and utilizes the capabilities of voice technology to create an innovative and secure educational platform for children.",
-      "authors": [
-        "I. Khan",
-        "Hema Kumar Goru",
-        "G. L. Madhumati"
-      ],
-      "venue": "2024 3rd International Conference on Artificial Intelligence For Internet of Things (AIIoT)",
-      "published": "2024-05-03",
-      "url": "https://doi.org/10.1109/AIIoT58432.2024.10574612",
-      "query": "voice assistant children learning"
-    },
-    {
-      "paperId": "bbceb31a81c2cb2d5a19092baca84cbb0980fef1",
-      "title": "ADVANTAGES AND LIMITATIONS OF APPLYING ALICE VOICE ASSISTANT IN TEACHING RUSSIAN AS A FOREIGN LANGUAGE",
-      "abstract": "Abstract not available.",
-      "authors": [
-        "Tatiana S. Kolomeitceva"
-      ],
-      "venue": "Synergy of Languages &amp; Cultures 2023: Interdiscipilinary Studies",
-      "published": "2024",
-      "url": "https://doi.org/10.21638/2782-1943.2023.16",
-      "query": "voice assistant children learning"
-    },
-    {
-      "paperId": "d0ea9a29eb8d54f9c756ee9f50a42a41415a7200",
-      "title": "Artificial intelligence voice assistant implementation possibilities in interactive toy for preschool age children",
-      "abstract": "This paper presents some implementation possibilities of a speech recognition system for the languages Hungarian and Serbian. The system is integrated in an interactive toy for preschool age children that uses voice command. The development of this system is currently at its initial stages, but it shows some potential for application as a speech recognition system for Hungarian and Serbian. The system uses neural networks. The system is especially promising as the toy is aimed at young learners who benefit from interactive learning.",
-      "authors": [
-        "Zoltán Pap",
-        "Z. Čović",
-        "Janos Simon"
-      ],
-      "venue": "Symposium on Intelligent Systems and Informatics",
-      "published": "2021-09-16",
-      "url": "https://doi.org/10.1109/SISY52375.2021.9582538",
-      "query": "voice assistant children learning"
-    },
-    {
-      "paperId": "0f6a04862795925a70484d1ac4b0a953144b5a2f",
-      "title": "Children's trust in and learning from voice assistants.",
-      "abstract": "As children increasingly interact with digital voice assistants, it is important to know whether they treat these devices as reliable information sources. Two studies investigated children's trust in and recall of statements made by a novel voice assistant and a human informant. In Study 1, children ages 4-5 (Mage = 5.05; 20 boys, 20 girls) and 7-8 (Mage = 7.98; 18 boys, 22 girls) from predominately White, upper middle-class families heard each informant respond to questions from multiple categories. With increasing age, children showed greater trust in the voice assistant for factual information and greater trust in the human for personal information about the experimenter identified as her friend. Endorsement of each informant's statements also predicted later recall. In Study 2, children ages 4-5 (Mage = 5.00; 20 boys, 20 girls) and 7-8 (Mage = 8.03; 19 boys, 21 girls) from predominately White, upper middle-class families chose whether to seek out information from a voice assistant or human informant. With increasing age, children showed an increasing preference to seek factual information from the voice assistant and an increasing preference to seek personal information from the human. Additionally, children's preferences were not related to attributions of epistemic capacities to each informant nor the presence of a voice assistant in children's homes. These results suggest that children's trust in voice assistants varies with age and depends on the type of information involved. (PsycInfo Database Record (c) 2022 APA, all rights reserved).",
-      "authors": [
-        "Lauren N. Girouard-Hallam",
-        "Judith H. Danovitch"
-      ],
-      "venue": "Developmental Psychology",
-      "published": "2022-04-01",
-      "url": "https://doi.org/10.1037/dev0001318",
-      "query": "voice assistant children learning"
     }
   ],
   "hot_topics": [
@@ -1309,12 +1044,11 @@
       "name": "增强现实与虚拟现实",
       "subtitle": "AR / VR in Early Education",
       "icon": "🥽",
-      "count": 77,
+      "count": 58,
       "keywords": [
         "AR",
-        "VR",
-        "immersive",
         "augmented reality",
+        "immersive",
         "virtual reality"
       ]
     },
@@ -1323,12 +1057,12 @@
       "name": "家校技术整合",
       "subtitle": "Technology Integration at Home & School",
       "icon": "🏫",
-      "count": 39,
+      "count": 32,
       "keywords": [
         "teacher",
-        "classroom",
-        "school",
         "parent",
+        "school",
+        "classroom",
         "preschool teacher"
       ]
     },
@@ -1337,12 +1071,12 @@
       "name": "AI工具与教育应用",
       "subtitle": "AI Tools in Education",
       "icon": "🤖",
-      "count": 30,
+      "count": 19,
       "keywords": [
         "generative AI",
-        "large language model",
-        "artificial intelligence",
+        "ChatGPT",
         "GPT",
+        "artificial intelligence",
         "machine learning"
       ]
     },
@@ -1351,13 +1085,13 @@
       "name": "游戏化与自适应学习",
       "subtitle": "Game-based & Adaptive Learning",
       "icon": "🎮",
-      "count": 19,
+      "count": 13,
       "keywords": [
-        "personalized learning",
-        "adaptive learning",
         "game-based",
         "game",
-        "gamification"
+        "gamification",
+        "personalized learning",
+        "play"
       ]
     },
     {
@@ -1365,13 +1099,13 @@
       "name": "认知发展与学习科学",
       "subtitle": "Cognitive Development & Learning Science",
       "icon": "🧠",
-      "count": 16,
+      "count": 11,
       "keywords": [
         "cognitive development",
-        "attention",
         "executive function",
+        "attention",
         "metacognition",
-        "cognitive load"
+        "self-regulation"
       ]
     },
     {
@@ -1379,25 +1113,11 @@
       "name": "社会情感发展",
       "subtitle": "Social-Emotional Development",
       "icon": "❤️",
-      "count": 12,
+      "count": 10,
       "keywords": [
         "emotion",
         "wellbeing",
         "social development"
-      ]
-    },
-    {
-      "id": "robots",
-      "name": "机器人与智能交互代理",
-      "subtitle": "Robots & Intelligent Interactive Agents",
-      "icon": "💬",
-      "count": 10,
-      "keywords": [
-        "intelligent tutoring",
-        "robot",
-        "voice assistant",
-        "chatbot",
-        "conversational agent"
       ]
     },
     {
@@ -1414,11 +1134,23 @@
       ]
     },
     {
+      "id": "digital_media",
+      "name": "数字媒体与屏幕使用",
+      "subtitle": "Digital Media & Screen Time",
+      "icon": "📱",
+      "count": 5,
+      "keywords": [
+        "mobile",
+        "digital technology",
+        "digital media"
+      ]
+    },
+    {
       "id": "early_literacy",
       "name": "早期读写与数学能力",
       "subtitle": "Early Literacy & Early Math",
       "icon": "📚",
-      "count": 7,
+      "count": 5,
       "keywords": [
         "writing",
         "vocabulary",
@@ -1426,15 +1158,14 @@
       ]
     },
     {
-      "id": "digital_media",
-      "name": "数字媒体与屏幕使用",
-      "subtitle": "Digital Media & Screen Time",
-      "icon": "📱",
-      "count": 6,
+      "id": "robots",
+      "name": "机器人与智能交互代理",
+      "subtitle": "Robots & Intelligent Interactive Agents",
+      "icon": "💬",
+      "count": 2,
       "keywords": [
-        "mobile",
-        "digital technology",
-        "digital media"
+        "chatbot",
+        "conversational agent"
       ]
     }
   ]
