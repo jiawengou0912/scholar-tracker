@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 07:52 UTC",
+  "updated_at": "2026-12-18 07:27 UTC",
   "digest": null,
   "journal_papers": {
     "Computers & Education": [
@@ -75,20 +75,6 @@
     ],
     "British Journal of Educational Technology": [
       {
-        "title": "Beyond role‐play: A data‐grounded cognitive\n                    <scp>LLM</scp>\n                    simulation to enhance teacher self‐efficacy in collaborative learning design",
-        "abstract": "Abstract\n                  \n                    \n                    Designing effective collaborative learning remains challenging for teachers, primarily due to the opacity of emergent student interactions and the lack of safe environments for practice. Existing training tools often rely on ‘Human‐in‐the‐loop’ role‐playing, which limits the teacher's ability to observe autonomous group dynamics. To address this, we propose a ‘Human‐on‐the‐loop’ diagnostic rehearsal paradigm, implemented via a Data‐Grounded Cognitive simulation system. By integrating authentic learner data with an LLM‐driven cognitive architecture, the system simulates autonomous, multi‐turn collaborative trajectories, allowing teachers to rehearse their collaborative learning designs. We conducted a mixed‐methods pilot study with 22 in‐service mathematics teachers to evaluate the system. Quantitative survey results indicate that the DGC system improved teachers' design self‐efficacy and perceived usefulness, and intention to use compared to a baseline system, while maintaining high ease of use. Qualitative analysis further identifies a conceptual Double‐Loop Recursive Mechanism, illustrating a potential recursive cycle, where teachers described refining strategies within the simulation, applying them in real‐world teaching contexts, and returning to the system for further refinement. This work highlights the potential of Generative AI to transcend reactive role‐playing, serving instead as a sandbox for teachers to proactively engineer complex instructional designs.\n                  \n                  \n                    \n                    \n                      \n                        \n                          Practitioner notes\n                        \n                        \n                          What is already known about this topic\n                          \n                            \n                              Designing effective collaborative learning is cognitively demanding for teachers due to the difficulty of understanding student interactions.\n                            \n                            \n                              Existing teacher training simulation systems primarily use ‘Human‐in‐the‐loop’ simulations where teachers must participate by themselves, limiting their ability to observe autonomous group dynamics.\n                            \n                            \n                              Standard generative artificial intelligence simulation systems often rely on superficial personas and lack the cognitive depth to reflect authentic student misconceptions.\n                            \n                          \n                        \n                        \n                          What this paper adds\n                          \n                            \n                              Proposes a ‘Human‐on‐the‐loop’ paradigm that empowers teachers to operate as supervisory designers who orchestrate autonomous group dynamics for diagnostic rehearsal.\n                            \n                            \n                              Introduces the Data‐Grounded Cognitive architecture, which anchors agent behaviours in real‐world student data and explicit cognitive cycles.\n                            \n                            \n                              Evaluates the simulation system through a mixed‐methods study and identifies a ‘Double‐Loop Recursive Mechanism’ illustrating teachers' perceived translation of simulated insights into their intended classroom practices.\n                            \n                          \n                        \n                        \n                          Implications for practice and/or policy\n                          \n                            \n                              The simulation system provides a low‐stakes, safe practice environment for teachers to test pedagogical strategies without ethical concerns for real students.\n                            \n                            \n                              The simulation system presents possible explanations for simulated student errors, helping teachers develop diagnostic hypotheses and consider alternative teaching strategies.\n                            \n                            \n                              Integration of the simulation system into Teacher Professional Development may support teachers' design self‐efficacy and inform their grouping strategies.",
-        "doi": "10.1111/bjet.70105",
-        "url": "https://doi.org/10.1111/bjet.70105",
-        "authors": [
-          "Yu Yan",
-          "Changhao Liang",
-          "Hiroaki Ogata"
-        ],
-        "published": "2026-12-16",
-        "journal": "British Journal of Educational Technology",
-        "venue": "British Journal of Educational Technology"
-      },
-      {
         "title": "Longitudinal insights into emotional engagement in student–\n                    <scp>AI</scp>\n                    dialogues",
         "abstract": "Abstract\n                  Focusing on ChatGPT as a generative artificial intelligence (AI) tool, this study examined emotional expression in ChatGPT‐related and peer‐directed learning discourse. Emotional engagement is defined as the willingness to express emotions, particularly negative ones, and is measured through students' emotional openness in text‐based discourse. We focused on three research questions: (1) To what extent do students express negative emotions more freely when interacting with AI compared to human peers? (2) How do students' expressions of concern change over time in AI‐mediated learning environments? and (3) Is early emotional openness in AI‐mediated interactions associated with students' sustained engagement and learning persistence? Data were collected from two graduate‐level courses in the field of education. Students' responses from 650 discussion board posts, 219 AI prompts, and 1710 coded reflections were analysed. Results show that students expressed a higher level of negative emotions in ChatGPT‐directed posts than in peer‐directed posts, suggesting that ChatGPT interactions may provide a more permissible context for negative emotional disclosure than peer interactions. Expressions of concern were descriptively, but not significantly, more frequent later in the semester, alongside continued participation. Emotional openness measured early in the semester was associated with subsequent engagement, whereas the equivalent association measured later was weaker. Educators should treat such openness as a cue for additional human support rather than as a purely positive outcome. These findings call for educators and designers to critically examine AI‐mediated affective spaces, balancing the potential benefits of emotional openness against the ethical risks of over‐disclosure, over‐reliance and inadequate data privacy protections.\n                  \n                    \n                      \n                        Practitioner notes\n                      \n                      \n                        What is already known about this topic\n                        \n                          \n                            Artificial intelligence (AI) tools are increasingly integrated into higher education to facilitate learning and support student engagement.\n                          \n                          \n                            Prior research has primarily focused on cognitive outcomes and performance‐related benefits of AI in educational contexts.\n                          \n                          \n                            Emotional engagement is recognized as a critical component of meaningful learning experiences, but less is known about how AI influences emotional expression and sustained participation.\n                          \n                        \n                      \n                      \n                        What this paper adds\n                        \n                          \n                            Students expressed significantly higher levels of negative emotions when interacting with AI, specifically ChatGPT, compared to peers, suggesting that AI interactions may provide a more permissible context for negative emotional disclosure than peer interactions.\n                          \n                          \n                            Emotional openness measured early in the semester was associated with subsequent engagement, while the equivalent association measured later in the semester was weaker.\n                          \n                          \n                            AI‐mediated learning environments could unintentionally become affective spaces where students direct emotional disclosures; yet, this pattern carries associated risks of over‐reliance, privacy concerns and emotional dependency.\n                          \n                        \n                      \n                      \n                        Implications for practice and/or policy\n                        \n                          \n                            Where commercial AI use is required and graded, institutions should protect students by avoiding assessment of emotional disclosure, prohibiting the sharing of sensitive information, using institutionally contracted platforms and offering non‐AI alternatives.\n                          \n                          \n                            Developers and institutions must provide clear warnings about the emotional effects of prolonged AI use, including that AI may encourage emotional disclosure, that emotional data may be collected and that over‐reliance on AI could reduce help‐seeking from peers, instructors or counselors.\n                          \n                          \n                            Faculty and institutions should treat students' early emotional openness as a cue for human‐led outreach and should scaffold students' evolving relationship with AI from technical use towards critical AI literacy and reflective engagement.\n                          \n                          \n                            Emotional engagement patterns may differ among undergraduate students and those in disciplines outside education, where differences in pedagogical training, reflective writing practices and AI use may influence outcomes; practitioners should therefore treat these findings as context‐specific.",
         "doi": "10.1111/bjet.70108",
@@ -97,6 +83,20 @@
           "Xi Lin",
           "Lingfei Luan",
           "Kristen Gregory"
+        ],
+        "published": "2026-12-16",
+        "journal": "British Journal of Educational Technology",
+        "venue": "British Journal of Educational Technology"
+      },
+      {
+        "title": "Beyond role‐play: A data‐grounded cognitive\n                    <scp>LLM</scp>\n                    simulation to enhance teacher self‐efficacy in collaborative learning design",
+        "abstract": "Abstract\n                  \n                    \n                    Designing effective collaborative learning remains challenging for teachers, primarily due to the opacity of emergent student interactions and the lack of safe environments for practice. Existing training tools often rely on ‘Human‐in‐the‐loop’ role‐playing, which limits the teacher's ability to observe autonomous group dynamics. To address this, we propose a ‘Human‐on‐the‐loop’ diagnostic rehearsal paradigm, implemented via a Data‐Grounded Cognitive simulation system. By integrating authentic learner data with an LLM‐driven cognitive architecture, the system simulates autonomous, multi‐turn collaborative trajectories, allowing teachers to rehearse their collaborative learning designs. We conducted a mixed‐methods pilot study with 22 in‐service mathematics teachers to evaluate the system. Quantitative survey results indicate that the DGC system improved teachers' design self‐efficacy and perceived usefulness, and intention to use compared to a baseline system, while maintaining high ease of use. Qualitative analysis further identifies a conceptual Double‐Loop Recursive Mechanism, illustrating a potential recursive cycle, where teachers described refining strategies within the simulation, applying them in real‐world teaching contexts, and returning to the system for further refinement. This work highlights the potential of Generative AI to transcend reactive role‐playing, serving instead as a sandbox for teachers to proactively engineer complex instructional designs.\n                  \n                  \n                    \n                    \n                      \n                        \n                          Practitioner notes\n                        \n                        \n                          What is already known about this topic\n                          \n                            \n                              Designing effective collaborative learning is cognitively demanding for teachers due to the difficulty of understanding student interactions.\n                            \n                            \n                              Existing teacher training simulation systems primarily use ‘Human‐in‐the‐loop’ simulations where teachers must participate by themselves, limiting their ability to observe autonomous group dynamics.\n                            \n                            \n                              Standard generative artificial intelligence simulation systems often rely on superficial personas and lack the cognitive depth to reflect authentic student misconceptions.\n                            \n                          \n                        \n                        \n                          What this paper adds\n                          \n                            \n                              Proposes a ‘Human‐on‐the‐loop’ paradigm that empowers teachers to operate as supervisory designers who orchestrate autonomous group dynamics for diagnostic rehearsal.\n                            \n                            \n                              Introduces the Data‐Grounded Cognitive architecture, which anchors agent behaviours in real‐world student data and explicit cognitive cycles.\n                            \n                            \n                              Evaluates the simulation system through a mixed‐methods study and identifies a ‘Double‐Loop Recursive Mechanism’ illustrating teachers' perceived translation of simulated insights into their intended classroom practices.\n                            \n                          \n                        \n                        \n                          Implications for practice and/or policy\n                          \n                            \n                              The simulation system provides a low‐stakes, safe practice environment for teachers to test pedagogical strategies without ethical concerns for real students.\n                            \n                            \n                              The simulation system presents possible explanations for simulated student errors, helping teachers develop diagnostic hypotheses and consider alternative teaching strategies.\n                            \n                            \n                              Integration of the simulation system into Teacher Professional Development may support teachers' design self‐efficacy and inform their grouping strategies.",
+        "doi": "10.1111/bjet.70105",
+        "url": "https://doi.org/10.1111/bjet.70105",
+        "authors": [
+          "Yu Yan",
+          "Changhao Liang",
+          "Hiroaki Ogata"
         ],
         "published": "2026-12-16",
         "journal": "British Journal of Educational Technology",
@@ -214,6 +214,33 @@
     ],
     "Journal of Computer Assisted Learning": [
       {
+        "title": "Can Large Language Models Achieve Human‐Level Accuracy in Classroom Dialogue Coding?",
+        "abstract": "ABSTRACT\n                  \n                    Background\n                    Classroom dialogue coding supports teaching analysis and improvement, but manual annotation is time‐consuming. Automated systems also struggle to identify the pedagogical functions of classroom dialogue without context.\n                  \n                  \n                    Objectives\n                    This study investigates whether the Depth Width Voting Framework (DWVF), a simple technical workflow, can improve the accuracy and stability of large language models (LLMs) in coarse‐grained and fine‐grained classroom dialogue coding through prompt guidance, dialogue context and prediction aggregation.\n                  \n                  \n                    Methods\n                    We analysed transcripts from 20 art and science lessons using a codebook based on the improved Flanders Interaction Analysis System (iFIAS). It comprises three dimensions and 11 categories. Seven LLMs were tested with three prompt strategies, with and without context and weighted voting. We compared performance across these LLMs and against fine‐tuned BERT and RoBERTa models. We also examined Qwen2.5 model sizes and analysed coding errors using confusion matrices, TF‐IDF analysis and representative examples.\n                  \n                  \n                    Results and Conclusions\n                    The best coarse‐grained configuration approached human annotation accuracy. Fine‐grained coding was less accurate, with errors involving spatial deictic expressions, disciplinary entity terms, colloquial pragmatic markers and technology‐related operation terms. Larger Qwen2.5 models were more accurate and stable across the tested conditions, with limited gains beyond 32B. DWVF provides a practical workflow for eliciting LLM coding capabilities and identifying classroom dialogue that needs expert review.",
+        "doi": "10.1002/jcal.70398",
+        "url": "https://doi.org/10.1002/jcal.70398",
+        "authors": [
+          "Xiaoqing Zhang",
+          "Zengyi Yu",
+          "Mingzi Zhang"
+        ],
+        "published": "2027-2",
+        "journal": "Journal of Computer Assisted Learning",
+        "venue": "Journal of Computer Assisted Learning"
+      },
+      {
+        "title": "How Learners Navigate Across Video and Articles: Behavioural Trace Indicators of Cross‐Modal Coordination and the Indirect Role of Mental Effort",
+        "abstract": "ABSTRACT\n                  \n                    Background\n                    Learners in multimodal multiple‐text environments must coordinate transient video and persistent text to build integrated understanding. Although navigation behaviours are increasingly captured as trace data, the cognitive processes linking these behaviours to integration outcomes remain incompletely understood.\n                  \n                  \n                    Objectives\n                    This study examined whether behavioural trace indicators of navigation in a video–article environment were associated with cross‐source integration performance, with mental effort examined as a potential mediator.\n                  \n                  \n                    Methods\n                    \n                      Fifty‐eight undergraduate students completed a learning task involving one instructional video and three articles. Three behavioural indicators were extracted from trace data: cross‐referencing density (\n                      XRef_density\n                      ), task‐relevant reading proportion (\n                      TRP\n                      ) and video rewinding frequency. The model also included mental effort, prior knowledge, intra‐source comprehension and cross‐source integration performance. Data were analysed using partial least squares structural equation modelling, with BIC‐based model comparison and out‐of‐sample predictive assessment.\n                    \n                  \n                  \n                    Results and Conclusions\n                    \n                      In the final model,\n                      XRef_density\n                      and\n                      TRP\n                      were retained as behavioural predictors of integration performance, with\n                      XRef_density\n                      emerging as the strongest predictor of both integration performance and mental effort. Beyond these direct associations, the findings provided tentative support for a possible indirect pathway through mental effort, which requires replication with larger samples. Model comparison supported cross‐source integration as the focal outcome in the preferred model, with intra‐source comprehension not retained in the final specification. Task‐relevant cross‐referencing density was positively associated with integration performance and was consistent with task‐relevant cross‐modal coordination. These findings highlight the potential value of navigation traces for understanding and supporting cross‐source learning, with implications for quality education in multimodal learning environments.",
+        "doi": "10.1002/jcal.70401",
+        "url": "https://doi.org/10.1002/jcal.70401",
+        "authors": [
+          "Tzu‐Chien Liu",
+          "Yi‐Chun Lin"
+        ],
+        "published": "2027-2",
+        "journal": "Journal of Computer Assisted Learning",
+        "venue": "Journal of Computer Assisted Learning"
+      },
+      {
         "title": "Correction to ‘The Impact of Gender, Academic Performance, and Programming Ability on Computational Thinking: Epistemic Network Analysis Based on Programming Tests’",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1002/jcal.70394",
@@ -232,33 +259,6 @@
           "Katharina Teich",
           "Conrad Borchers",
           "Nikol Rummel"
-        ],
-        "published": "2027-2",
-        "journal": "Journal of Computer Assisted Learning",
-        "venue": "Journal of Computer Assisted Learning"
-      },
-      {
-        "title": "Do Elementary Students Read Print and Digital Books Differently? Insights From Physiological and Self‐Report Measures",
-        "abstract": "ABSTRACT\n                  \n                    Background\n                    Reading from digital devices has become increasingly common for elementary school children in recent years. However, there is evidence that reading from print may be better than from digital devices for comprehension across age groups. It is not well understood if elementary school children process text from print books and digital devices differently.\n                  \n                  \n                    Objectives\n                    The purpose of the study is to compare elementary readers' processing of digital and print texts. Specifically examined are engagement, effort and metacognitive accuracy when reading from digital to reading from print.\n                  \n                  \n                    Methods\n                    \n                      In this study, elementary‐school children (\n                      N\n                       = 62) read from print and digital books while electrodermal activity (EDA) was measured in a counterbalanced, within‐subjects design. After reading, they reported their engagement, thoughts about their effort and understanding (metacognition) and recall of the text. They also answered transfer questions about the content.\n                    \n                  \n                  \n                    Results and Conclusions\n                    EDA medium differences indicated more engagement and effort when the elementary school children read from print compared to the digital book. In contrast, self‐report findings indicated no reliable differences in ratings between print and digital books for perceived effort, enjoyment and learning. However, children reported better remembering the content from the digital book in a forced‐choice comparison to paper books, although the actual recalls were not reliably different. Children reported that they read more frequently from paper than from screens, and 44.4% indicated reading as a use for a tablet. Transfer of learning and metacognitive accuracy were not reliably different across medium.",
-        "doi": "10.1002/jcal.70400",
-        "url": "https://doi.org/10.1002/jcal.70400",
-        "authors": [
-          "Virginia Clinton‐Lisell",
-          "Gabrielle Strouse",
-          "Alexia M. Langowski"
-        ],
-        "published": "2027-2",
-        "journal": "Journal of Computer Assisted Learning",
-        "venue": "Journal of Computer Assisted Learning"
-      },
-      {
-        "title": "Feature Engineered and Language Models: Resource Versus Performance Trade‐Offs in Assessing Students' Science Explanations",
-        "abstract": "ABSTRACT\n                  \n                    Background\n                    General‐Purpose Language Models (LMs) open up new possibilities for automated assessment through simple textual prompts and little to no supervised data. However, there are significant trade‐offs in using LMs compared to the more traditional feature‐based approaches (e.g., flexibility in use vs. limitations with model evaluation and computational cost).\n                  \n                  \n                    Objectives\n                    In this paper, we study how effective pre‐trained and fine‐tuned general‐purpose LMs are compared to feature‐engineered models.\n                  \n                  \n                    Methods\n                    With a case study assessing middle school students' written science explanations, we empirically investigate the differences in three feature‐engineered models, that is, logistic regression, decision tree and XGBoost and the six pre‐training–fine‐tuning of LMs, that is, zero‐shot, few‐shot, chain‐of‐thought and fine‐tuned Llama 3 and zero‐shot and fine‐tuned RoBERTa.\n                  \n                  \n                    Results and Conclusion\n                    Our results for the nine models across six scientific concepts show that supervised encoder‐decoder models fine‐tuned on task‐specific data generally perform better than large language models and feature‐based models. The best performing model across all scientific concepts was the fine‐tuned RoBERTa model, with F1 scores above 0.85 in all cases. Differences in model architecture affect the effectiveness of fine‐tuning, as similar high performance was not observed with a fine‐tuned Llama 3 model. With access to only a few examples, the Llama 3 few‐shot models with no supervision perform above chance with accuracies above 0.75, but show poor F1. Yet again, it is unclear if the flexibility in task redefinition without annotated data and model training (Llama 3 few‐shot) outweighs the drop in performance (compared to RoBERTa fine‐tuned). We conclude by presenting a discussion on these trade‐offs when selecting a suitable assessment model.",
-        "doi": "10.1002/jcal.70373",
-        "url": "https://doi.org/10.1002/jcal.70373",
-        "authors": [
-          "Shamya Karumbaiah",
-          "Ananya Ganesh"
         ],
         "published": "2027-2",
         "journal": "Journal of Computer Assisted Learning",
@@ -617,6 +617,20 @@
     ],
     "Journal of Educational Computing Research": [
       {
+        "title": "Understanding EFL Learners’ Acceptance of ChatGPT for English Learning: A Meta-Analysis of Core TAM Paths",
+        "abstract": "Studies of English as a foreign language (EFL) learners’ acceptance of ChatGPT, mostly based on the Technology Acceptance Model (TAM), report widely varying estimates. This meta-analysis synthesized 19 studies (\n                    N\n                    = 6187) on perceived ease of use, perceived usefulness, attitude, behavioral intention, and actual use. Zero-order correlations, which show how strongly two constructs are related, and standardized direct path coefficients, which show how much of that relation remains once other predictors are controlled, were pooled separately. All seven correlations were significant (\n                    r\n                    = .532 to .702). As direct paths, the three relations that TAM expects to be partly mediated were much weaker, and the path from ease of use to intention was near zero once usefulness and attitude were controlled. Attitude was the strongest direct predictor of intention. In 16 same-sample comparisons from four studies, correlations imputed from path coefficients differed from observed values by .227 on average, most for these three relations. Heterogeneity was high, and no moderator explained it reliably. All correlations remained significant without the ten Chinese studies, but all studies were from Asia, so estimates are provisional. The pattern is consistent with partial mediation, and TAM meta-analyses should not pool path coefficients with correlations.",
+        "doi": "10.1177/07356331261518248",
+        "url": "https://doi.org/10.1177/07356331261518248",
+        "authors": [
+          "Bingwei Li",
+          "Yanyu Yang",
+          "Qunhan Xiao"
+        ],
+        "published": "2026-12-17",
+        "journal": "Journal of Educational Computing Research",
+        "venue": "Journal of Educational Computing Research"
+      },
+      {
         "title": "Beyond the Single Chatbot: Designing a Multi-Agent AI Learning Environment for Adaptive English-Language Scaffolding, Formative Assessment, and Self-Regulated Learning",
         "abstract": "Generative artificial intelligence (AI) supports English as a foreign language (EFL) learning, but whether multi-agent AI orchestration outperforms single-agent generative AI remains unresolved. This quasi-experimental pretest–posttest study evaluated whether the Multi-Agent AI Learning Environment (MAILE) is associated with higher English performance and self-regulated learning (SRL) than a single-agent GPT-4o baseline (SAI) and a conventional digital learning control (CDL). One hundred and fifty undergraduate EFL students (\n                    n\n                    = 50 per condition; three intact sections, one per condition) at a private university in East Java, Indonesia participated for ten weeks. ANCOVA and bootstrapped mediation assessed English performance (30-item EPDT) and SRL (MSLQ composite). After pretest adjustment, the MAILE section scored 4.45 points higher than the SAI section (95% CI [2.69, 6.21]; about 1.3 items;\n                    d\n                    = 0.54 and 1.23 with unadjusted and residual SDs) and 7.35 points higher than the CDL section (\n                    d\n                    = 0.88, 2.02). SRL showed the same ordering but did not mediate the MAILE–SAI difference (indirect effect 95% CI [−0.52, 1.28]). Because MAILE combined orchestration with a protocol absent from SAI, and each condition was one section, differences cannot be attributed to orchestration or AI architecture alone. The study offers a replicable design and motivates protocol-matched replications.",
         "doi": "10.1177/07356331261518249",
@@ -667,19 +681,6 @@
           "Hewen Wu"
         ],
         "published": "2026-12-2",
-        "journal": "Journal of Educational Computing Research",
-        "venue": "Journal of Educational Computing Research"
-      },
-      {
-        "title": "Transforming Diabetes Education: A Systematic Review of Innovative and Evolving Digital Technologies",
-        "abstract": "Diabetes education is essential for clinical outcomes, yet conventional approaches remain constrained by limited scalability, personalization and sustained engagement. Existing reviews have examined individual technologies, with limited integration of pedagogical and behavioral perspectives. Following PRISMA guidelines, this systematic review synthesized 40 studies to comparatively evaluate Innovative and Evolving digital technologies for diabetes education. Three categories predominated: chatbots/conversational agents (58%), game-based learning (GBL; 25%) and extended reality (XR; 17%). XR supported immersive training and skill acquisition; GBL encompassed serious games and gamification for experiential learning and engagement; and chatbots ranged from rule-based systems for standardized information delivery to LLM-based systems offering flexible, potentially personalized interaction. Personalization involved educational adaptation, data integration and memory, while engagement strategies included game mechanics, anthropomorphic agents and accessible platforms. Methodological quality was assessed using the Mixed Methods Appraisal Tool (MMAT), with 85% of studies rated as high quality. However, clinical effectiveness evidence remains limited: 85% of studies were exploratory, descriptive, pilot, or quasi-experimental, whereas only 15% were randomized controlled trials, with few assessing long-term outcomes. Overall, evidence suggests benefits for knowledge, skills and short-term behaviors but highlights limited theoretical grounding, pedagogical depth and individualized adaptation.",
-        "doi": "10.1177/07356331261498696",
-        "url": "https://doi.org/10.1177/07356331261498696",
-        "authors": [
-          "Elahe Chaghari",
-          "Fakhroddin Noorbehbahani"
-        ],
-        "published": "2026-11-26",
         "journal": "Journal of Educational Computing Research",
         "venue": "Journal of Educational Computing Research"
       }
@@ -885,14 +886,14 @@
         "venue": "Early Childhood Research Quarterly"
       },
       {
-        "title": "Distinct roles of parental numeracy expectations and values in linking home numeracy activities to children’s numeracy skills",
+        "title": "Family engagement pathways in Early Head Start: Understanding how service use experiences shape parenting",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.ecresq.2026.12.006",
-        "url": "https://doi.org/10.1016/j.ecresq.2026.12.006",
+        "doi": "10.1016/j.ecresq.2026.12.004",
+        "url": "https://doi.org/10.1016/j.ecresq.2026.12.004",
         "authors": [
-          "Keyue Li",
-          "Chang Xu",
-          "Jike Qin"
+          "Ying Zhang",
+          "Qingyang Liu",
+          "Makayla Kepner"
         ],
         "published": "2027",
         "journal": "Early Childhood Research Quarterly",
@@ -971,73 +972,140 @@
   },
   "keyword_papers": [
     {
-      "paperId": "7e4dfefcbacb639faa8a6fc8224ab7e0d7acf827",
-      "title": "Investigating the higher education institutions’ guidelines and policies regarding the use of generative AI in teaching, learning, research, and administration",
-      "abstract": "This study examined the guidelines issued by the top 50 U.S. universities regarding the use of Generative AI (GenAI) in academic and administrative activities. Employing a mixed methods approach, the research combined topic modeling, sentiment analysis, and qualitative thematic analysis to provide a comprehensive understanding of institutional responses to GenAI. Topic modeling identified four core topics: Integration of GenAI in Learning and Assessment, GenAI in Visual and Multimodal Media, Security and Ethical Considerations in GenAI, and GenAI in Academic Integrity. These themes were further explored through sentiment analysis, which revealed highly positive attitudes towards GenAI across all institution types, with significant differences between faculty and student-targeted guidelines. Qualitative thematic analysis corroborated these findings and provided deeper insights, revealing that 94% of universities had faculty guidelines emphasizing the importance of establishing and communicating course-specific GenAI policies. This analysis also highlighted recurring themes such as academic integrity and privacy concerns, which aligned with the security and ethical considerations identified in the topic modeling. The study highlights the rapid evolution of GenAI guidelines in higher education and the need for flexible, stakeholder-specific policies that address both the opportunities and challenges presented by this technology.",
+      "paperId": "34e66f7b0ed93d2b17dfab3f836bfc58f849c3f0",
+      "title": "Learning machine learning with young children: exploring informal settings in an African context",
+      "abstract": "ABSTRACT Background and context Researchers have been investigating ways to demystify machine learning for students from kindergarten to twelfth grade (K–12) levels. As little evidence can be found in the literature, there is a need for additional research to understand and facilitate the learning experience of children while also considering the African context. Objective The purpose of this study was to explore how young children teach and develop their understanding of machine learning based technologies in playful and informal settings. Method Using a qualitative methodological approach through fine-grained analysis of video recordings and interviews, we analysed how 18 children aged 3–13 years constructed their interactions with a machine-based technology (Google’s Teachable Machine). Findings This study provides empirical support for the claim that Google’s Teachable Machine contributes to the development of data literacy and conceptual understanding across K–12 irrespective of the learners’ backgrounds. The results also confirmed children’s ability to infer the relationship between their own expressions and the output of the machine learning-based tool, thus, identifying the input-output relationships in machine learning. In addition, this study opens a discussion around differentials in emerging technology use across different contexts through participatory learning. Implications The results provide a baseline for future research on the topic and preliminary evidence to discern how children learn about machine learning in the African K–12 context.",
       "authors": [
-        "Yunjo An",
-        "J. Yu",
-        "Shadarra James"
+        "I. Sanusi",
+        "Kissinger Sunday",
+        "S. Oyelere"
       ],
-      "venue": "International Journal of Educational Technology in Higher Education",
-      "published": "2025-02-21",
-      "url": "https://doi.org/10.1186/s41239-025-00507-3",
-      "query": "generative AI learning education"
+      "venue": "Computer Science Education",
+      "published": "2023-02-07",
+      "url": "https://doi.org/10.1080/08993408.2023.2175559",
+      "query": "machine learning young children education"
     },
     {
-      "paperId": "c3cf3882ef339e3f5734c4c8008d9df228fcbf04",
-      "title": "A Systematic Review of Responses, Attitudes, and Utilization Behaviors on Generative AI for Teaching and Learning in Higher Education",
-      "abstract": "The utilization of Generative AI (GenAI) in higher education classrooms has significantly increased in recent years. Studies show that GenAI holds promise in impacting the learning experiences of both students and teachers, offering personalized learning and assessment opportunities. This study conducts a systematic review of the responses, attitudes, and behaviors related to the application of GenAI within higher education classrooms. To this end, we synthesized 99 papers published between 2020 and August 2024, focusing on the utilization of GenAI in higher education settings. The analysis addresses three key inquiries: responses, attitudes, and behaviors. This systematic review provides an updated understanding from psychological perspectives of GenAI’s role in the teaching and learning processes of higher education, with a particular emphasis on GenAI technologies.",
+      "paperId": "07259677c65b24e523198fe572953a32d41c6701",
+      "title": "Clustering Young Children’s Coding Project Scores with Machine Learning",
+      "abstract": "Engaging children in making creative coding projects is a popular approach for young children to develop computational skills. Children learn to transform their ideas and knowledge into personally meaningful projects. However, the connection between children’s coding competencies and their created coding projects remains unclear. This study explored how ScratchJr coding projects created by first and second graders (n=75) differed and whether the project focuses varied by the children’s coding competencies. ScratchJr is a free downloadable tablet game for children ages 5-7 to create animated stories and games. Through unsupervised machine learning algorithms, this study grouped coding project concepts by Principal Component Analysis then classified students into four groups by K-means. The results showed that students across the four groups focused on creating different aspects of the ScratchJr projects. Moreover, the median coding competency score of each student group also differed significantly. This study implies that young children with varying levels of coding competency tend to focus on creating different aspects of ScratchJr projects. Findings from this study can help to inform curriculum designers and teachers on essential approaches for guiding children in creating their own coding projects.",
       "authors": [
-        "Fan-Fan Wu",
-        "Yang Dang",
-        "Man-Li Li"
+        "Apittha Unahalekhaka",
+        "M. Bers"
       ],
-      "venue": "Behavioral Science",
-      "published": "2025-04-01",
-      "url": "https://doi.org/10.3390/bs15040467",
-      "query": "generative AI learning education"
+      "venue": "IEEE Global Engineering Education Conference",
+      "published": "2022-03-28",
+      "url": "https://doi.org/10.1109/EDUCON52537.2022.9766579",
+      "query": "machine learning young children education"
     },
     {
-      "paperId": "7365e7a141573a68231f9aa2538bef258b166756",
-      "title": "A generative AI teaching assistant for personalized learning in medical education",
-      "abstract": "Medical education faces a scalability crisis, where rising class sizes strain individualized instruction, while students increasingly adopt unvalidated Generative AI (GenAI) tools for individualized learning support. This study investigated how medical students integrate constrained GenAI systems into their self-directed learning practices using Retrieval-Augmented Generation (RAG), which limits large language model responses to instructor-curated materials, thereby reducing hallucinations while maintaining pedagogical utility. We deployed a RAG-based teaching assistant in a medical school basic science course across two consecutive cohorts, examining usage patterns, conversation content, and student feedback to understand adoption and learning behaviors. Students demonstrated strategic, context-dependent usage, with engagement intensifying during high-stakes assessment periods and substantial after-hours utilization. Users primarily sought clarification on foundational concepts and valued the system’s continuous availability and source-grounded responses. However, knowledge-base constraints that ensured accuracy also limited broader inquiries, creating tension between reliability and comprehensiveness that shaped how students incorporated the tool into their study routines. These findings provide empirical evidence of how medical students navigate constrained AI tools for self-directed learning, informing institutional strategies for integrating these technologies into pedagogical frameworks.",
+      "paperId": "9cfa16421e2e068ea93cc86281a5f010fd8b4c88",
+      "title": "Applying Machine Learning to Support Adults in Educating 0- to 36-Month-Old Children at Home: Theories and Experience from Vietnam",
+      "abstract": "This research presents the theoretical bases and practical experiences in Vietnam in applying machine learning to support adults in educating 0- to 36-month-old children at home. The paper also reports the findings of a scientific research project named “Researching and applying machine learning to support adults to educate young children aged 0-36 months in their families” at Vietnam National University, Hanoi. To be more specific, the authors have designed an AI-driven chatbot which acts as a babysitter to provide information and answer frequently-asked questions regarding at-home education of 0- to 36-month-old children following prevalent scripts or data. For simple questions the AI-driven babysitter chatbot will offer the answers on their own. For more complex ones, the chatbot will send them to teachers for solutions. During the process, the chatbot will do self-learning to enhance its ability to give more accurate and practical answers. Experiments show that the chatbot designed by the authors has successfully addressed limitations of the conventional counterparts. Additionally, it also provides accurate and reliable answers, as well as enhanced user experience thanks to trusted references and parents’ coordination in effective child education, ensuring quality and authenticity.",
       "authors": [
-        "T. Thesen",
-        "Soonbong Park"
+        "Chu Thi Hong Nhung",
+        "Giang Thị Hương Vũ",
+        "Dung Thi Phuong Nguyen"
       ],
-      "venue": "npj Digital Medicine",
-      "published": "2025-11-04",
-      "url": "https://doi.org/10.1038/s41746-025-02022-1",
-      "query": "generative AI learning education"
+      "venue": "Journal of Posthumanism",
+      "published": "2025-04-09",
+      "url": "https://doi.org/10.63332/joph.v5i3.705",
+      "query": "machine learning young children education"
     },
     {
-      "paperId": "1e05df4cb4c1761cb52ef33caafb12bf27544ada",
-      "title": "Exploring How AI Literacy and Self-Regulated Learning Relate to Student Writing Performance and Well-Being in Generative AI-Supported Higher Education",
-      "abstract": "The integration of generative artificial intelligence (GAI) into higher education is transforming students’ learning processes, academic performance, and psychological well-being. Despite the increasing adoption of GAI tools, the mechanisms through which students’ AI literacy and self-regulated learning (SRL) relate to their academic and emotional experiences remain underexplored. This study investigates how AI literacy and SRL are associated with writing performance and digital well-being among university students in GAI-supported higher learning contexts. A survey was administered to 257 students from universities in China, and structural equation modeling was used to examine the hypothesized relationships. Results show that both AI literacy and SRL significantly and positively predict students’ writing performance, with SRL having a stronger effect. Moreover, AI literacy shows a positive association with GAI-driven well-being, with writing performance serving as a partial mediator in this relationship. These findings suggest that fostering both technological competencies and effective learning strategies may support students’ academic outcomes while supporting their psychological well-being in AI-enriched educational environments. By integrating AI literacy and SRL into a unified model, this study contributes to the growing body of research on GAI-driven well-being in higher education and offers practical implications for cultivating balanced and sustainable learning experiences in the age of GAI.",
+      "paperId": "712daa3cf5a39d0f3c729020934eb5876276ad48",
+      "title": "Learning machine learning with very young children: Who is teaching whom?",
+      "abstract": "Abstract While artificial intelligence and machine learning is becoming a commonplace feature of people’s everyday lives, so far few theoretical or empirical studies have focused on investigating it in K-12​ education. Drawing on the sociocultural theory of learning and participation, this case study explored how six very young children taught and explored Google’s Teachable Machine in nonschool settings. Through fine-grained analysis of video recordings and interviews with the children, the article illustrates the content and the process of teaching where 3–9 year old children were producing machine learning data sets and models as well as observing, exploring, and explaining their own interaction with machine learning systems. The results illustrate the quick-paced and embodied nature of the child-computer interaction that also supported children to reason about the relationship between their own bodily expressions and the output of an interactive ML-based tool. The article concludes with discussions on the emergent process of teaching and learning as well as on ways of promoting children’s participation and sense of agency in the age of machine learning.",
       "authors": [
-        "Jia-Jia Shi",
-        "Wei-Tong Liu",
-        "Ke Hu"
+        "Henriikka Vartiainen",
+        "M. Tedre",
+        "Teemu Valtonen"
       ],
-      "venue": "Behavioral Science",
-      "published": "2025-05-01",
-      "url": "https://doi.org/10.3390/bs15050705",
-      "query": "generative AI learning education"
+      "venue": "Int. J. Child Comput. Interact.",
+      "published": "2020-09-01",
+      "url": "https://doi.org/10.1016/j.ijcci.2020.100182",
+      "query": "machine learning young children education"
     },
     {
-      "paperId": "d44b39279750970c9dd4c7151df49e0f9faef87a",
-      "title": "Machine Learning and Generative AI in Learning Analytics for Higher Education: A Systematic Review of Models, Trends, and Challenges",
-      "abstract": "This systematic review examines how machine learning (ML) and generative AI (GenAI) have been integrated into learning analytics (LA) in higher education (2018–2025). Following PRISMA 2020, we screened 9590 records and included 101 English-language, peer-reviewed empirical studies that applied ML or GenAI within LA contexts. Records came from 12 databases (last search 15 March 2025), and the results were synthesized via thematic clustering. ML approaches dominate LA tasks, such as engagement prediction, dropout-risk modelling, and academic-performance forecasting, whereas GenAI—mainly transformer models like GPT-4 and BERT—is emerging in real-time feedback, adaptive learning, and sentiment analysis. Studies spanned world regions. Most ML papers (n = 75) examined engagement or dropout, while GenAI papers (n = 26) focused on adaptive feedback and sentiment analysis. No formal risk-of-bias assessment was conducted due to heterogeneity. While ML methods are well-established, GenAI applications remain experimental and face challenges related to transparency, pedagogical grounding, and implementation feasibility. This review offers a comparative synthesis of paradigms and outlines future directions for responsible, inclusive, theory-informed AI use in education.",
+      "paperId": "df2a61bdd82a723bebe6ba5d095a13ddbebe8062",
+      "title": "Introducing Machine Learning Through a Multisensory Approach for Young People with Down Syndrome",
+      "abstract": "This paper presents an ongoing educational activity to introduce Machine Learning concepts to children and young people with Down Syndrome. In Brazil, the lack of a standard for Computer Science Education until 2022 led to disparities, with public schools often lacking resources. A 2022 regulation made Computing mandatory in K-12, aligning with the Brazilian National Common Curricular Base, which includes Artificial Intelligence-related competencies. In the Brazilian context, Computing is still not part of the school curriculum for most students without disabilities. Students with developmental disorders, such as Down Syndrome, have even less access to activities designed to teach computational skills in their learning environments. However, it is possible to observe that, when provided with technologies adapted to their needs, these students can learn and develop effectively. Therefore, this work proposes a multisensory unplugged activity tailored to introduce Machine Learning concepts to people with Down Syndrome. Given the multisensory approach, we expect to observe benefits beyond computational learning, promoting the development of fine motor skills through a playful and fun experience.",
       "authors": [
-        "M. Rodriguez-Ortiz",
-        "P. C. Santana-Mancilla",
-        "L. Anido-Rifón"
+        "L. Aquini",
+        "J. Veiga",
+        "T. Primo"
       ],
-      "venue": "Applied Sciences",
-      "published": "2025-08-05",
-      "url": "https://doi.org/10.3390/app15158679",
-      "query": "generative AI learning education"
+      "venue": "Anais do XXXVI Simpósio Brasileiro de Informática na Educação (SBIE 2025)",
+      "published": "2025-11-24",
+      "url": "https://doi.org/10.5753/sbie.2025.12590",
+      "query": "machine learning young children education"
+    },
+    {
+      "paperId": "e6373f71a3ea60b2f0c0e9e38f9b6d4217719c19",
+      "title": "The impact of educational robot R1 on the development of emotional intelligence in preschool-aged children",
+      "abstract": "The study investigates the impact of the educational robot R1 on the development of emotional intelligence in preschool-aged children. Employing a convergent mixed methods design with a quasi-experimental pre-test/post-test structure and elements of an embedded case study, the research was conducted in a kindergarten in Athens with 21 children aged 4 to 6 years, including both typically and atypically developing children. Quantitative data were collected through rating rubrics, evaluation sheets, and worksheets, while qualitative insights were obtained via semi-structured interviews and observation. The findings revealed a significant increase in children's emotional intelligence scores across four domains—recognition of emotions, expression of emotions, regulation of emotions, and social skills—following the interventions. Children demonstrated enhanced emotional vocabulary, self-awareness, management of emotions, and collaborative behaviors. The robot served as a socially engaging tool, promoting both affective learning and peer interaction. These results support the integration of educational robotics into early childhood education to foster emotional and social development in inclusive and diverse classroom environments.",
+      "authors": [
+        "Gregoria Mavrogianni",
+        "Chara Papoutsi",
+        "Konstantinos Skordoulis"
+      ],
+      "venue": "GSC Advanced Research and Reviews",
+      "published": "2025-07-30",
+      "url": "https://doi.org/10.30574/gscarr.2025.24.1.0188",
+      "query": "educational robot children preschool"
+    },
+    {
+      "paperId": "1f85242eef40b860dc772c551839c64f9805021c",
+      "title": "Object Recognition-Based Second Language Learning Educational Robot System for Chinese Preschool Children",
+      "abstract": "Research in psychology, pedagogy, and physiology has shown that learning a second language will be a great benefit to preschool children. Compared with adults, children have more advantages in learning, such as better pronunciation and intonation. However, because of children’s inattention, the effects of the second language education in many preschools are not ideal in China. To make children learn the second language effectively, it should be integrated into their daily lives and in line with their interests. In this paper, an educational robot system with object recognition technology is introduced, which aims to provide innovative second language learning services for preschool children in China. The proposed system combines object recognition and projection with English teaching and makes objects in daily life more interesting with projected animation to attract children’s attention. On the projection screen, children can interact with a robot by touch or movement and can easily trigger more interactive effects. To evaluate the effectiveness of the proposed system, we conducted an experiment, and the results showed that the system can improve the language learning efficiency for the Chinese preschool children by interacting with objects under proper guidance.",
+      "authors": [
+        "Qin Wu",
+        "Sirui Wang",
+        "Jiashuo Cao"
+      ],
+      "venue": "IEEE Access",
+      "published": "2019",
+      "url": "https://doi.org/10.1109/ACCESS.2018.2890438",
+      "query": "educational robot children preschool"
+    },
+    {
+      "paperId": "8f512823204abb6b2fa951f6210922118b682fbd",
+      "title": "The Impact of Educational Robotics on the Executive Functions of Preschool Children",
+      "abstract": "This quasi-experimental study examines the impact of an educational robotics program on the development of executive functions (EF) in preschool children in Morocco. Throughout the school year, 84 pupils from two schools in Rabat and Salé participated in a progressive program that combined unplugged activities with the exploration of the Bee-Bot robot. Five key dimensions (planning, working memory, cognitive flexibility, problem-solving, and collaboration) were assessed using a 22-indicator grid to measure the children’s progress in these areas. Data collection occurred over a seven-day period. Statistical analysis highlighted significant inter-dimensional correlations (0.533 ≤ r ≤ 0.931, p < 0.001), indicating a strong interdependence between the skills developed and higher mean scores for the early stages of the program (notably spatial planning and getting to grips with the Bee-Bot). Conversely, problem-solving and collaboration, although more demanding, appeared to be closely linked (r = 0.931), suggesting that the consolidation of individual problem-solving skills creates favorable conditions for mutual aid and collective work. These results confirm that the gradual, supervised integration of educational robotics can enhance executive functions in early childhood by engaging working memory, inhibitory control, and cognitive flexibility through structured, interactive activities. This study thus contributes to a better understanding of the potential of educational robotics in a non-Western context and lays the groundwork for future longitudinal and comparative research exploring how cultural and pedagogical factors influence early childhood learning outcomes.",
+      "authors": [
+        "Mountassir Zemzami",
+        "Majda Zbat"
+      ],
+      "venue": "Journal of Hunan University Natural Sciences",
+      "published": "2025-05-31",
+      "url": "https://doi.org/10.55463/issn.1674-2974.52.4.7",
+      "query": "educational robot children preschool"
+    },
+    {
+      "paperId": "8cfad96bdc417260bea5e5a7771fe1efe57f96d8",
+      "title": "Educators' perspectives on working with a humanoid robot in a French preschool class for autistic children",
+      "abstract": "Abstract not available.",
+      "authors": [
+        "P. Garnier",
+        "K. Martel",
+        "Julie Dachez"
+      ],
+      "venue": "Journal of Research in Special Educational Needs",
+      "published": "2023-01-06",
+      "url": "https://doi.org/10.1111/1471-3802.12588",
+      "query": "educational robot children preschool"
+    },
+    {
+      "paperId": "6cb24b8afd09742a74b5af2a25607ccf1db876ec",
+      "title": "The Impact of AI-based Smart Robot Education on the Sociality of Preschool Children Mediated by Creative Problem-solving and Linguistic Expression",
+      "abstract": "This research investigates the educational effectiveness of a smart robot program integrated with Artificial Intelligence (AI) on the sociality of preschool children, particularly focusing on the mediating roles of creative problem-solving and linguistic expression. As the Fourth Industrial Revolution reshapes the educational landscape, AI-driven media have emerged as a ‘Social catalyst’ that significantly accelerates early childhood development. This study employed a quantitative experimental design involving a large-scale sample of 300 preschool children (150 boys and 150 girls) aged 5 to 6 years from various kindergartens in Sejong City. The participants were divided into an experimental group (n=150) that engaged in a 12-week AI-based smart robot program and a control group (n=150) that followed a traditional curriculum. Data were collected through the Social Skills Rating System (SSRS), Torrance Tests of Creative Thinking (TTCT), and standardized linguistic assessments. The results demonstrate that the AI voice-interactive robot program significantly augmented children's sociality scores across all sub-factors. Notably, mediation analysis confirmed that linguistic expression acted as a more potent mediator (<i>b</i> =.45, <i>p</i> <.001) compared to creative problem-solving (<i>b</i> =.38, <i>p </i><.01), identifying vocal interaction as the primary driver of social development. Statistical analysis further revealed that these variables partially mediated the relationship between AI interaction and sociality. Furthermore, while both genders showed significant improvement, girls demonstrated higher engagement in emotional rapport via voice interaction, whereas boys exhibited greater gains in task-oriented problem-solving. This study concludes that pedagogically sound AI voice-interactive tools are effective for fostering social development in young learners. These findings provide practical implications for educators and media content developers to design immersive and interactive AI educational environments.",
+      "authors": [
+        "Hong Yun"
+      ],
+      "venue": "Humanities and Social Sciences",
+      "published": "2026-03-31",
+      "url": "https://doi.org/10.11648/j.hss.20261402.18",
+      "query": "educational robot children preschool"
     }
   ],
   "hot_topics": [
@@ -1046,26 +1114,12 @@
       "name": "增强现实与虚拟现实",
       "subtitle": "AR / VR in Early Education",
       "icon": "🥽",
-      "count": 60,
+      "count": 64,
       "keywords": [
         "AR",
-        "augmented reality",
         "immersive",
+        "augmented reality",
         "virtual reality"
-      ]
-    },
-    {
-      "id": "ai_tools",
-      "name": "AI工具与教育应用",
-      "subtitle": "AI Tools in Education",
-      "icon": "🤖",
-      "count": 24,
-      "keywords": [
-        "generative AI",
-        "large language model",
-        "artificial intelligence",
-        "GPT",
-        "machine learning"
       ]
     },
     {
@@ -1073,26 +1127,27 @@
       "name": "家校技术整合",
       "subtitle": "Technology Integration at Home & School",
       "icon": "🏫",
-      "count": 23,
+      "count": 29,
       "keywords": [
         "teacher",
-        "classroom",
+        "parent",
         "school",
-        "preschool teacher",
-        "parent"
+        "classroom",
+        "preschool teacher"
       ]
     },
     {
-      "id": "early_literacy",
-      "name": "早期读写与数学能力",
-      "subtitle": "Early Literacy & Early Math",
-      "icon": "📚",
-      "count": 9,
+      "id": "ai_tools",
+      "name": "AI工具与教育应用",
+      "subtitle": "AI Tools in Education",
+      "icon": "🤖",
+      "count": 25,
       "keywords": [
-        "writing",
-        "reading",
-        "numeracy",
-        "early literacy"
+        "machine learning",
+        "artificial intelligence",
+        "large language model",
+        "generative AI",
+        "ChatGPT"
       ]
     },
     {
@@ -1100,25 +1155,13 @@
       "name": "计算思维与编程教育",
       "subtitle": "Computational Thinking & Coding",
       "icon": "💻",
-      "count": 9,
+      "count": 12,
       "keywords": [
-        "computational thinking",
         "coding",
+        "algorithm",
+        "computer science",
+        "computational thinking",
         "programming"
-      ]
-    },
-    {
-      "id": "game_learning",
-      "name": "游戏化与自适应学习",
-      "subtitle": "Game-based & Adaptive Learning",
-      "icon": "🎮",
-      "count": 8,
-      "keywords": [
-        "personalized learning",
-        "adaptive learning",
-        "play",
-        "game-based",
-        "gamification"
       ]
     },
     {
@@ -1126,12 +1169,37 @@
       "name": "社会情感发展",
       "subtitle": "Social-Emotional Development",
       "icon": "❤️",
-      "count": 8,
+      "count": 9,
       "keywords": [
         "emotion",
+        "social development",
         "empathy",
         "wellbeing",
         "social-emotional"
+      ]
+    },
+    {
+      "id": "robots",
+      "name": "机器人与智能交互代理",
+      "subtitle": "Robots & Intelligent Interactive Agents",
+      "icon": "💬",
+      "count": 8,
+      "keywords": [
+        "chatbot",
+        "robot"
+      ]
+    },
+    {
+      "id": "early_literacy",
+      "name": "早期读写与数学能力",
+      "subtitle": "Early Literacy & Early Math",
+      "icon": "📚",
+      "count": 8,
+      "keywords": [
+        "vocabulary",
+        "writing",
+        "reading",
+        "early literacy"
       ]
     },
     {
@@ -1139,13 +1207,24 @@
       "name": "认知发展与学习科学",
       "subtitle": "Cognitive Development & Learning Science",
       "icon": "🧠",
-      "count": 6,
+      "count": 7,
       "keywords": [
+        "attention",
         "executive function",
-        "metacognition",
         "working memory",
         "cognitive development",
         "self-regulation"
+      ]
+    },
+    {
+      "id": "game_learning",
+      "name": "游戏化与自适应学习",
+      "subtitle": "Game-based & Adaptive Learning",
+      "icon": "🎮",
+      "count": 7,
+      "keywords": [
+        "play",
+        "game"
       ]
     },
     {
@@ -1155,21 +1234,10 @@
       "icon": "📱",
       "count": 4,
       "keywords": [
-        "digital technology",
         "tablet",
+        "digital technology",
         "digital learning",
         "digital media"
-      ]
-    },
-    {
-      "id": "robots",
-      "name": "机器人与智能交互代理",
-      "subtitle": "Robots & Intelligent Interactive Agents",
-      "icon": "💬",
-      "count": 3,
-      "keywords": [
-        "chatbot",
-        "conversational agent"
       ]
     }
   ]
