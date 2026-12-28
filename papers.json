@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-27 07:55 UTC",
+  "updated_at": "2026-12-28 08:57 UTC",
   "digest": null,
   "journal_papers": {
     "Computers & Education": [
+      {
+        "title": "Using the Four Pillars Framework and SQD2 model to assess the design and implementation of technology infusion in preservice teacher education programs",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.compedu.2026.105828",
+        "url": "https://doi.org/10.1016/j.compedu.2026.105828",
+        "authors": [
+          "Arlene C. Borthwick",
+          "Jon M. Clausen",
+          "David Rutledge"
+        ],
+        "published": "2027-5",
+        "journal": "Computers & Education",
+        "venue": "Computers & Education"
+      },
       {
         "title": "What, not just where: A multimodal embedding approach to visual attention",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
@@ -53,20 +67,6 @@
           "Erdogan Kaya",
           "Dai Gu",
           "Ezgi Yesilyurt"
-        ],
-        "published": "2027-4",
-        "journal": "Computers & Education",
-        "venue": "Computers & Education"
-      },
-      {
-        "title": "Large language models approach human expert performance in coding self-regulated learning strategies",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.compedu.2026.105822",
-        "url": "https://doi.org/10.1016/j.compedu.2026.105822",
-        "authors": [
-          "Matúš Brziak",
-          "Kamila Urban",
-          "Veronika Hein"
         ],
         "published": "2027-4",
         "journal": "Computers & Education",
@@ -214,6 +214,20 @@
     ],
     "Journal of Computer Assisted Learning": [
       {
+        "title": "Exploring Complementarity in the Interaction of Teachers and Artificial Intelligence: A Sociotechnical Systems Perspective",
+        "abstract": "ABSTRACT\n                  \n                    Background\n                    Rather than considering Artificial Intelligence as a technology for automating teaching tasks and replacing teachers, it is necessary to acknowledge the transformatory role technologies can have on teaching and learning practices. Perspectives of complementarity of AI and the teaching profession have been proposed but not yet holistically described.\n                  \n                  \n                    Objective\n                    Through the lens of recent models of hybrid intelligent systems, distributed cognition and sociocultural theory, we propose a sociotechnical framework for teacher–AI complementarity that explains how complementarity emerges from teacher–AI interaction in pedagogical tasks, how knowledge, skills and capabilities are coordinated between teacher and AI and how various sociotechnical conditions shape complementarity.\n                  \n                  \n                    Methods\n                    Based on a theory‐building approach, the framework is initially used to systematize the recent literature on teacher–AI complementarity. We then analyse three propositions through seven cases of teacher–AI interaction in authentic educational settings by analysing characteristics of the AI tools used in the cases, characteristics of the teachers interacting with these and the specific deployment conditions.\n                  \n                  \n                    Results and Conclusions\n                    The case‐based analysis illustrates different configurations of teacher–AI complementarity across creation, regulation and diagnosis tasks. It highlights the importance of teachers' contextual pedagogical judgement, the coordination of human and AI capabilities and the conditions under which AI‐generated information becomes actionable in teaching practice. We close by discussing several research strands to further develop the framework and test its applicability.",
+        "doi": "10.1002/jcal.70408",
+        "url": "https://doi.org/10.1002/jcal.70408",
+        "authors": [
+          "Tobias Ley",
+          "Mutlu Cukurova",
+          "Justin Edwards"
+        ],
+        "published": "2027-2",
+        "journal": "Journal of Computer Assisted Learning",
+        "venue": "Journal of Computer Assisted Learning"
+      },
+      {
         "title": "Interest Personalisation and Narrative Design in Game‐Based Language Learning",
         "abstract": "ABSTRACT\n                  \n                    Background\n                    Game‐based learning (GBL) is a promising approach to foster engagement by combining playful elements with cognitively demanding tasks. Although narrative design and personalisation have been shown to support immersion, motivation and learning, their unique and combined effects remain unclear. Consequently, there is a need to investigate how narrative design and personalised, interest‐based contexts influence learner engagement and instructional effectiveness.\n                  \n                  \n                    Objectives\n                    This study examines the influence of narratives and individually interesting contexts in interactive learning environments such as games on engagement, immersion, motivation, self‐efficacy, boredom, amotivation and learning gains.\n                  \n                  \n                    Method\n                    \n                      A randomised 2 × 2 between‐subjects experimental design (\n                      N\n                       = 137) manipulated the context of individual interest (high vs. low individual interest) and narrative integration (narrative vs. non‐narrative design) in second language learning tasks. Participants completed compulsory and optional exercises under varying narrative and context conditions. Dependent measures included attitude towards the assigned topic, narrative immersion, engagement, boredom, motivation, amotivation, self‐efficacy and knowledge gains. General attitudes towards narratives and prior knowledge were controlled as covariates.\n                    \n                  \n                  \n                    Results and Conclusions\n                    Integrating a narrative significantly increased immersion and engagement, as participants voluntarily completed more exercises when a story was integrated into the task. By contrast, personalising contexts based on individual interest improved attitudes towards the material, but did not increase motivation, self‐efficacy or learning gains. These findings suggest that narrative design is a strong driver of engagement and immersion, while the benefits of the context of individual interest may require deeper integration into the storyline. Narrative‐based approaches thus hold promise for more engaging and effective digital learning environments.",
         "doi": "10.1002/jcal.70407",
@@ -254,21 +268,23 @@
         "published": "2027-2",
         "journal": "Journal of Computer Assisted Learning",
         "venue": "Journal of Computer Assisted Learning"
-      },
-      {
-        "title": "Mathematics Teachers' Artificial Intelligence Literacy: A Convergent Mixed‐Methods Study",
-        "abstract": "ABSTRACT\n                  \n                    Background\n                    The rapid development of artificial intelligence (AI) technologies can transform teaching and evaluation processes, particularly in mathematics education. In this context, teachers' AI literacy plays a critical role in using AI effectively and ethically.\n                  \n                  \n                    Objective\n                    This study aims to determine mathematics teachers' AI literacy levels and examine relationships among the dimensions of awareness, usage, ethics and evaluation.\n                  \n                  \n                    Method\n                    The study used a convergent mixed‐methods design. The study collected quantitative data from 126 mathematics teachers using the Artificial Intelligence Literacy Scale, and qualitative data through individual and focus group interviews with 20 teachers. The quantitative and qualitative data were analysed separately and then integrated by comparing findings across the four AI literacy dimensions to identify convergence, complementarity, and divergence and generate meta‐inferences.\n                  \n                  \n                    Results\n                    Teachers' awareness and evaluation levels regarding artificial intelligence are relatively high, while their usage levels are low. Significant and positive correlations were found across all sub‐dimensions. Qualitative findings indicate that teachers see AI as useful for lesson planning and evaluation; however, they limit its classroom use because of technical inadequacies, pedagogical uncertainties, and ethical concerns.\n                  \n                  \n                    Conclusion\n                    The findings reveal a clear gap between teachers' awareness of AI and its classroom applications. Continuous professional development programs focusing on pedagogy, ethics and practical application are needed to bridge this gap.",
-        "doi": "10.1002/jcal.70402",
-        "url": "https://doi.org/10.1002/jcal.70402",
-        "authors": [
-          "Ahsen Filiz"
-        ],
-        "published": "2027-2",
-        "journal": "Journal of Computer Assisted Learning",
-        "venue": "Journal of Computer Assisted Learning"
       }
     ],
     "Computers in Human Behavior": [
+      {
+        "title": "Rewiring conflict: Downstream neural effects of VR-based intergroup interventions on conflict-related content processing",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.chb.2026.109285",
+        "url": "https://doi.org/10.1016/j.chb.2026.109285",
+        "authors": [
+          "Eli Adler",
+          "Yossi Hasson",
+          "Béatrice S. Hasler"
+        ],
+        "published": "2027-5",
+        "journal": "Computers in Human Behavior",
+        "venue": "Computers in Human Behavior"
+      },
       {
         "title": "Perceived (mis)alignment in generative artificial intelligence varies across countries",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
@@ -280,19 +296,6 @@
           "Steve Rathje"
         ],
         "published": "2027-5",
-        "journal": "Computers in Human Behavior",
-        "venue": "Computers in Human Behavior"
-      },
-      {
-        "title": "Ghost in the machine: Biased AI output about stigmatized groups erodes trust in AI systems",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.chb.2026.109284",
-        "url": "https://doi.org/10.1016/j.chb.2026.109284",
-        "authors": [
-          "Wyeth Rossi",
-          "Alex Borgella"
-        ],
-        "published": "2027-4",
         "journal": "Computers in Human Behavior",
         "venue": "Computers in Human Behavior"
       },
@@ -311,6 +314,19 @@
         "venue": "Computers in Human Behavior"
       },
       {
+        "title": "Ghost in the machine: Biased AI output about stigmatized groups erodes trust in AI systems",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.chb.2026.109284",
+        "url": "https://doi.org/10.1016/j.chb.2026.109284",
+        "authors": [
+          "Wyeth Rossi",
+          "Alex Borgella"
+        ],
+        "published": "2027-4",
+        "journal": "Computers in Human Behavior",
+        "venue": "Computers in Human Behavior"
+      },
+      {
         "title": "After AI checks, who consolidates? Responsibility allocation in human–GenAI inquiry",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1016/j.chb.2026.109278",
@@ -318,20 +334,6 @@
         "authors": [
           "Chia-Mei Lu",
           "Shu Ching Yang"
-        ],
-        "published": "2027-4",
-        "journal": "Computers in Human Behavior",
-        "venue": "Computers in Human Behavior"
-      },
-      {
-        "title": "From app open to app close: Function and well-being across TikTok sessions",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.chb.2026.109271",
-        "url": "https://doi.org/10.1016/j.chb.2026.109271",
-        "authors": [
-          "Sabrina F. Norwood",
-          "Tamás A. Földes",
-          "Nick Ballou"
         ],
         "published": "2027-4",
         "journal": "Computers in Human Behavior",
@@ -437,6 +439,19 @@
         "venue": "Interactive Learning Environments"
       },
       {
+        "title": "To correct or to be corrected? EFL learners’ speaking engagement across two AI-assisted speaking conditions",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1080/10494820.2026.2777775",
+        "url": "https://doi.org/10.1080/10494820.2026.2777775",
+        "authors": [
+          "Liangjie Fan",
+          "Yiran Du"
+        ],
+        "published": "2026-12-21",
+        "journal": "Interactive Learning Environments",
+        "venue": "Interactive Learning Environments"
+      },
+      {
         "title": "Conceptualizing and measuring AI-guided tour service quality in museums: development and validation of a multidimensional scale in the Chinese context",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1080/10494820.2026.2767861",
@@ -445,19 +460,6 @@
           "Ruohan Mao",
           "Junjie Jiang",
           "Huijing Yu"
-        ],
-        "published": "2026-12-21",
-        "journal": "Interactive Learning Environments",
-        "venue": "Interactive Learning Environments"
-      },
-      {
-        "title": "To correct or to be corrected? EFL learners’ speaking engagement across two AI-assisted speaking conditions",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10494820.2026.2777775",
-        "url": "https://doi.org/10.1080/10494820.2026.2777775",
-        "authors": [
-          "Liangjie Fan",
-          "Yiran Du"
         ],
         "published": "2026-12-21",
         "journal": "Interactive Learning Environments",
@@ -860,20 +862,6 @@
         "venue": "Early Childhood Research Quarterly"
       },
       {
-        "title": "How does school readiness mediate socio-economic inequalities in educational outcomes? Findings from the UK Millennium Cohort Study",
-        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1016/j.ecresq.2026.11.007",
-        "url": "https://doi.org/10.1016/j.ecresq.2026.11.007",
-        "authors": [
-          "Gianmaria Niccodemi",
-          "Yu Wei Chua",
-          "Michelle Black"
-        ],
-        "published": "2027",
-        "journal": "Early Childhood Research Quarterly",
-        "venue": "Early Childhood Research Quarterly"
-      },
-      {
         "title": "Teachers’ perceptions of closeness and conflict and educational outcomes: Socioeconomic variation among kindergarten latinx students",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
         "doi": "10.1016/j.ecresq.2026.11.008",
@@ -882,6 +870,20 @@
           "Claudia L. Galindo",
           "Jiehui Zhao",
           "Ting-Yu Chung"
+        ],
+        "published": "2027",
+        "journal": "Early Childhood Research Quarterly",
+        "venue": "Early Childhood Research Quarterly"
+      },
+      {
+        "title": "How does school readiness mediate socio-economic inequalities in educational outcomes? Findings from the UK Millennium Cohort Study",
+        "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
+        "doi": "10.1016/j.ecresq.2026.11.007",
+        "url": "https://doi.org/10.1016/j.ecresq.2026.11.007",
+        "authors": [
+          "Gianmaria Niccodemi",
+          "Yu Wei Chua",
+          "Michelle Black"
         ],
         "published": "2027",
         "journal": "Early Childhood Research Quarterly",
@@ -974,74 +976,140 @@
   },
   "keyword_papers": [
     {
-      "paperId": "cd37403ce5ea053033313ae2ad260b487d6ad6ec",
-      "title": "Effects of Excessive Screen Time on Child Development: An Updated Review and Strategies for Management",
-      "abstract": "Children's heavy reliance on screen media has raised serious public health issues since it might harm their cognitive, linguistic, and social-emotional growth. This study examines the effects of screen time on many developmental domains and covers management and limitation techniques for kids' screen usage. Screen media has a wide range of cognitive consequences, with both beneficial and detrimental effects noted. Screens can improve education and learning; however, too much time spent in front of a screen and multitasking with other media has been related to worse executive functioning and academic performance. As screen time reduces the amount and quality of interactions between children and their caregivers, it can also have an impact on language development. Contextual elements like co-viewing and topic appropriateness are key in determining how language development is impacted. Additionally, excessive screen usage has detrimental effects on social and emotional growth, including a rise in the likelihood of obesity, sleep disorders, and mental health conditions including depression and anxiety. It can obstruct the ability to interpret emotions, fuel aggressive conduct, and harm one's psychological health in general. Setting boundaries, utilizing parental controls, and demonstrating good screen behavior are all techniques that parents may use to manage children's screen usage. We can reduce the possible negative impacts of excessive screen time and promote children's healthy development and well-being by increasing knowledge and encouraging alternative activities that stimulate development.",
+      "paperId": "7e4dfefcbacb639faa8a6fc8224ab7e0d7acf827",
+      "title": "Investigating the higher education institutions’ guidelines and policies regarding the use of generative AI in teaching, learning, research, and administration",
+      "abstract": "This study examined the guidelines issued by the top 50 U.S. universities regarding the use of Generative AI (GenAI) in academic and administrative activities. Employing a mixed methods approach, the research combined topic modeling, sentiment analysis, and qualitative thematic analysis to provide a comprehensive understanding of institutional responses to GenAI. Topic modeling identified four core topics: Integration of GenAI in Learning and Assessment, GenAI in Visual and Multimodal Media, Security and Ethical Considerations in GenAI, and GenAI in Academic Integrity. These themes were further explored through sentiment analysis, which revealed highly positive attitudes towards GenAI across all institution types, with significant differences between faculty and student-targeted guidelines. Qualitative thematic analysis corroborated these findings and provided deeper insights, revealing that 94% of universities had faculty guidelines emphasizing the importance of establishing and communicating course-specific GenAI policies. This analysis also highlighted recurring themes such as academic integrity and privacy concerns, which aligned with the security and ethical considerations identified in the topic modeling. The study highlights the rapid evolution of GenAI guidelines in higher education and the need for flexible, stakeholder-specific policies that address both the opportunities and challenges presented by this technology.",
       "authors": [
-        "S. Muppalla",
-        "Sravya Vuppalapati",
-        "Apeksha Reddy Pulliahgaru"
+        "Yunjo An",
+        "J. Yu",
+        "Shadarra James"
       ],
-      "venue": "Cureus",
-      "published": "2023-06-01",
-      "url": "https://doi.org/10.7759/cureus.40608",
-      "query": "screen time child development"
+      "venue": "International Journal of Educational Technology in Higher Education",
+      "published": "2025-02-21",
+      "url": "https://doi.org/10.1186/s41239-025-00507-3",
+      "query": "generative AI learning education"
     },
     {
-      "paperId": "b2ade57eff0c45f83049b045a95364f6a66fd039",
-      "title": "Impact of excessive use of screen time on child development: A review",
+      "paperId": "c3cf3882ef339e3f5734c4c8008d9df228fcbf04",
+      "title": "A Systematic Review of Responses, Attitudes, and Utilization Behaviors on Generative AI for Teaching and Learning in Higher Education",
+      "abstract": "The utilization of Generative AI (GenAI) in higher education classrooms has significantly increased in recent years. Studies show that GenAI holds promise in impacting the learning experiences of both students and teachers, offering personalized learning and assessment opportunities. This study conducts a systematic review of the responses, attitudes, and behaviors related to the application of GenAI within higher education classrooms. To this end, we synthesized 99 papers published between 2020 and August 2024, focusing on the utilization of GenAI in higher education settings. The analysis addresses three key inquiries: responses, attitudes, and behaviors. This systematic review provides an updated understanding from psychological perspectives of GenAI’s role in the teaching and learning processes of higher education, with a particular emphasis on GenAI technologies.",
+      "authors": [
+        "Fan-Fan Wu",
+        "Yang Dang",
+        "Man-Li Li"
+      ],
+      "venue": "Behavioral Science",
+      "published": "2025-04-01",
+      "url": "https://doi.org/10.3390/bs15040467",
+      "query": "generative AI learning education"
+    },
+    {
+      "paperId": "d44b39279750970c9dd4c7151df49e0f9faef87a",
+      "title": "Machine Learning and Generative AI in Learning Analytics for Higher Education: A Systematic Review of Models, Trends, and Challenges",
+      "abstract": "This systematic review examines how machine learning (ML) and generative AI (GenAI) have been integrated into learning analytics (LA) in higher education (2018–2025). Following PRISMA 2020, we screened 9590 records and included 101 English-language, peer-reviewed empirical studies that applied ML or GenAI within LA contexts. Records came from 12 databases (last search 15 March 2025), and the results were synthesized via thematic clustering. ML approaches dominate LA tasks, such as engagement prediction, dropout-risk modelling, and academic-performance forecasting, whereas GenAI—mainly transformer models like GPT-4 and BERT—is emerging in real-time feedback, adaptive learning, and sentiment analysis. Studies spanned world regions. Most ML papers (n = 75) examined engagement or dropout, while GenAI papers (n = 26) focused on adaptive feedback and sentiment analysis. No formal risk-of-bias assessment was conducted due to heterogeneity. While ML methods are well-established, GenAI applications remain experimental and face challenges related to transparency, pedagogical grounding, and implementation feasibility. This review offers a comparative synthesis of paradigms and outlines future directions for responsible, inclusive, theory-informed AI use in education.",
+      "authors": [
+        "M. Rodriguez-Ortiz",
+        "P. C. Santana-Mancilla",
+        "L. Anido-Rifón"
+      ],
+      "venue": "Applied Sciences",
+      "published": "2025-08-05",
+      "url": "https://doi.org/10.3390/app15158679",
+      "query": "generative AI learning education"
+    },
+    {
+      "paperId": "7365e7a141573a68231f9aa2538bef258b166756",
+      "title": "A generative AI teaching assistant for personalized learning in medical education",
+      "abstract": "Medical education faces a scalability crisis, where rising class sizes strain individualized instruction, while students increasingly adopt unvalidated Generative AI (GenAI) tools for individualized learning support. This study investigated how medical students integrate constrained GenAI systems into their self-directed learning practices using Retrieval-Augmented Generation (RAG), which limits large language model responses to instructor-curated materials, thereby reducing hallucinations while maintaining pedagogical utility. We deployed a RAG-based teaching assistant in a medical school basic science course across two consecutive cohorts, examining usage patterns, conversation content, and student feedback to understand adoption and learning behaviors. Students demonstrated strategic, context-dependent usage, with engagement intensifying during high-stakes assessment periods and substantial after-hours utilization. Users primarily sought clarification on foundational concepts and valued the system’s continuous availability and source-grounded responses. However, knowledge-base constraints that ensured accuracy also limited broader inquiries, creating tension between reliability and comprehensiveness that shaped how students incorporated the tool into their study routines. These findings provide empirical evidence of how medical students navigate constrained AI tools for self-directed learning, informing institutional strategies for integrating these technologies into pedagogical frameworks.",
+      "authors": [
+        "T. Thesen",
+        "Soonbong Park"
+      ],
+      "venue": "npj Digital Medicine",
+      "published": "2025-11-04",
+      "url": "https://doi.org/10.1038/s41746-025-02022-1",
+      "query": "generative AI learning education"
+    },
+    {
+      "paperId": "1e05df4cb4c1761cb52ef33caafb12bf27544ada",
+      "title": "Exploring How AI Literacy and Self-Regulated Learning Relate to Student Writing Performance and Well-Being in Generative AI-Supported Higher Education",
+      "abstract": "The integration of generative artificial intelligence (GAI) into higher education is transforming students’ learning processes, academic performance, and psychological well-being. Despite the increasing adoption of GAI tools, the mechanisms through which students’ AI literacy and self-regulated learning (SRL) relate to their academic and emotional experiences remain underexplored. This study investigates how AI literacy and SRL are associated with writing performance and digital well-being among university students in GAI-supported higher learning contexts. A survey was administered to 257 students from universities in China, and structural equation modeling was used to examine the hypothesized relationships. Results show that both AI literacy and SRL significantly and positively predict students’ writing performance, with SRL having a stronger effect. Moreover, AI literacy shows a positive association with GAI-driven well-being, with writing performance serving as a partial mediator in this relationship. These findings suggest that fostering both technological competencies and effective learning strategies may support students’ academic outcomes while supporting their psychological well-being in AI-enriched educational environments. By integrating AI literacy and SRL into a unified model, this study contributes to the growing body of research on GAI-driven well-being in higher education and offers practical implications for cultivating balanced and sustainable learning experiences in the age of GAI.",
+      "authors": [
+        "Jia-Jia Shi",
+        "Wei-Tong Liu",
+        "Ke Hu"
+      ],
+      "venue": "Behavioral Science",
+      "published": "2025-05-01",
+      "url": "https://doi.org/10.3390/bs15050705",
+      "query": "generative AI learning education"
+    },
+    {
+      "paperId": "e6373f71a3ea60b2f0c0e9e38f9b6d4217719c19",
+      "title": "The impact of educational robot R1 on the development of emotional intelligence in preschool-aged children",
+      "abstract": "The study investigates the impact of the educational robot R1 on the development of emotional intelligence in preschool-aged children. Employing a convergent mixed methods design with a quasi-experimental pre-test/post-test structure and elements of an embedded case study, the research was conducted in a kindergarten in Athens with 21 children aged 4 to 6 years, including both typically and atypically developing children. Quantitative data were collected through rating rubrics, evaluation sheets, and worksheets, while qualitative insights were obtained via semi-structured interviews and observation. The findings revealed a significant increase in children's emotional intelligence scores across four domains—recognition of emotions, expression of emotions, regulation of emotions, and social skills—following the interventions. Children demonstrated enhanced emotional vocabulary, self-awareness, management of emotions, and collaborative behaviors. The robot served as a socially engaging tool, promoting both affective learning and peer interaction. These results support the integration of educational robotics into early childhood education to foster emotional and social development in inclusive and diverse classroom environments.",
+      "authors": [
+        "Gregoria Mavrogianni",
+        "Chara Papoutsi",
+        "Konstantinos Skordoulis"
+      ],
+      "venue": "GSC Advanced Research and Reviews",
+      "published": "2025-07-30",
+      "url": "https://doi.org/10.30574/gscarr.2025.24.1.0188",
+      "query": "educational robot children preschool"
+    },
+    {
+      "paperId": "1f85242eef40b860dc772c551839c64f9805021c",
+      "title": "Object Recognition-Based Second Language Learning Educational Robot System for Chinese Preschool Children",
+      "abstract": "Research in psychology, pedagogy, and physiology has shown that learning a second language will be a great benefit to preschool children. Compared with adults, children have more advantages in learning, such as better pronunciation and intonation. However, because of children’s inattention, the effects of the second language education in many preschools are not ideal in China. To make children learn the second language effectively, it should be integrated into their daily lives and in line with their interests. In this paper, an educational robot system with object recognition technology is introduced, which aims to provide innovative second language learning services for preschool children in China. The proposed system combines object recognition and projection with English teaching and makes objects in daily life more interesting with projected animation to attract children’s attention. On the projection screen, children can interact with a robot by touch or movement and can easily trigger more interactive effects. To evaluate the effectiveness of the proposed system, we conducted an experiment, and the results showed that the system can improve the language learning efficiency for the Chinese preschool children by interacting with objects under proper guidance.",
+      "authors": [
+        "Qin Wu",
+        "Sirui Wang",
+        "Jiashuo Cao"
+      ],
+      "venue": "IEEE Access",
+      "published": "2019",
+      "url": "https://doi.org/10.1109/ACCESS.2018.2890438",
+      "query": "educational robot children preschool"
+    },
+    {
+      "paperId": "8f512823204abb6b2fa951f6210922118b682fbd",
+      "title": "The Impact of Educational Robotics on the Executive Functions of Preschool Children",
+      "abstract": "This quasi-experimental study examines the impact of an educational robotics program on the development of executive functions (EF) in preschool children in Morocco. Throughout the school year, 84 pupils from two schools in Rabat and Salé participated in a progressive program that combined unplugged activities with the exploration of the Bee-Bot robot. Five key dimensions (planning, working memory, cognitive flexibility, problem-solving, and collaboration) were assessed using a 22-indicator grid to measure the children’s progress in these areas. Data collection occurred over a seven-day period. Statistical analysis highlighted significant inter-dimensional correlations (0.533 ≤ r ≤ 0.931, p < 0.001), indicating a strong interdependence between the skills developed and higher mean scores for the early stages of the program (notably spatial planning and getting to grips with the Bee-Bot). Conversely, problem-solving and collaboration, although more demanding, appeared to be closely linked (r = 0.931), suggesting that the consolidation of individual problem-solving skills creates favorable conditions for mutual aid and collective work. These results confirm that the gradual, supervised integration of educational robotics can enhance executive functions in early childhood by engaging working memory, inhibitory control, and cognitive flexibility through structured, interactive activities. This study thus contributes to a better understanding of the potential of educational robotics in a non-Western context and lays the groundwork for future longitudinal and comparative research exploring how cultural and pedagogical factors influence early childhood learning outcomes.",
+      "authors": [
+        "Mountassir Zemzami",
+        "Majda Zbat"
+      ],
+      "venue": "Journal of Hunan University Natural Sciences",
+      "published": "2025-05-31",
+      "url": "https://doi.org/10.55463/issn.1674-2974.52.4.7",
+      "query": "educational robot children preschool"
+    },
+    {
+      "paperId": "8cfad96bdc417260bea5e5a7771fe1efe57f96d8",
+      "title": "Educators' perspectives on working with a humanoid robot in a French preschool class for autistic children",
       "abstract": "Abstract not available.",
       "authors": [
-        "Anuradha",
-        "Ragini Mishra",
-        "Arti"
+        "P. Garnier",
+        "K. Martel",
+        "Julie Dachez"
       ],
-      "venue": "International journal of agriculture extension and social development",
-      "published": "2025-06-01",
-      "url": "https://doi.org/10.33545/26180723.2025.v8.i6c.2023",
-      "query": "screen time child development"
+      "venue": "Journal of Research in Special Educational Needs",
+      "published": "2023-01-06",
+      "url": "https://doi.org/10.1111/1471-3802.12588",
+      "query": "educational robot children preschool"
     },
     {
-      "paperId": "10f6525a8463171578a1823e597082c1979881bf",
-      "title": "Role of Genetic Risk in the Association Between Screen Time and Child Development-Reply.",
-      "abstract": "Abstract not available.",
+      "paperId": "6cb24b8afd09742a74b5af2a25607ccf1db876ec",
+      "title": "The Impact of AI-based Smart Robot Education on the Sociality of Preschool Children Mediated by Creative Problem-solving and Linguistic Expression",
+      "abstract": "This research investigates the educational effectiveness of a smart robot program integrated with Artificial Intelligence (AI) on the sociality of preschool children, particularly focusing on the mediating roles of creative problem-solving and linguistic expression. As the Fourth Industrial Revolution reshapes the educational landscape, AI-driven media have emerged as a ‘Social catalyst’ that significantly accelerates early childhood development. This study employed a quantitative experimental design involving a large-scale sample of 300 preschool children (150 boys and 150 girls) aged 5 to 6 years from various kindergartens in Sejong City. The participants were divided into an experimental group (n=150) that engaged in a 12-week AI-based smart robot program and a control group (n=150) that followed a traditional curriculum. Data were collected through the Social Skills Rating System (SSRS), Torrance Tests of Creative Thinking (TTCT), and standardized linguistic assessments. The results demonstrate that the AI voice-interactive robot program significantly augmented children's sociality scores across all sub-factors. Notably, mediation analysis confirmed that linguistic expression acted as a more potent mediator (<i>b</i> =.45, <i>p</i> <.001) compared to creative problem-solving (<i>b</i> =.38, <i>p </i><.01), identifying vocal interaction as the primary driver of social development. Statistical analysis further revealed that these variables partially mediated the relationship between AI interaction and sociality. Furthermore, while both genders showed significant improvement, girls demonstrated higher engagement in emotional rapport via voice interaction, whereas boys exhibited greater gains in task-oriented problem-solving. This study concludes that pedagogically sound AI voice-interactive tools are effective for fostering social development in young learners. These findings provide practical implications for educators and media content developers to design immersive and interactive AI educational environments.",
       "authors": [
-        "M. Yamamoto",
-        "H. Mezawa",
-        "K. Sakurai"
+        "Hong Yun"
       ],
-      "venue": "JAMA pediatrics",
-      "published": "2024-01-22",
-      "url": "https://doi.org/10.1001/jamapediatrics.2023.6103",
-      "query": "screen time child development"
-    },
-    {
-      "paperId": "96e1f2611faf38a1961f58b1d8411de5812429cc",
-      "title": "Analysis of the impact of parents' electronic screen time habits, young children's screen exposure and parent-child interaction on language development delay in young children",
-      "abstract": "Purpose Language development delay (LDD) affected 5%–10% of preschool children globally, and modifiable environmental factors such as screen exposure drew significant attention. This study aimed to evaluate how parental screen habits, children's screen exposure, and parent-child interactions collectively influenced the risk of LDD. Methods This study employed a retrospective case-control design involving young children who received health check-ups between October 2020 and October 2024. Participants were categorized into normal and Language Developmental Delay groups by Bayley Scales of Infant and Toddler Development-III (BSID-III). Parent and child screen time (ST) were measured using a 7-day diary. Parent-child interaction quality was assessed using the Nursing Child Assessment Teaching Scale (NCATS). Emotion regulation and parenting stress were evaluated using the Preschool Children's Emotional Regulation Strategies Questionnaire and the Parenting Stress Index. Results Among 296 children (113 with LDD, 106 normal), parents in the LDD group spent significantly more time on screens daily (fathers: + 0.34 h; mothers: + 0.32 h) and had higher total entertainment time (+12.07 min). Children with LDD showed longer average daily screen exposure (+0.4 h), with 30.97% exceeding 2 h per day compared to 12.26% in the control group. The LDD group had lower parent-child interaction frequency (>3 times/week: 16.81% vs. 30.19%), lower storytelling rates (13.27% vs. 31.13%), and lower NCATS scores (96.52 vs. 99.45). Conclusion This study emphasized the importance of modifiable environmental factors, particularly excessive parental and child ST and decreased interaction quality, in the risk of LDD. It highlighted the necessity for behavioral interventions at the family level.",
-      "authors": [
-        "X. Wan",
-        "Xiao-Qing Kang",
-        "Shunli Chen"
-      ],
-      "venue": "Frontiers in Pediatrics",
-      "published": "2025-08-28",
-      "url": "https://doi.org/10.3389/fped.2025.1667048",
-      "query": "screen time child development"
-    },
-    {
-      "paperId": "e6df982fe909069fc0d597034daad7f0575f6ce4",
-      "title": "Screen on = development off? A systematic scoping review and a developmental psychology perspective on the effects of screen time on early childhood development",
-      "abstract": "Research on the associations between screen time and child development suggests that various forms of screen time might pose a risk for various aspects of child development. However, data on the impact of exposure to screen media on the development of children under 3 years of age is comparatively scarce. Although the evidence available on the topic is evolving rapidly, no review of existing literature has yet encompassed a comprehensive set of developmental outcomes with a focus in the first 3 years of life. To address this research gap, the present literature review focused on the influences of screen time on various developmental outcomes of children aged zero to 36 months. These outcomes were sleep-related parameters, physical health, cognition, learning efficiency, language, motor skills, socio-emotional skills, social interaction, and overall development. To this end, ten databases were searched systematically, and 158 studies that were published between the launch of the iPhone in early 2007 until 2024 were included. Only studies that reported specific results for the age range of zero to 36 months were examined, including longitudinal studies with samples of children aged zero to 36 months at the first wave of assessment. For most outcomes, a comparable amount of undesirable and non-significant associations was found with children's screen time, while few desirable associations were reported. In line with the notion of resilience, these results indicate that characteristics of the child, the context, and/or the content moderate the associations between screen time and child development in early childhood, thus contributing to mitigating the potential of displacement of learning opportunities or even creating new learning opportunities. More studies with designs that can examine the causal effect of screen time on child development and that explicitly address the role of child, content, and context variables are needed.",
-      "authors": [
-        "F. Sticca",
-        "Valérie Brauchli",
-        "Patricia Lannen"
-      ],
-      "venue": "Frontiers in Developmental Psychology",
-      "published": "2025-01-07",
-      "url": "https://doi.org/10.3389/fdpys.2024.1439040",
-      "query": "screen time child development"
+      "venue": "Humanities and Social Sciences",
+      "published": "2026-03-31",
+      "url": "https://doi.org/10.11648/j.hss.20261402.18",
+      "query": "educational robot children preschool"
     }
   ],
   "hot_topics": [
@@ -1050,11 +1118,12 @@
       "name": "增强现实与虚拟现实",
       "subtitle": "AR / VR in Early Education",
       "icon": "🥽",
-      "count": 50,
+      "count": 57,
       "keywords": [
         "AR",
-        "virtual reality",
-        "immersive"
+        "immersive",
+        "VR",
+        "virtual reality"
       ]
     },
     {
@@ -1062,13 +1131,13 @@
       "name": "家校技术整合",
       "subtitle": "Technology Integration at Home & School",
       "icon": "🏫",
-      "count": 21,
+      "count": 27,
       "keywords": [
-        "parent",
-        "family",
-        "school",
         "teacher",
-        "classroom"
+        "classroom",
+        "school",
+        "family",
+        "parent"
       ]
     },
     {
@@ -1076,25 +1145,13 @@
       "name": "AI工具与教育应用",
       "subtitle": "AI Tools in Education",
       "icon": "🤖",
-      "count": 15,
+      "count": 20,
       "keywords": [
-        "large language model",
-        "ChatGPT",
+        "generative AI",
         "GPT",
-        "LLM",
-        "generative AI"
-      ]
-    },
-    {
-      "id": "digital_media",
-      "name": "数字媒体与屏幕使用",
-      "subtitle": "Digital Media & Screen Time",
-      "icon": "📱",
-      "count": 9,
-      "keywords": [
-        "screen time",
-        "digital learning",
-        "digital media"
+        "machine learning",
+        "large language model",
+        "artificial intelligence"
       ]
     },
     {
@@ -1104,11 +1161,35 @@
       "icon": "🧠",
       "count": 8,
       "keywords": [
-        "executive function",
         "attention",
+        "executive function",
         "working memory",
         "cognitive development",
         "self-regulation"
+      ]
+    },
+    {
+      "id": "robots",
+      "name": "机器人与智能交互代理",
+      "subtitle": "Robots & Intelligent Interactive Agents",
+      "icon": "💬",
+      "count": 8,
+      "keywords": [
+        "robot",
+        "chatbot"
+      ]
+    },
+    {
+      "id": "game_learning",
+      "name": "游戏化与自适应学习",
+      "subtitle": "Game-based & Adaptive Learning",
+      "icon": "🎮",
+      "count": 8,
+      "keywords": [
+        "personalized learning",
+        "adaptive learning",
+        "play",
+        "game"
       ]
     },
     {
@@ -1118,9 +1199,10 @@
       "icon": "❤️",
       "count": 8,
       "keywords": [
-        "social-emotional",
         "emotion",
+        "social development",
         "wellbeing",
+        "social-emotional",
         "empathy"
       ]
     },
@@ -1131,21 +1213,10 @@
       "icon": "📚",
       "count": 7,
       "keywords": [
-        "language development",
         "writing",
+        "vocabulary",
         "reading",
         "early literacy"
-      ]
-    },
-    {
-      "id": "game_learning",
-      "name": "游戏化与自适应学习",
-      "subtitle": "Game-based & Adaptive Learning",
-      "icon": "🎮",
-      "count": 6,
-      "keywords": [
-        "play",
-        "game"
       ]
     },
     {
@@ -1153,21 +1224,22 @@
       "name": "计算思维与编程教育",
       "subtitle": "Computational Thinking & Coding",
       "icon": "💻",
-      "count": 6,
+      "count": 5,
       "keywords": [
         "computational thinking",
-        "coding",
-        "programming"
+        "programming",
+        "coding"
       ]
     },
     {
-      "id": "robots",
-      "name": "机器人与智能交互代理",
-      "subtitle": "Robots & Intelligent Interactive Agents",
-      "icon": "💬",
-      "count": 3,
+      "id": "digital_media",
+      "name": "数字媒体与屏幕使用",
+      "subtitle": "Digital Media & Screen Time",
+      "icon": "📱",
+      "count": 4,
       "keywords": [
-        "chatbot"
+        "digital learning",
+        "digital media"
       ]
     }
   ]
