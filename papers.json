@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 08:46 UTC",
+  "updated_at": "2026-12-31 08:43 UTC",
   "digest": null,
   "journal_papers": {
     "Computers & Education": [
@@ -103,20 +103,6 @@
         "venue": "British Journal of Educational Technology"
       },
       {
-        "title": "Longitudinal insights into emotional engagement in student–\n                    <scp>AI</scp>\n                    dialogues",
-        "abstract": "Abstract\n                  Focusing on ChatGPT as a generative artificial intelligence (AI) tool, this study examined emotional expression in ChatGPT‐related and peer‐directed learning discourse. Emotional engagement is defined as the willingness to express emotions, particularly negative ones, and is measured through students' emotional openness in text‐based discourse. We focused on three research questions: (1) To what extent do students express negative emotions more freely when interacting with AI compared to human peers? (2) How do students' expressions of concern change over time in AI‐mediated learning environments? and (3) Is early emotional openness in AI‐mediated interactions associated with students' sustained engagement and learning persistence? Data were collected from two graduate‐level courses in the field of education. Students' responses from 650 discussion board posts, 219 AI prompts, and 1710 coded reflections were analysed. Results show that students expressed a higher level of negative emotions in ChatGPT‐directed posts than in peer‐directed posts, suggesting that ChatGPT interactions may provide a more permissible context for negative emotional disclosure than peer interactions. Expressions of concern were descriptively, but not significantly, more frequent later in the semester, alongside continued participation. Emotional openness measured early in the semester was associated with subsequent engagement, whereas the equivalent association measured later was weaker. Educators should treat such openness as a cue for additional human support rather than as a purely positive outcome. These findings call for educators and designers to critically examine AI‐mediated affective spaces, balancing the potential benefits of emotional openness against the ethical risks of over‐disclosure, over‐reliance and inadequate data privacy protections.\n                  \n                    \n                      \n                        Practitioner notes\n                      \n                      \n                        What is already known about this topic\n                        \n                          \n                            Artificial intelligence (AI) tools are increasingly integrated into higher education to facilitate learning and support student engagement.\n                          \n                          \n                            Prior research has primarily focused on cognitive outcomes and performance‐related benefits of AI in educational contexts.\n                          \n                          \n                            Emotional engagement is recognized as a critical component of meaningful learning experiences, but less is known about how AI influences emotional expression and sustained participation.\n                          \n                        \n                      \n                      \n                        What this paper adds\n                        \n                          \n                            Students expressed significantly higher levels of negative emotions when interacting with AI, specifically ChatGPT, compared to peers, suggesting that AI interactions may provide a more permissible context for negative emotional disclosure than peer interactions.\n                          \n                          \n                            Emotional openness measured early in the semester was associated with subsequent engagement, while the equivalent association measured later in the semester was weaker.\n                          \n                          \n                            AI‐mediated learning environments could unintentionally become affective spaces where students direct emotional disclosures; yet, this pattern carries associated risks of over‐reliance, privacy concerns and emotional dependency.\n                          \n                        \n                      \n                      \n                        Implications for practice and/or policy\n                        \n                          \n                            Where commercial AI use is required and graded, institutions should protect students by avoiding assessment of emotional disclosure, prohibiting the sharing of sensitive information, using institutionally contracted platforms and offering non‐AI alternatives.\n                          \n                          \n                            Developers and institutions must provide clear warnings about the emotional effects of prolonged AI use, including that AI may encourage emotional disclosure, that emotional data may be collected and that over‐reliance on AI could reduce help‐seeking from peers, instructors or counselors.\n                          \n                          \n                            Faculty and institutions should treat students' early emotional openness as a cue for human‐led outreach and should scaffold students' evolving relationship with AI from technical use towards critical AI literacy and reflective engagement.\n                          \n                          \n                            Emotional engagement patterns may differ among undergraduate students and those in disciplines outside education, where differences in pedagogical training, reflective writing practices and AI use may influence outcomes; practitioners should therefore treat these findings as context‐specific.",
-        "doi": "10.1111/bjet.70108",
-        "url": "https://doi.org/10.1111/bjet.70108",
-        "authors": [
-          "Xi Lin",
-          "Lingfei Luan",
-          "Kristen Gregory"
-        ],
-        "published": "2026-12-16",
-        "journal": "British Journal of Educational Technology",
-        "venue": "British Journal of Educational Technology"
-      },
-      {
         "title": "Beyond role‐play: A data‐grounded cognitive\n                    <scp>LLM</scp>\n                    simulation to enhance teacher self‐efficacy in collaborative learning design",
         "abstract": "Abstract\n                  \n                    \n                    Designing effective collaborative learning remains challenging for teachers, primarily due to the opacity of emergent student interactions and the lack of safe environments for practice. Existing training tools often rely on ‘Human‐in‐the‐loop’ role‐playing, which limits the teacher's ability to observe autonomous group dynamics. To address this, we propose a ‘Human‐on‐the‐loop’ diagnostic rehearsal paradigm, implemented via a Data‐Grounded Cognitive simulation system. By integrating authentic learner data with an LLM‐driven cognitive architecture, the system simulates autonomous, multi‐turn collaborative trajectories, allowing teachers to rehearse their collaborative learning designs. We conducted a mixed‐methods pilot study with 22 in‐service mathematics teachers to evaluate the system. Quantitative survey results indicate that the DGC system improved teachers' design self‐efficacy and perceived usefulness, and intention to use compared to a baseline system, while maintaining high ease of use. Qualitative analysis further identifies a conceptual Double‐Loop Recursive Mechanism, illustrating a potential recursive cycle, where teachers described refining strategies within the simulation, applying them in real‐world teaching contexts, and returning to the system for further refinement. This work highlights the potential of Generative AI to transcend reactive role‐playing, serving instead as a sandbox for teachers to proactively engineer complex instructional designs.\n                  \n                  \n                    \n                    \n                      \n                        \n                          Practitioner notes\n                        \n                        \n                          What is already known about this topic\n                          \n                            \n                              Designing effective collaborative learning is cognitively demanding for teachers due to the difficulty of understanding student interactions.\n                            \n                            \n                              Existing teacher training simulation systems primarily use ‘Human‐in‐the‐loop’ simulations where teachers must participate by themselves, limiting their ability to observe autonomous group dynamics.\n                            \n                            \n                              Standard generative artificial intelligence simulation systems often rely on superficial personas and lack the cognitive depth to reflect authentic student misconceptions.\n                            \n                          \n                        \n                        \n                          What this paper adds\n                          \n                            \n                              Proposes a ‘Human‐on‐the‐loop’ paradigm that empowers teachers to operate as supervisory designers who orchestrate autonomous group dynamics for diagnostic rehearsal.\n                            \n                            \n                              Introduces the Data‐Grounded Cognitive architecture, which anchors agent behaviours in real‐world student data and explicit cognitive cycles.\n                            \n                            \n                              Evaluates the simulation system through a mixed‐methods study and identifies a ‘Double‐Loop Recursive Mechanism’ illustrating teachers' perceived translation of simulated insights into their intended classroom practices.\n                            \n                          \n                        \n                        \n                          Implications for practice and/or policy\n                          \n                            \n                              The simulation system provides a low‐stakes, safe practice environment for teachers to test pedagogical strategies without ethical concerns for real students.\n                            \n                            \n                              The simulation system presents possible explanations for simulated student errors, helping teachers develop diagnostic hypotheses and consider alternative teaching strategies.\n                            \n                            \n                              Integration of the simulation system into Teacher Professional Development may support teachers' design self‐efficacy and inform their grouping strategies.",
         "doi": "10.1111/bjet.70105",
@@ -125,6 +111,20 @@
           "Yu Yan",
           "Changhao Liang",
           "Hiroaki Ogata"
+        ],
+        "published": "2026-12-16",
+        "journal": "British Journal of Educational Technology",
+        "venue": "British Journal of Educational Technology"
+      },
+      {
+        "title": "Longitudinal insights into emotional engagement in student–\n                    <scp>AI</scp>\n                    dialogues",
+        "abstract": "Abstract\n                  Focusing on ChatGPT as a generative artificial intelligence (AI) tool, this study examined emotional expression in ChatGPT‐related and peer‐directed learning discourse. Emotional engagement is defined as the willingness to express emotions, particularly negative ones, and is measured through students' emotional openness in text‐based discourse. We focused on three research questions: (1) To what extent do students express negative emotions more freely when interacting with AI compared to human peers? (2) How do students' expressions of concern change over time in AI‐mediated learning environments? and (3) Is early emotional openness in AI‐mediated interactions associated with students' sustained engagement and learning persistence? Data were collected from two graduate‐level courses in the field of education. Students' responses from 650 discussion board posts, 219 AI prompts, and 1710 coded reflections were analysed. Results show that students expressed a higher level of negative emotions in ChatGPT‐directed posts than in peer‐directed posts, suggesting that ChatGPT interactions may provide a more permissible context for negative emotional disclosure than peer interactions. Expressions of concern were descriptively, but not significantly, more frequent later in the semester, alongside continued participation. Emotional openness measured early in the semester was associated with subsequent engagement, whereas the equivalent association measured later was weaker. Educators should treat such openness as a cue for additional human support rather than as a purely positive outcome. These findings call for educators and designers to critically examine AI‐mediated affective spaces, balancing the potential benefits of emotional openness against the ethical risks of over‐disclosure, over‐reliance and inadequate data privacy protections.\n                  \n                    \n                      \n                        Practitioner notes\n                      \n                      \n                        What is already known about this topic\n                        \n                          \n                            Artificial intelligence (AI) tools are increasingly integrated into higher education to facilitate learning and support student engagement.\n                          \n                          \n                            Prior research has primarily focused on cognitive outcomes and performance‐related benefits of AI in educational contexts.\n                          \n                          \n                            Emotional engagement is recognized as a critical component of meaningful learning experiences, but less is known about how AI influences emotional expression and sustained participation.\n                          \n                        \n                      \n                      \n                        What this paper adds\n                        \n                          \n                            Students expressed significantly higher levels of negative emotions when interacting with AI, specifically ChatGPT, compared to peers, suggesting that AI interactions may provide a more permissible context for negative emotional disclosure than peer interactions.\n                          \n                          \n                            Emotional openness measured early in the semester was associated with subsequent engagement, while the equivalent association measured later in the semester was weaker.\n                          \n                          \n                            AI‐mediated learning environments could unintentionally become affective spaces where students direct emotional disclosures; yet, this pattern carries associated risks of over‐reliance, privacy concerns and emotional dependency.\n                          \n                        \n                      \n                      \n                        Implications for practice and/or policy\n                        \n                          \n                            Where commercial AI use is required and graded, institutions should protect students by avoiding assessment of emotional disclosure, prohibiting the sharing of sensitive information, using institutionally contracted platforms and offering non‐AI alternatives.\n                          \n                          \n                            Developers and institutions must provide clear warnings about the emotional effects of prolonged AI use, including that AI may encourage emotional disclosure, that emotional data may be collected and that over‐reliance on AI could reduce help‐seeking from peers, instructors or counselors.\n                          \n                          \n                            Faculty and institutions should treat students' early emotional openness as a cue for human‐led outreach and should scaffold students' evolving relationship with AI from technical use towards critical AI literacy and reflective engagement.\n                          \n                          \n                            Emotional engagement patterns may differ among undergraduate students and those in disciplines outside education, where differences in pedagogical training, reflective writing practices and AI use may influence outcomes; practitioners should therefore treat these findings as context‐specific.",
+        "doi": "10.1111/bjet.70108",
+        "url": "https://doi.org/10.1111/bjet.70108",
+        "authors": [
+          "Xi Lin",
+          "Lingfei Luan",
+          "Kristen Gregory"
         ],
         "published": "2026-12-16",
         "journal": "British Journal of Educational Technology",
@@ -693,71 +693,69 @@
     ],
     "International Journal of Human-Computer Interaction": [
       {
-        "title": "Beyond Movement: How Navigation Interface Stylization Shapes Subjective Distance Perception in Autonomous Driving",
+        "title": "Beyond Constant Transparency: Evaluating a Pedestrian-Aware Transparency-Adaptive Interface for Mixed Reality Walking",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2782992",
-        "url": "https://doi.org/10.1080/10447318.2026.2782992",
+        "doi": "10.1080/10447318.2026.2780331",
+        "url": "https://doi.org/10.1080/10447318.2026.2780331",
         "authors": [
-          "Zibo Xu",
-          "Zongying Zhang",
-          "Wanting Zhang"
+          "Haejun Kim",
+          "Qiuli Jin",
+          "Woojoo Kim"
         ],
-        "published": "2026-12-29",
+        "published": "2026-12-30",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Evaluating Interaction Performance of Physical and Touchscreen Controls During Continuous Flight Tasks",
+        "title": "From Guidance to Assessment: A Frequency-Aware Motion Representation Framework for Fine-Grained Skill Evaluation in AR-Assisted Robot Maintenance",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2782431",
-        "url": "https://doi.org/10.1080/10447318.2026.2782431",
+        "doi": "10.1080/10447318.2026.2773822",
+        "url": "https://doi.org/10.1080/10447318.2026.2773822",
         "authors": [
-          "Wenjia Su",
-          "Yihao Li",
-          "Xinyue Liu"
+          "Yan Liu",
+          "Meipeng Huang",
+          "Runhui Feng"
         ],
-        "published": "2026-12-29",
+        "published": "2026-12-30",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "What Citizens See Before They Trust: First-Screen Governance Cues, Attention Allocation, and Pre-Interaction Evaluations of AI-Labeled Government Service Interfaces",
+        "title": "“I Thought It Was a Real Person”: Distinguishing AI-Generated from Human-Written Comments, Evaluative Bias, and Trust Concerns on Social Media",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2781722",
-        "url": "https://doi.org/10.1080/10447318.2026.2781722",
+        "doi": "10.1080/10447318.2026.2779399",
+        "url": "https://doi.org/10.1080/10447318.2026.2779399",
         "authors": [
-          "Shuting Li",
-          "Qian Qiu"
+          "Qianyi Wang",
+          "Leijing Zhou"
         ],
-        "published": "2026-12-29",
+        "published": "2026-12-30",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Cross-Generational Differences in the Effects of Augmented Reality Cosmetic Applications on Consumers’ Buying Behavior: Evidence from Gen Z and Millennials",
+        "title": "A Study on the Association Between Integrated Multi-Modal VR Motion and Vocal Training Experiences and University Students’ Cognitive Flexibility and Multi-Tasking Abilities in the Educational Metaverse Background",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2781745",
-        "url": "https://doi.org/10.1080/10447318.2026.2781745",
+        "doi": "10.1080/10447318.2026.2776841",
+        "url": "https://doi.org/10.1080/10447318.2026.2776841",
         "authors": [
-          "Vivek Pant",
-          "Rajan Yadav",
-          "Mohit Beniwal"
+          "Jiezhouchang Luo",
+          "Xuanhao Zhang"
         ],
-        "published": "2026-12-29",
+        "published": "2026-12-30",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       },
       {
-        "title": "Relational Framing Shapes the Effects of AI-Initiated Input on Decision Confidence and Trust in AI",
+        "title": "A Systematic Literature Review of Smart Hand Tools: Work Contexts, Computing Technologies, and Design Priorities",
         "abstract": "Abstract not available via CrossRef. Click title to view the paper.",
-        "doi": "10.1080/10447318.2026.2778934",
-        "url": "https://doi.org/10.1080/10447318.2026.2778934",
+        "doi": "10.1080/10447318.2026.2779405",
+        "url": "https://doi.org/10.1080/10447318.2026.2779405",
         "authors": [
-          "Ruichen Niu",
-          "Xingyu Wang",
-          "Wei Wu"
+          "Lingyuan Li",
+          "Kenneth R. Fleischmann"
         ],
-        "published": "2026-12-29",
+        "published": "2026-12-30",
         "journal": "International Journal of Human-Computer Interaction",
         "venue": "International Journal of Human-Computer Interaction"
       }
@@ -977,139 +975,73 @@
   },
   "keyword_papers": [
     {
-      "paperId": "a98862ffe4c18634a67a3df8a965a35e5e0d7ec8",
-      "title": "ChatGPT for good? On opportunities and challenges of large language models for education",
-      "abstract": "Large language models represent a significant advancement in the field of AI. The underlying technology is key to further innovations and, despite critical views and even bans within communities and regions, large language models are here to stay. This position paper presents the potential benefits and challenges of educational applications of large language models, from student and teacher perspectives. We briefly discuss the current state of large language models and their applications. We then highlight how these models can be used to create educational content, improve student engagement and interaction, and personalize learning experiences. With regard to challenges, we argue that large language models in education require teachers and learners to develop sets of competencies and literacies necessary to both understand the technology as well as their limitations and unexpected brittleness of such systems. In addition, a clear strategy within educational systems and a clear pedagogical approach with a strong focus on critical thinking and strategies for fact checking are required to integrate and take full advantage of large language models in learning settings and teaching curricula. Other challenges such as the potential bias in the output, the need for continuous human oversight, and the potential for misuse are not unique to the application of AI in education. But we believe that, if handled sensibly, these challenges can offer insights and opportunities in education scenarios to acquaint students early on with potential societal biases, criticalities, and risks of AI applications. We conclude with recommendations for how to address these challenges and ensure that such models are used in a responsible and ethical manner in education.",
+      "paperId": "34e66f7b0ed93d2b17dfab3f836bfc58f849c3f0",
+      "title": "Learning machine learning with young children: exploring informal settings in an African context",
+      "abstract": "ABSTRACT Background and context Researchers have been investigating ways to demystify machine learning for students from kindergarten to twelfth grade (K–12) levels. As little evidence can be found in the literature, there is a need for additional research to understand and facilitate the learning experience of children while also considering the African context. Objective The purpose of this study was to explore how young children teach and develop their understanding of machine learning based technologies in playful and informal settings. Method Using a qualitative methodological approach through fine-grained analysis of video recordings and interviews, we analysed how 18 children aged 3–13 years constructed their interactions with a machine-based technology (Google’s Teachable Machine). Findings This study provides empirical support for the claim that Google’s Teachable Machine contributes to the development of data literacy and conceptual understanding across K–12 irrespective of the learners’ backgrounds. The results also confirmed children’s ability to infer the relationship between their own expressions and the output of the machine learning-based tool, thus, identifying the input-output relationships in machine learning. In addition, this study opens a discussion around differentials in emerging technology use across different contexts through participatory learning. Implications The results provide a baseline for future research on the topic and preliminary evidence to discern how children learn about machine learning in the African K–12 context.",
       "authors": [
-        "Enkelejda Kasneci",
-        "Kathrin Sessler",
-        "S. Küchemann"
+        "I. Sanusi",
+        "Kissinger Sunday",
+        "S. Oyelere"
       ],
-      "venue": "Learning and Individual Differences",
-      "published": "2023-04-01",
-      "url": "https://doi.org/10.1016/j.lindif.2023.102274",
-      "query": "ChatGPT education student"
+      "venue": "Computer Science Education",
+      "published": "2023-02-07",
+      "url": "https://doi.org/10.1080/08993408.2023.2175559",
+      "query": "machine learning young children education"
     },
     {
-      "paperId": "49fff1d586f5e05ba81bddf5caf528c67ea535cb",
-      "title": "Empowering student self-regulated learning and science education through ChatGPT: A pioneering pilot study",
-      "abstract": "In recent years, AI technologies have been developed to promote students' self‐regulated learning (SRL) and proactive learning in digital learning environments. This paper discusses a comparative study between generative AI‐based (SRLbot) and rule‐based AI chatbots (Nemobot) in a 3‐week science learning experience with 74 Secondary 4 students in Hong Kong. The experimental group used SRLbot to maintain a regular study habit and facilitate their SRL, while the control group utilized rule‐based AI chatbots. Results showed that SRLbot effectively enhanced students' science knowledge, behavioural engagement and motivation. Quantile regression analysis indicated that the number of interactions significantly predicted variations in SRL. Students appreciated the personalized recommendations and flexibility of SRLbot, which adjusted responses based on their specific learning and SRL scenarios. The ChatGPT‐enhanced instructional design reduced learning anxiety and promoted learning performance, motivation and sustained learning habits. Students' feedback on learning challenges, psychological support and self‐regulation behaviours provided insights into their progress and experience with this technology. SRLbot's adaptability and personalized approach distinguished it from rule‐based chatbots. The findings offer valuable evidence for AI developers and educators to consider generative AI settings and chatbot design, facilitating greater success in online science learning.\nWhat is already known about this topic\n\nAI technologies have been used to support student self‐regulated learning (SRL) across subjects.\nSRL has been identified as an important aspect of student learning that can be developed through technological support.\nGenerative AI technologies like ChatGPT have shown potential for enhancing student learning by providing personalized guidance and feedback.\nWhat this paper adds\n\nThis paper reports on a case study that specifically examines the effectiveness of ChatGPT in promoting SRL among secondary students.\nThe study provides evidence that ChatGPT can enhance students' science knowledge, motivation and SRL compared to a rule‐based AI chatbot.\nThe study offers insights into how ChatGPT can be used as a tool to facilitate SRL and promote sustained learning habits.\nImplications for practice and/or policy\n\nThe findings of this study suggest that educators should consider the potential of ChatGPT and other generative AI technologies to support student learning and SRL.\nEducators and students should be aware of the limitations of AI technologies and ensure that they are used appropriately to generate desired responses.\nIt is also important to equip teachers and students with AI competencies to enable them to use AI for learning and teaching.\n\n",
+      "paperId": "07259677c65b24e523198fe572953a32d41c6701",
+      "title": "Clustering Young Children’s Coding Project Scores with Machine Learning",
+      "abstract": "Engaging children in making creative coding projects is a popular approach for young children to develop computational skills. Children learn to transform their ideas and knowledge into personally meaningful projects. However, the connection between children’s coding competencies and their created coding projects remains unclear. This study explored how ScratchJr coding projects created by first and second graders (n=75) differed and whether the project focuses varied by the children’s coding competencies. ScratchJr is a free downloadable tablet game for children ages 5-7 to create animated stories and games. Through unsupervised machine learning algorithms, this study grouped coding project concepts by Principal Component Analysis then classified students into four groups by K-means. The results showed that students across the four groups focused on creating different aspects of the ScratchJr projects. Moreover, the median coding competency score of each student group also differed significantly. This study implies that young children with varying levels of coding competency tend to focus on creating different aspects of ScratchJr projects. Findings from this study can help to inform curriculum designers and teachers on essential approaches for guiding children in creating their own coding projects.",
       "authors": [
-        "D. Ng",
-        "Chee-Wei Tan",
-        "J. Leung"
+        "Apittha Unahalekhaka",
+        "M. Bers"
       ],
-      "venue": "British Journal of Educational Technology",
-      "published": "2024-03-22",
-      "url": "https://doi.org/10.1111/bjet.13454",
-      "query": "ChatGPT education student"
+      "venue": "IEEE Global Engineering Education Conference",
+      "published": "2022-03-28",
+      "url": "https://doi.org/10.1109/EDUCON52537.2022.9766579",
+      "query": "machine learning young children education"
     },
     {
-      "paperId": "2f4803bf9025e67f01b9bb50ba7f48bc94f6b79e",
-      "title": "Student perceptions of ChatGPT: benefits, costs, and attitudinal differences between users and non-users toward AI integration in higher education",
-      "abstract": "Today, there is no doubt that Artificial Intelligence (AI) presents both opportunities and challenges in higher education. This study examines three key areas: (1) students’ use of ChatGPT, (2) their perceptions of its benefits and costs, and (3) the differences in attitudes toward AI integration in higher education between ChatGPT users and non-users. A sample of 737 undergraduate students at a Spanish university answered an online survey. The quantitative analysis revealed a high prevalence of ChatGPT use for academic and personal purposes, with students identifying its 24/7 accessibility as a major advantage, along with the time-saving benefits it offers. However, concerns were raised about potential costs, including the devaluation of university education when students rely on ChatGPT to complete assignments. Results indicate significant differences between ChatGPT users and non-users: users generally support AI integration in higher education, particularly in teaching methods, while non-users often oppose its integration, advocating for measures such as banning AI in universities. Our study provides valuable insights into student perspectives on the integration of ChatGPT in higher education, emphasizing the contrasting viewpoints of users and non-users. The findings underline the need for universities to actively involve students in shaping policies on artificial intelligence while offering targeted training to promote its responsible and ethical use. Furthermore, universities should support educators in adapting their teaching methodologies to the digital era by incorporating innovative strategies that enhance both teaching and learning.",
+      "paperId": "9cfa16421e2e068ea93cc86281a5f010fd8b4c88",
+      "title": "Applying Machine Learning to Support Adults in Educating 0- to 36-Month-Old Children at Home: Theories and Experience from Vietnam",
+      "abstract": "This research presents the theoretical bases and practical experiences in Vietnam in applying machine learning to support adults in educating 0- to 36-month-old children at home. The paper also reports the findings of a scientific research project named “Researching and applying machine learning to support adults to educate young children aged 0-36 months in their families” at Vietnam National University, Hanoi. To be more specific, the authors have designed an AI-driven chatbot which acts as a babysitter to provide information and answer frequently-asked questions regarding at-home education of 0- to 36-month-old children following prevalent scripts or data. For simple questions the AI-driven babysitter chatbot will offer the answers on their own. For more complex ones, the chatbot will send them to teachers for solutions. During the process, the chatbot will do self-learning to enhance its ability to give more accurate and practical answers. Experiments show that the chatbot designed by the authors has successfully addressed limitations of the conventional counterparts. Additionally, it also provides accurate and reliable answers, as well as enhanced user experience thanks to trusted references and parents’ coordination in effective child education, ensuring quality and authenticity.",
       "authors": [
-        "J. Blahopoulou",
-        "S. Ortiz-Bonnín"
+        "Chu Thi Hong Nhung",
+        "Giang Thị Thu Vũ",
+        "Dung Thi Phuong Nguyen"
       ],
-      "venue": "Education and Information Technologies : Official Journal of the IFIP technical committee on Education",
-      "published": "2025-04-16",
-      "url": "https://doi.org/10.1007/s10639-025-13575-9",
-      "query": "ChatGPT education student"
+      "venue": "Journal of Posthumanism",
+      "published": "2025-04-09",
+      "url": "https://doi.org/10.63332/joph.v5i3.705",
+      "query": "machine learning young children education"
     },
     {
-      "paperId": "9b3589c83765f94d07e89a751c05587c2144185f",
-      "title": "ChatGPT Early Adoption in Higher Education: Variation in Student Usage, Instructional Support, and Educational Equity",
-      "abstract": "This study examines the early adoption of ChatGPT in late 2022 and early 2023 by identifying variation in student awareness, academic use, and perceived instructional support for the technology at a diverse U.S. public research university. Specifically, we investigate (a) how individual awareness and academic use of ChatGPT vary by student characteristics and field of study, (b) how instructor encouragement or discouragement varies across courses and student demographics, and (c) how academic use patterns differ between science, technology, engineering, and mathematics (STEM) and non-STEM fields. Data from 938 undergraduates, merged with administrative records, revealed disparities in ChatGPT awareness and use, with underrepresented minority, first-generation, and international students less likely to know about or use the tool academically. Course-level analysis highlighted that instructor encouragement is more prevalent in STEM fields and upper-division courses but decreases in classes with higher underrepresented minority representation. Open-ended responses showed distinct patterns of ChatGPT use, with STEM students favoring conceptual assistance and coding and non-STEM students engaging in writing and instructor-assigned activities. These findings underscore early inequities in access and use of emerging educational technologies and call for institutional strategies to promote equitable awareness and skill development aligned with academic and professional goals.",
+      "paperId": "712daa3cf5a39d0f3c729020934eb5876276ad48",
+      "title": "Learning machine learning with very young children: Who is teaching whom?",
+      "abstract": "Abstract While artificial intelligence and machine learning is becoming a commonplace feature of people’s everyday lives, so far few theoretical or empirical studies have focused on investigating it in K-12​ education. Drawing on the sociocultural theory of learning and participation, this case study explored how six very young children taught and explored Google’s Teachable Machine in nonschool settings. Through fine-grained analysis of video recordings and interviews with the children, the article illustrates the content and the process of teaching where 3–9 year old children were producing machine learning data sets and models as well as observing, exploring, and explaining their own interaction with machine learning systems. The results illustrate the quick-paced and embodied nature of the child-computer interaction that also supported children to reason about the relationship between their own bodily expressions and the output of an interactive ML-based tool. The article concludes with discussions on the emergent process of teaching and learning as well as on ways of promoting children’s participation and sense of agency in the age of machine learning.",
       "authors": [
-        "Richard Arum",
-        "Maria Calderon Leon",
-        "Xun-Fei Li"
+        "Henriikka Vartiainen",
+        "M. Tedre",
+        "Teemu Valtonen"
       ],
-      "venue": "AERA Open",
-      "published": "2025-04-01",
-      "url": "https://doi.org/10.1177/23328584251331956",
-      "query": "ChatGPT education student"
+      "venue": "Int. J. Child Comput. Interact.",
+      "published": "2020-09-01",
+      "url": "https://doi.org/10.1016/j.ijcci.2020.100182",
+      "query": "machine learning young children education"
     },
     {
-      "paperId": "75d5c8164b766eef775006cf0b2ef9c017501c01",
-      "title": "Assessing Student Readiness and Perceptions of ChatGPT in Learning: A Case Study in Indonesian Higher Education",
-      "abstract": "Aim/Purpose: This study investigates the readiness of higher education students in Indonesia to use ChatGPT for learning and explores its perceived benefits in academic settings. The research aims to identify challenges and opportunities in integrating generative AI into education.\n\nBackground: As a rapidly evolving AI technology, ChatGPT presents both opportunities and challenges in higher education. While it offers convenience and personalized support, concerns regarding ethical use, academic integrity, and student dependency remain. Understanding student readiness and attitudes toward ChatGPT is essential for effective and responsible implementation in learning environments. \n\nMethodology: This study employs a mixed-methods convergent parallel design, collecting both quantitative and qualitative data simultaneously but analyzing them separately. A total of 373 students from diverse universities and disciplines in Indonesia participated. Quantitative data were analyzed using the Rasch measurement model and Winsteps software, while qualitative responses were transcribed and examined through summative content analysis using Quirkos 2.5.3 software. Participants were selected through a purposive sampling approach to ensure a representative distribution across institutions and fields of study.\n\nContribution: This study contributes to the growing discourse on AI in education by offering clear, data-driven insights into Indonesian students’ readiness and perceptions of ChatGPT. It reveals that students across diverse regions view ChatGPT as a helpful academic tool, particularly for clarifying complex concepts, reducing stress, and supporting independent learning. These findings provide actionable guidance for educators and policymakers, highlighting the urgent need for AI literacy programs and ethical use policies. The study lays a strong empirical foundation for larger-scale, longitudinal research on AI integration in higher education by presenting these concrete patterns.\n\nFindings: The findings indicate a generally high level of student readiness to use ChatGPT in learning contexts. Students perceive ChatGPT as a valuable tool for completing assignments, clarifying complex concepts, and reducing academic stress. However, concerns were also raised regarding its potential impact on critical thinking skills and the need for clear ethical guidelines. These findings provide preliminary evidence that can support the development of institutional strategies and future research directions.\n\nRecommendations for Practitioners: For educators and institutions, it is crucial to develop structured policies and ethical guidelines for ChatGPT use in academic contexts. Assignments should be designed to promote higher-order thinking skills, such as creativity and problem-solving, rather than mere fact recall. Additionally, AI literacy training should be incorporated into curricula to help students critically evaluate AI-generated content.\n\nRecommendation for Researchers: For researchers, future studies should explore the readiness of educators to integrate ChatGPT into teaching and assess its long-term impact on student learning outcomes, including critical thinking and problem-solving skills. Investigating how ChatGPT can be effectively embedded within existing learning management systems could further enhance its educational potential.\n\nImpact on Society: By identifying both the benefits and challenges of ChatGPT in higher education, this study informs policies and best practices for AI adoption in academia. Addressing issues of digital equity, ethical concerns, and pedagogical strategies can help create a more balanced and effective AI-assisted learning environment, ultimately improving the quality of education and teaching methodologies.\n\nFuture Research: Further research should investigate how ChatGPT influences long-term student engagement, skill development, and academic performance. Studies should also examine institutional readiness, faculty perspectives, and AI’s role in fostering more interactive and adaptive learning experiences.\n\n",
+      "paperId": "c4fcdc96bd7ce77b97a74cba10871559615b152b",
+      "title": "INTERACTIVE LEARNING THROUGH TECHNOLOGY: A MACHINE LEARNING-BASED TRAFFIC SIGN RECOGNITION SYSTEM FOR YOUNG LEARNERS",
+      "abstract": "Vocabulary should be presented to young learners in context with the help of real objects that surround them. Helping them get aware of the recognition of traffic signs could reduce accidents. The current study developed a traffic sign recognition system based on Machine Learning through which the ability of young learners to recognize traffic signs would improve, along with their vocabulary acquisition. The developed system, based on the ADDIE model, was piloted and tested in the Interactive Learning Environment among kindergarten and primary school students. Children can scan and name signs of traffic using mobile devices instantly, having some hands-on experience. The results have shown significant development regarding knowledge of road safety, along with the acquisition of traffic vocabulary and long-term retention that considerably outperformed the state of the art. Parents' feedback strengthened the practicality, interactivity, and usability of the system within young learners' education. This research thus provides evidence for machine learning's role in transforming early education and providing an incredibly effective tool for teaching some of life's most important skills. The development that will be done in the future should be geared towards generalizing the system, adding auditory features of pronunciation, and other sections of vocabulary.",
       "authors": [
-        "A. Martha",
-        "S. Widowati",
-        "Desy Puspa Rahayu"
+        "Tri Pujiani",
+        "Ida Dian Sukmawati",
+        "Firman Sah"
       ],
-      "venue": "J. Inf. Technol. Educ. Res.",
-      "published": "2025",
-      "url": "https://doi.org/10.28945/5599",
-      "query": "ChatGPT education student"
-    },
-    {
-      "paperId": "caf6aa70ef4346c8bef1544a751cc619dc55065b",
-      "title": "Game-based learning in early childhood education: a systematic review and meta-analysis",
-      "abstract": "Game-based learning has gained popularity in recent years as a tool for enhancing learning outcomes in children. This approach uses games to teach various subjects and skills, promoting engagement, motivation, and fun. In early childhood education, game-based learning has the potential to promote cognitive, social, and emotional development. This systematic review and meta-analysis aim to summarize the existing literature on the effectiveness of game-based learning in early childhood education This systematic review and meta-analysis examine the effectiveness of game-based learning in early childhood education. The results show that game-based learning has a moderate to large effect on cognitive, social, emotional, motivation, and engagement outcomes. The findings suggest that game-based learning can be a promising tool for early childhood educators to promote children’s learning and development. However, further research is needed to address the remaining gaps in the literature. The study’s findings have implications for educators, policymakers, and game developers who aim to promote positive child development and enhance learning outcomes in early childhood education.",
-      "authors": [
-        "Manar S. Alotaibi"
-      ],
-      "venue": "Frontiers in Psychology",
-      "published": "2024-04-02",
-      "url": "https://doi.org/10.3389/fpsyg.2024.1307881",
-      "query": "game-based learning early childhood"
-    },
-    {
-      "paperId": "a6e15d12f9478bcc3adb6c274fbe1b09718d312b",
-      "title": "Enhancing Early Childhood Mathematics Skills Learning through Digital Game-Based Learning",
-      "abstract": "The present study investigates the unique impact of digital game-based learning (DGBL) on children's mathematical problem-solving skills, with a particular focus on both immediate and long-term effects. While much of the existing research on DGBL explores its general benefits, this study differentiates itself by examining how DGBL specifically enhances cognitive skills. The study included 120 students, 61 of whom were assigned to an experimental group taught using digital games, and 59 to a control group taught through traditional methods. The research design incorporated the development of a customized game-based learning material and a comprehensive mathematical problem-solving assessment. The results revealed that the experimental group significantly outperformed the control group in both immediate and delayed post-tests, which underscores the effectiveness of DGBL in enhancing students' retention of mathematics well beyond the initial learning phase. This suggests that DGBL is not only effective in helping students grasp mathematical concepts in the short term but also in strengthening their ability to retain and apply these concepts over time. Moreover, the study goes further by highlighting the long-term cognitive benefits of DGBL, such as the development of critical thinking, quick decision-making, and problem-solving skills. This aspect of the study distinguishes it from other research in the field as it emphasizes not just short-term academic performance, but also lasting improvements in key cognitive abilities. Based on these findings, it is recommended that teachers integrate digital game-based learning into their teaching strategies. This integration can enhance student engagement, motivate learners, and facilitate understanding of mathematical concepts.",
-      "authors": [
-        "O. Al-Hassan",
-        "Layla Mohammad Alhasan",
-        "R. Alali"
-      ],
-      "venue": "International Journal of Learning, Teaching and Educational Research",
-      "published": "2025-02-28",
-      "url": "https://doi.org/10.26803/ijlter.24.2.10",
-      "query": "game-based learning early childhood"
-    },
-    {
-      "paperId": "dfefdb7fc29ba0e9d799c0d5fcf75ec49e253855",
-      "title": "Enhancing Early Childhood Cognitive Development via Mobile Game-Based Learning Applications: Insights and Practical Experiences",
-      "abstract": "Early childhood cognitive development is foundational for future academic and personal success. While traditional teaching approaches often overlook technology’s potential, gamebased learning applications offer an innovative solution to enhance cognitive abilities in young children. This study evaluates the feasibility and effectiveness of a game-based learning (GBL) application for enhancing early childhood cognitive abilities. Using Research and Development (R&D) methodology, 40 children aged 5–6 were randomly assigned to experimental and control groups for an eight-week intervention. The application was developed through systematic needs analysis, design, development, implementation, and evaluation. ANCOVA analysis of pre- and post-test assessments demonstrated highly significant effects (F = 2154.89, p < 0.001, partial η2 = 0.966), explaining 96.6% of score variations. Expert validation scores exceeded 4.6 out of 5.0, confirming the application’s quality. Qualitative feedback from teachers and parents noted substantial improvements in children’s problem-solving skills, memory retention, and critical thinking. These findings suggest that integrating GBL applications could enhance educational equity and improve cognitive development outcomes across diverse educational settings.",
-      "authors": [
-        "Haerul Annuar",
-        "E. Solihatin",
-        "Khaerudin"
-      ],
-      "venue": "International Journal of Interactive Mobile Technologies",
-      "published": "2025-02-27",
-      "url": "https://doi.org/10.3991/ijim.v19i04.51897",
-      "query": "game-based learning early childhood"
-    },
-    {
-      "paperId": "d841dacdcd56b9e725a65c79430be3b0f4ee062c",
-      "title": "Enhancing Early Childhood Students’ Computational Thinking Competency Through Digital Game-Based Learning",
-      "abstract": "This study investigated how the computational thinking competencies of students classified in the early childhood category can be developed through digital game-based learning. Computational thinking is a way of thinking that includes problem solving, algorithmic thinking and logical inference skills is considered an important competence that should be acquired at an early age. Digital game-based learning stands out as a powerful tool for developing computational thinking skills while providing a fun and motivating environment by ensuring the active participation of students. Within the scope of the research, the effects of digital game-based learning activities on students’ computational thinking skills were examined by experimental method, one of the quantitative research methods. In this study, a 4-week training activity was conducted for the experimental and control groups determined during the research process to develop computational thinking skills in 5-year-old pre-school children. The study group consists of 50 students in the 5-year-old age group studying in the pre-school class of a state institution. In the study, student groups were divided into experimental and control groups. The experimental and control groups consisted of 25 students. The achievement test prepared for the cognitive domain was used as a pre-test and post-test as the data collection tool. In addition to this data collection tool, an evaluation rubric was also used in the study. The findings showed that digital game-based learning methods positively affect the development of computational thinking skills in early childhood. In light of these findings, recommendations were made in the study for the integration of digital games into relevant educational programs and the promotion of computational thinking at an early age.",
-      "authors": [
-        "E. Yıldız",
-        "Ayşe Alkan",
-        "Murat Tezer"
-      ],
-      "venue": "International Journal of Cognitive Research in Science, Engineering and Education",
-      "published": "2025-08-26",
-      "url": "https://doi.org/10.23947/2334-8496-2025-13-2-365-378",
-      "query": "game-based learning early childhood"
-    },
-    {
-      "paperId": "988e62204e0afc1d3f2954b9c34b3dd6a60efdf5",
-      "title": "Gamification in Early Childhood Education: Improving Students' Learning Motivation through Game-Based Learning Strategies",
-      "abstract": "Gamification as a structured form of game-based learning emerges as a strategy that focuses on game mechanics encouraging active participation and a sense of student learning aspiration, gamification shows an overall effect on motivation and learning outcomes, this study aims to explore game-based learning strategies specifically designed for early childhood education environments, quasi-experimental research design with a mixed-method approach, consisting of 70 PAUD/TK students aged 4-6 years MANOVA analysis showed a significant main effect of gamification intervention on overall motivation scores (Wilks' λ = 0.64, F(3, 66) = 12.37, p < .001,partial η² = 0.36), with a large effect size.The findings show that the dimensions of intrinsic motivation, identified regulation, behavioral engagement, and emotional engagement experienced a significant increase, gamification strategies in the context of early childhood education are able to provide a significant positive impact on increasing student learning motivation.By utilizing gamification elements designed according to children's developmental characteristics, such as badges, collaborative challenges, immediate feedback, and visualization of progress",
-      "authors": [
-        "Sumartiningsih Indah"
-      ],
-      "venue": "Journal of Education Technology and Inovation",
-      "published": "2025",
-      "url": "https://doi.org/10.31537/jeti.v8i1.2333",
-      "query": "game-based learning early childhood"
+      "venue": "Intensive Journal",
+      "published": "2025-04-21",
+      "url": "https://doi.org/10.31602/intensive.v8i1.17398",
+      "query": "machine learning young children education"
     },
     {
       "paperId": "b4b2cc3c49e857d8c84b3fae2e2e84a83158718d",
@@ -1167,18 +1099,85 @@
       "query": "augmented reality early education"
     },
     {
-      "paperId": "f47d95cf1b7cebfa8a80a113ebae8138490820e1",
-      "title": "Exploring The Future of Early Childhood Education : Research Trends and Implementation of Augmented Reality",
-      "abstract": "This study aims to examine the research trends and implementation of Augmented Reality (AR) technology in improving various aspects of child development, the challenges of its implementation, and the direction of future research in the context of digital education for early childhood. This study uses the Systematic Literature Review (SLR) method, with a bibliometric mapping approach and content analysis. A total of 17 articles were selected from the Scopus and DOAJ database in the period 2019–2024 for further analysis. The research findings show that the use of AR significantly enhances the learning experience to be more interactive, contextual, and enjoyable for children. In addition, AR has proven effective in conveying abstract concepts visually and helping to reinforce practical values such as financial responsibility from an early age. However, challenges such as limited infrastructure, access to technology, uneven teacher training, and excessive dependence on technology are major obstacles to the widespread implementation of AR. The implications of this study highlight the importance of increasing technological support in educational institutions, developing AR applications that are aligned with the curriculum, and continuous teacher training. Thus, AR has great potential as an innovative medium in early childhood education, as long as it is balanced with the right implementation strategy.",
+      "paperId": "28a2ed9d601b7c7c913fe61073e851f329a37534",
+      "title": "Enhancing Children’s Critical Thinking through an Augmented Reality Application: A Digital Solution for Early Childhood Education",
+      "abstract": "Early childhood education in Indonesia continues to encounter significant challenges in fostering critical thinking skills, particularly in under-resourced environments with limited access to adaptive learning technologies. This study investigates the effectiveness of a digital learning model that integrates Augmented Reality (AR) and Artificial Intelligence (AI) to enhance critical thinking among young children. The model, called SMARP (Storytelling, Modifying, Accessible, Real-time, and Promoting), was developed using a Research and Development (R&D) approach based on the 4D model: Define, Design, Develop, and Deploy. The study involved 32 kindergarten students from TK Nada Ashobah in Surabaya, divided into two groups: Class B2 (experimental) and Class B1 (control). The experimental group used an AR–AI-based application, while the control group followed conventional instruction. Data collection included classroom observations, teacher interviews, and critical thinking pre- and post-tests. Statistical analysis using paired sample t-tests and normalized gain (N-gain) scores showed a significant improvement in the experimental group (N-gain = 0.845, categorized as high), while the control group recorded minimal gains (N-gain = 0.0015). The AR–AI model enabled immersive learning through 3D simulations, narrative interaction, and real-time feedback, which promoted observation, analysis, and decision-making. Furthermore, AI features supported personalized learning pathways, increasing student autonomy and engagement. These findings affirm the potential of AR and AI to improve foundational cognitive abilities in early childhood education. The study highlights the need for context-responsive digital pedagogy and recommends comprehensive teacher training and infrastructure support to ensure sustainability. Future research should explore the model’s scalability, long-term impact, and adaptability across diverse educational settings.",
       "authors": [
-        "Ni Made Citariani",
-        "K. Agustini",
-        "Gde Wawan Sudhata"
+        "Kartika Rinakit Adhe",
+        "Dhian Gowinda Luh Safitri",
+        "Yes Matheos Lasarus Malaikosa"
       ],
-      "venue": "Jurnal Paedagogy",
-      "published": "2025-07-25",
-      "url": "https://doi.org/10.33394/jp.v12i3.15581",
+      "venue": "Golden Age: Jurnal Ilmiah Tumbuh Kembang Anak Usia Dini",
+      "published": "2025-06-30",
+      "url": "https://doi.org/10.14421/jga.2025.2025.102-14",
       "query": "augmented reality early education"
+    },
+    {
+      "paperId": "458c305ce56014dd60ed50b6bfdd5fadaac868d7",
+      "title": "EduTalkAI: Conversational Voice Assistant for Personalized Learning (for Children)",
+      "abstract": "The process of adaptation of personalized learning to children population is characterized by great complexity due to the age, cognitive development and engagement rates variation. Traditional e-learning environments often rely on text based content, which might not suit younger students who take more advantage of interactive, naturally communicative learning environments. In the paper, we present EduTalkAI, a conversational voice assistant designed with a particular purpose of encouraging subject-specific learning in children through interactive speech-based communication. The system includes advanced speech-recognition systems, natural-language processing, and dynamic personalization systems so as to provide context-sensitive explanations in such disciplines as mathematics, science, and language acquisition. A prototype of the EduTalkAI was tested on a group of thirty children between the ages of 7 and 12 years, showing that there was a considerable improvement in engagement, relevance of responses and acceptance of feedback as compared to baseline methodologies. This data suggests that EduTalkAI is an adaptive voice assistant that is more effective than general-purpose voice assistants, such as Google Assistant, Alexa Kids, and ChatGPT. The study is relevant to the new field of cognitive and collaborative robotics since it shows how conversational AI can be used to support personalized, engaging and effective learning experiences among young learners.",
+      "authors": [
+        "Deabashis Sarker Tamal",
+        "MD. Mehedi Zaman Khan",
+        "Fahim Shahriar Prottoy"
+      ],
+      "venue": "2026 IEEE 2nd International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)",
+      "published": "2026-04-16",
+      "url": "https://doi.org/10.1109/QPAIN69676.2026.11546432",
+      "query": "voice assistant children learning"
+    },
+    {
+      "paperId": "4934588cbd6b81949d978335e15a5633b79e351a",
+      "title": "Voice-Activated Learning Framework Using Raspberry Pi for Children’s Education",
+      "abstract": "Voice assistants are designed to understand and respond to spoken language, and are widely used in various applications, including education. This paper addresses the limitations of traditional text-based learning systems for young children while exploiting the familiarity and comfort that voice technology offers. The proposed voice assistant employed the Raspberry Pi model 3 B+ for the execution of natural language processing. The Raspberry Pi is utilized due to its versatility in providing a User-friendly interface. The device will be activated with the wake word “ROSE” and then function for the spelled words, math operations, multiplication tables, animal sounds, planetary and calendar information. The Children can engage with this device and will learn the uttering of words with an appropriate accent. The device performance is evaluated by calculating the success percentage based on the response from the system on the uttering of various words by the children. This device facilitates handsfree, voice-driven interactions and utilizes the capabilities of voice technology to create an innovative and secure educational platform for children.",
+      "authors": [
+        "I. Khan",
+        "Hema Kumar Goru",
+        "G. L. Madhumati"
+      ],
+      "venue": "2024 3rd International Conference on Artificial Intelligence For Internet of Things (AIIoT)",
+      "published": "2024-05-03",
+      "url": "https://doi.org/10.1109/AIIoT58432.2024.10574612",
+      "query": "voice assistant children learning"
+    },
+    {
+      "paperId": "bbceb31a81c2cb2d5a19092baca84cbb0980fef1",
+      "title": "ADVANTAGES AND LIMITATIONS OF APPLYING ALICE VOICE ASSISTANT IN TEACHING RUSSIAN AS A FOREIGN LANGUAGE",
+      "abstract": "Abstract not available.",
+      "authors": [
+        "Tatiana S. Kolomeitceva"
+      ],
+      "venue": "Synergy of Languages &amp; Cultures 2023: Interdiscipilinary Studies",
+      "published": "2024",
+      "url": "https://doi.org/10.21638/2782-1943.2023.16",
+      "query": "voice assistant children learning"
+    },
+    {
+      "paperId": "d0ea9a29eb8d54f9c756ee9f50a42a41415a7200",
+      "title": "Artificial intelligence voice assistant implementation possibilities in interactive toy for preschool age children",
+      "abstract": "This paper presents some implementation possibilities of a speech recognition system for the languages Hungarian and Serbian. The system is integrated in an interactive toy for preschool age children that uses voice command. The development of this system is currently at its initial stages, but it shows some potential for application as a speech recognition system for Hungarian and Serbian. The system uses neural networks. The system is especially promising as the toy is aimed at young learners who benefit from interactive learning.",
+      "authors": [
+        "Zoltán Pap",
+        "Z. Čović",
+        "Janos Simon"
+      ],
+      "venue": "Symposium on Intelligent Systems and Informatics",
+      "published": "2021-09-16",
+      "url": "https://doi.org/10.1109/SISY52375.2021.9582538",
+      "query": "voice assistant children learning"
+    },
+    {
+      "paperId": "0f6a04862795925a70484d1ac4b0a953144b5a2f",
+      "title": "Children's trust in and learning from voice assistants.",
+      "abstract": "As children increasingly interact with digital voice assistants, it is important to know whether they treat these devices as reliable information sources. Two studies investigated children's trust in and recall of statements made by a novel voice assistant and a human informant. In Study 1, children ages 4-5 (Mage = 5.05; 20 boys, 20 girls) and 7-8 (Mage = 7.98; 18 boys, 22 girls) from predominately White, upper middle-class families heard each informant respond to questions from multiple categories. With increasing age, children showed greater trust in the voice assistant for factual information and greater trust in the human for personal information about the experimenter identified as her friend. Endorsement of each informant's statements also predicted later recall. In Study 2, children ages 4-5 (Mage = 5.00; 20 boys, 20 girls) and 7-8 (Mage = 8.03; 19 boys, 21 girls) from predominately White, upper middle-class families chose whether to seek out information from a voice assistant or human informant. With increasing age, children showed an increasing preference to seek factual information from the voice assistant and an increasing preference to seek personal information from the human. Additionally, children's preferences were not related to attributions of epistemic capacities to each informant nor the presence of a voice assistant in children's homes. These results suggest that children's trust in voice assistants varies with age and depends on the type of information involved. (PsycInfo Database Record (c) 2022 APA, all rights reserved).",
+      "authors": [
+        "Lauren N. Girouard-Hallam",
+        "Judith H. Danovitch"
+      ],
+      "venue": "Developmental Psychology",
+      "published": "2022-04-01",
+      "url": "https://doi.org/10.1037/dev0001318",
+      "query": "voice assistant children learning"
     }
   ],
   "hot_topics": [
@@ -1187,13 +1186,13 @@
       "name": "增强现实与虚拟现实",
       "subtitle": "AR / VR in Early Education",
       "icon": "🥽",
-      "count": 65,
+      "count": 67,
       "keywords": [
         "AR",
         "augmented reality",
+        "immersive",
         "VR",
-        "virtual reality",
-        "immersive"
+        "virtual reality"
       ]
     },
     {
@@ -1215,13 +1214,25 @@
       "name": "AI工具与教育应用",
       "subtitle": "AI Tools in Education",
       "icon": "🤖",
-      "count": 16,
+      "count": 19,
       "keywords": [
+        "machine learning",
+        "artificial intelligence",
         "ChatGPT",
         "GPT",
-        "large language model",
-        "generative AI",
-        "artificial intelligence"
+        "LLM"
+      ]
+    },
+    {
+      "id": "robots",
+      "name": "机器人与智能交互代理",
+      "subtitle": "Robots & Intelligent Interactive Agents",
+      "icon": "💬",
+      "count": 10,
+      "keywords": [
+        "chatbot",
+        "robot",
+        "voice assistant"
       ]
     },
     {
@@ -1229,13 +1240,26 @@
       "name": "游戏化与自适应学习",
       "subtitle": "Game-based & Adaptive Learning",
       "icon": "🎮",
-      "count": 11,
+      "count": 9,
       "keywords": [
-        "adaptive learning",
-        "game-based",
+        "play",
         "game",
-        "gamification",
-        "play"
+        "game-based",
+        "adaptive learning",
+        "personalized learning"
+      ]
+    },
+    {
+      "id": "digital_media",
+      "name": "数字媒体与屏幕使用",
+      "subtitle": "Digital Media & Screen Time",
+      "icon": "📱",
+      "count": 8,
+      "keywords": [
+        "tablet",
+        "mobile",
+        "digital learning",
+        "digital media"
       ]
     },
     {
@@ -1243,10 +1267,10 @@
       "name": "社会情感发展",
       "subtitle": "Social-Emotional Development",
       "icon": "❤️",
-      "count": 10,
+      "count": 8,
       "keywords": [
-        "emotion",
         "empathy",
+        "emotion",
         "wellbeing",
         "social-emotional"
       ]
@@ -1256,7 +1280,7 @@
       "name": "认知发展与学习科学",
       "subtitle": "Cognitive Development & Learning Science",
       "icon": "🧠",
-      "count": 8,
+      "count": 7,
       "keywords": [
         "cognitive development",
         "attention",
@@ -1266,24 +1290,13 @@
       ]
     },
     {
-      "id": "digital_media",
-      "name": "数字媒体与屏幕使用",
-      "subtitle": "Digital Media & Screen Time",
-      "icon": "📱",
-      "count": 7,
-      "keywords": [
-        "digital learning",
-        "mobile",
-        "digital media"
-      ]
-    },
-    {
       "id": "early_literacy",
       "name": "早期读写与数学能力",
       "subtitle": "Early Literacy & Early Math",
       "icon": "📚",
       "count": 6,
       "keywords": [
+        "vocabulary",
         "writing",
         "reading",
         "early literacy"
@@ -1294,23 +1307,11 @@
       "name": "计算思维与编程教育",
       "subtitle": "Computational Thinking & Coding",
       "icon": "💻",
-      "count": 6,
+      "count": 5,
       "keywords": [
         "coding",
-        "computational thinking",
         "algorithm",
         "programming"
-      ]
-    },
-    {
-      "id": "robots",
-      "name": "机器人与智能交互代理",
-      "subtitle": "Robots & Intelligent Interactive Agents",
-      "icon": "💬",
-      "count": 4,
-      "keywords": [
-        "chatbot",
-        "robot"
       ]
     }
   ]
